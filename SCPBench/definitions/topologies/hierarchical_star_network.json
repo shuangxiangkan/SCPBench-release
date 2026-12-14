@@ -1,0 +1,13 @@
+{
+  "id": "hierarchical_star_network",
+  "symbol": "HS_n",
+  "parameters": ["n"],
+  "definition": "HS_n has (n!)^2 vertices (x,y), where x and y are permutations of [n]. Vertices with the same first coordinate form a copy of the star graph S_n: (x,y) is adjacent to (x,y^i), where y^i swaps positions 1 and i. Every vertex has one external neighbor: (y,x) when x != y, and (x^n,x^n) when x = y.",
+  "example": {
+    "name": "HS_2",
+    "n": 2,
+    "vertices": ["12|12", "12|21", "21|12", "21|21"],
+    "edges": [["12|12", "12|21"], ["12|12", "21|21"], ["12|21", "21|12"], ["21|12", "21|21"]]
+  },
+  "generator": "hierarchical_star_network"
+}

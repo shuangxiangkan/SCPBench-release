@@ -1,0 +1,139 @@
+{
+ "theorem_group": "folded-hypercube-K-1-m-structure",
+ "method": "exact_enumeration",
+ "topology": "folded_hypercube",
+ "structure": "K_1,m",
+ "topology_definition": "../../definitions/topologies/folded_hypercube.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "scope": "finite instances only; this does not prove the general theorem for all n. The checked instances use the paper's extended range 5 <= n <= 6 with 2 <= m <= n - 2 (stated after Theorem 3.7), not the headline n >= 7 condition; FQ_7 and larger are beyond exhaustive search here.",
+ "instances": [
+  {
+   "topology": "folded_hypercube",
+   "structure": "K_1,m",
+   "num_vertices": 32,
+   "num_edges": 96,
+   "exact_value": 3,
+   "num_copies": 480,
+   "checked_combinations": 189197,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure_parameters": {
+    "m": 2
+   },
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "00000",
+     "leaves": [
+      "00001",
+      "00010"
+     ],
+     "vertices": [
+      "00000",
+      "00001",
+      "00010"
+     ]
+    },
+    {
+     "center": "01100",
+     "leaves": [
+      "10011",
+      "11100"
+     ],
+     "vertices": [
+      "01100",
+      "10011",
+      "11100"
+     ]
+    },
+    {
+     "center": "01111",
+     "leaves": [
+      "00111",
+      "01011"
+     ],
+     "vertices": [
+      "00111",
+      "01011",
+      "01111"
+     ]
+    }
+   ],
+   "elapsed_seconds": 1.414164
+  },
+  {
+   "topology": "folded_hypercube",
+   "structure": "K_1,m",
+   "num_vertices": 32,
+   "num_edges": 96,
+   "exact_value": 3,
+   "num_copies": 640,
+   "checked_combinations": 307598,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure_parameters": {
+    "m": 3
+   },
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "00000",
+     "leaves": [
+      "00001",
+      "00010",
+      "00100"
+     ],
+     "vertices": [
+      "00000",
+      "00001",
+      "00010",
+      "00100"
+     ]
+    },
+    {
+     "center": "01001",
+     "leaves": [
+      "00001",
+      "10110",
+      "11001"
+     ],
+     "vertices": [
+      "00001",
+      "01001",
+      "10110",
+      "11001"
+     ]
+    },
+    {
+     "center": "01111",
+     "leaves": [
+      "00111",
+      "01011",
+      "01110"
+     ],
+     "vertices": [
+      "00111",
+      "01011",
+      "01110",
+      "01111"
+     ]
+    }
+   ],
+   "elapsed_seconds": 2.172612
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "K_1,m"
+}

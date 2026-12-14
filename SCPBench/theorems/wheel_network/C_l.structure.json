@@ -1,0 +1,32 @@
+{
+ "theorem_group": "wheel-network-C-l-structure",
+ "statement": {
+  "connectivity": "kappa(CW_n; C_2k)",
+  "value": null,
+  "conditions": [
+   "Only a lower bound is proved in the source."
+  ],
+  "plain": "The source proves only a lower bound on kappa(CW_n; C_2k), not an exact value."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of wheel networks",
+  "authors": [
+   "Wei Feng",
+   "Shiying Wang"
+  ],
+  "journal": "Theoretical Computer Science (2020)",
+  "theorem": "a lower bound only (stated in the paper's own overview)",
+  "related_papers": []
+ },
+ "graph_family": "wheel_network",
+ "connectivity_type": "structure",
+ "fault_structure": "C_2k",
+ "canonical_structure": "C_l",
+ "status": "catalog_stub",
+ "formula_status": "not_determined_in_source",
+ "summary": "Open in source: only a lower bound on the cycle-structure connectivity is proved.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/wheel_network.json",
+ "structure_definition": "SCPBench/definitions/structures/C_l.json",
+ "finite_validation": null
+}

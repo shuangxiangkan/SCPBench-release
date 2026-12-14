@@ -1,0 +1,37 @@
+{
+  "id": "hypercube_like_network",
+  "symbol": "HL_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "The hypercube-like network family is defined recursively: HL_0 is the one-vertex graph, and each HL_n is obtained from two hypercube-like networks in HL_{n-1} by adding a perfect matching between their vertex sets.",
+  "example": {
+    "name": "HL_2 example",
+    "n": 2,
+    "vertices": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "edges": [
+      [
+        "00",
+        "01"
+      ],
+      [
+        "10",
+        "11"
+      ],
+      [
+        "00",
+        "10"
+      ],
+      [
+        "01",
+        "11"
+      ]
+    ]
+  },
+  "generator": "hypercube_like_network"
+}

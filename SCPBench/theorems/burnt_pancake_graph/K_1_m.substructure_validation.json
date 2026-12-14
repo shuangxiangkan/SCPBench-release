@@ -1,0 +1,92 @@
+{
+ "theorem_group": "burnt-pancake-graph-K-1-m-substructure",
+ "method": "exact_enumeration",
+ "connectivity_type": "substructure",
+ "topology": "burnt_pancake_graph",
+ "structure": "K_1,t",
+ "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+ "semantics_note": "kappa_s: each element of the cut may be a copy of ANY CONNECTED SUBGRAPH of H (not H itself), so kappa_s(G;H) <= kappa(G;H). Copies are subgraphs (not induced) and may overlap; the checker deletes the union of their vertex sets.",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "burnt_pancake_graph",
+   "topology_parameters": {
+    "n": 3
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 48,
+   "exact_value": 3,
+   "num_copies": 120,
+   "checked_combinations": 8407,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 3,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "+1,+2,+3"
+     ]
+    },
+    {
+     "vertices": [
+      "+2,+3,-1"
+     ]
+    },
+    {
+     "vertices": [
+      "+3,-2,-1"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.120826,
+   "num_edges": 72
+  },
+  {
+   "topology": "burnt_pancake_graph",
+   "topology_parameters": {
+    "n": 3
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 48,
+   "exact_value": 3,
+   "num_copies": 264,
+   "checked_combinations": 37567,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 3,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "+1,+2,+3"
+     ]
+    },
+    {
+     "vertices": [
+      "+2,+3,-1"
+     ]
+    },
+    {
+     "vertices": [
+      "+3,-2,-1"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.467977,
+   "num_edges": 72
+  }
+ ],
+ "status": "passed",
+ "canonical_structure": "K_1,m"
+}

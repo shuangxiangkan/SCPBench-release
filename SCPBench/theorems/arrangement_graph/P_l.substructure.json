@@ -1,0 +1,35 @@
+{
+ "theorem_group": "arrangement-graph-P-l-substructure",
+ "statement": {
+  "connectivity": "kappa_s(A_{n,k}; P_m)",
+  "value": "k(n - k)/m if (n - k) mod m = 0; otherwise, with a = (n - k) mod m: if there is a minimal nonnegative integer q with (a + 1) | (qm + 1) and 1 <= (qm + 1)/(a + 1) <= k, then k*floor((n - k)/m) + q*floor(k(a + 1)/(qm + 1)) + ceil((b*a + b - 1)/m) where b = k mod ((qm + 1)/(a + 1)); else k*floor((n - k)/m) + ceil((k*a + k - 1)/m)",
+  "conditions": [
+   "n, k and m are integers",
+   "k >= 3",
+   "m >= 4",
+   "n >= k + m"
+  ],
+  "plain": "Theorem 3.9 gives kappa(A_{n,k}; P_m) = kappa_s(A_{n,k}; P_m) in three cases; see the value field."
+ },
+ "source": {
+  "paper": "Structure Fault-tolerance of Arrangement Graphs",
+  "authors": [
+   "Yafei Lei",
+   "Jixiang Meng"
+  ],
+  "journal": "Applied Mathematics and Computation 381 (2020) 125287",
+  "journal_page": null,
+  "theorem": "Theorem 3.9",
+  "related_papers": []
+ },
+ "graph_family": "arrangement_graph",
+ "connectivity_type": "substructure",
+ "fault_structure": "P_m",
+ "canonical_structure": "P_l",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: Path-structure connectivity of A_{n,k}: a three-case formula, the last two with an existential guard on q.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/arrangement_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/P_l.json",
+ "finite_validation": null
+}

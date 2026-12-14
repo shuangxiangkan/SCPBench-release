@@ -1,0 +1,35 @@
+{
+ "theorem_group": "hierarchical-burnt-pancake-network-K-1-m-structure",
+ "statement": {
+  "connectivity": "kappa(HBP_n; K_{1,r})",
+  "value": "n",
+  "conditions": [
+   "n and r are integers",
+   "n >= 2",
+   "2 <= r <= n + 1"
+  ],
+  "plain": "kappa(HBP_n;K_{1,r})=n for n>=2 and 2<=r<=n+1."
+ },
+ "source": {
+  "paper": "K_{1,r}-structure connectivity and neighbor connectivity in hierarchical networks",
+  "authors": [
+   "Liying Zhao",
+   "Shumin Zhang",
+   "Bo Zhu",
+   "Jou-Ming Chang"
+  ],
+  "journal": "Journal of Combinatorial Optimization 52 (2026) 25",
+  "doi": "10.1007/s10878-026-01469-6",
+  "theorem": "Theorem 3.2"
+ },
+ "graph_family": "hierarchical_burnt_pancake_network",
+ "connectivity_type": "structure",
+ "fault_structure": "K_{1,r}",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Star-structure connectivity of the hierarchical burnt pancake network introduced in the source.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/hierarchical_burnt_pancake_network.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/hierarchical_burnt_pancake_network/K_1_m.finite_validation.json"
+}

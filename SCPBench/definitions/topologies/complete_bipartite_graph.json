@@ -1,0 +1,14 @@
+{
+  "id": "complete_bipartite_graph",
+  "symbol": "K_{n_1,n_2}",
+  "parameters": ["n1", "n2"],
+  "definition": "K_{n_1,n_2} has a bipartition L,R with |L|=n_1 and |R|=n_2, and contains every edge joining a vertex of L to a vertex of R and no edge within either part.",
+  "example": {
+    "name": "K_{2,3}",
+    "n1": 2,
+    "n2": 3,
+    "vertices": ["L:0", "L:1", "R:0", "R:1", "R:2"],
+    "edges": [["L:0", "R:0"], ["L:0", "R:1"], ["L:0", "R:2"], ["L:1", "R:0"], ["L:1", "R:1"], ["L:1", "R:2"]]
+  },
+  "generator": "complete_bipartite_graph"
+}

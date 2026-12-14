@@ -1,0 +1,34 @@
+{
+  "id": "directed_k_ary_n_cube",
+  "symbol": "Q_n^k (directed)",
+  "parameters": [
+    "k",
+    "n"
+  ],
+  "definition": "The directed k-ary n-cube has vertex set {0,1,...,k-1}^n. Each vertex has directed arcs obtained by increasing one coordinate by 1 modulo k, following the directed torus convention used in directed k-ary n-cube networks.",
+  "example": {
+    "name": "directed Q_1^3",
+    "k": 3,
+    "n": 1,
+    "vertices": [
+      "0",
+      "1",
+      "2"
+    ],
+    "edges": [
+      [
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "2"
+      ],
+      [
+        "2",
+        "0"
+      ]
+    ]
+  },
+  "generator": "directed_k_ary_n_cube"
+}

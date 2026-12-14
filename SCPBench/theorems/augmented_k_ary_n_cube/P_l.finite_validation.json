@@ -1,0 +1,52 @@
+{
+ "theorem_group": "augmented-k-ary-n-cube-P-l-structure",
+ "method": "exact_enumeration",
+ "topology": "augmented_k_ary_n_cube",
+ "structure": "P_l",
+ "topology_definition": "../../definitions/topologies/augmented_k_ary_n_cube.json",
+ "structure_definition": "../../definitions/structures/P_l.json",
+ "scope": "One smallest nontrivial theorem-valid instance is checked exactly; this is not a general proof.",
+ "instances": [
+  {
+   "topology_parameters": {
+    "n": 2,
+    "k": 3
+   },
+   "structure_parameters": {
+    "l": 3
+   },
+   "num_vertices": 9,
+   "num_edges": 27,
+   "exact_value": 2,
+   "num_copies": 81,
+   "checked_combinations": 302,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00",
+      "01",
+      "12"
+     ]
+    },
+    {
+     "vertices": [
+      "10",
+      "21",
+      "22"
+     ]
+    }
+   ],
+   "topology": "augmented_k_ary_n_cube",
+   "structure": "P_l",
+   "copy_semantics": "subgraphs_may_overlap"
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "P_l"
+}

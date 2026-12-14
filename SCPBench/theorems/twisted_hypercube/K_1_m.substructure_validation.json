@@ -1,0 +1,55 @@
+{
+ "theorem_group": "twisted-hypercube-k-1-m-substructure",
+ "method": "exact_enumeration",
+ "connectivity_type": "substructure",
+ "topology": "twisted_hypercube",
+ "structure": "K_1,4",
+ "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+ "semantics_note": "kappa_s: each element of the cut may be a copy of ANY CONNECTED SUBGRAPH of H (not H itself), so kappa_s(G;H) <= kappa(G;H). Copies are subgraphs (not induced) and may overlap; the checker deletes the union of their vertex sets.",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "twisted_hypercube",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 4
+   },
+   "num_vertices": 16,
+   "exact_value": 2,
+   "num_copies": 224,
+   "checked_combinations": 9863,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 2,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000",
+      "0001",
+      "0010"
+     ]
+    },
+    {
+     "vertices": [
+      "0101",
+      "1001",
+      "1111"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.057244,
+   "num_edges": 32
+  }
+ ],
+ "status": "passed",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 4
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "hierarchical_cubic_network",
+  "symbol": "HCN_n",
+  "parameters": ["n"],
+  "definition": "The n-dimensional hierarchical cubic network HCN_n consists of 2^n clusters, each isomorphic to Q_n, with one external edge incident to every vertex. In this benchmark it is generated through the isomorphism HCN_n isomorphic to HH_(2n) established in the source paper, using the corresponding 2n-bit labels.",
+  "example": {
+    "name": "HCN_1",
+    "n": 1,
+    "vertices": ["00", "01", "10", "11"],
+    "edges": [["00", "01"], ["00", "11"], ["01", "10"], ["10", "11"]]
+  },
+  "generator": "hierarchical_cubic_network"
+}

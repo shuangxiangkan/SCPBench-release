@@ -1,0 +1,47 @@
+{
+  "id": "star_graph",
+  "symbol": "S_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "The star graph S_n has as vertices all permutations of {1,2,...,n}. Two permutations are adjacent if one can be obtained from the other by swapping the first symbol with the symbol in position i for some 2 <= i <= n.",
+  "example": {
+    "name": "S_3",
+    "n": 3,
+    "vertices": [
+      "123",
+      "132",
+      "213",
+      "231",
+      "312",
+      "321"
+    ],
+    "edges": [
+      [
+        "123",
+        "213"
+      ],
+      [
+        "123",
+        "321"
+      ],
+      [
+        "132",
+        "231"
+      ],
+      [
+        "132",
+        "312"
+      ],
+      [
+        "213",
+        "312"
+      ],
+      [
+        "231",
+        "321"
+      ]
+    ]
+  },
+  "generator": "star_graph"
+}

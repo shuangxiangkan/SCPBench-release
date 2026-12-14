@@ -1,0 +1,40 @@
+{
+ "theorem_group": "k-ary-n-cube-P-l-structure",
+ "statement": {
+  "connectivity": "kappa(Q_n^k; P_l)",
+  "value": "ceil(4n/(l + 1)) if l is odd; ceil(4n/l) if l is even",
+  "conditions": [
+   "n, k, and l are integers",
+   "k >= 4",
+   "n >= 5",
+   "3 <= l <= 2n"
+  ],
+  "plain": "kappa(Q_n^k; P_l) = kappa_s(Q_n^k; P_l) = ceil(4n/(l + 1)) if l is odd, and ceil(4n/l) if l is even, for k >= 4, n >= 5, and 3 <= l <= 2n."
+ },
+ "source": {
+  "paper": "Structure fault tolerance of k-ary n-cube networks",
+  "authors": [
+   "Lu Miao",
+   "Shurong Zhang",
+   "Rong-hua Li",
+   "Weihua Yang"
+  ],
+  "journal": "Theoretical Computer Science 795 (2019) 213-218",
+  "journal_page": 216,
+  "theorem": "Theorem 3.10",
+  "related_papers": [
+   "Structure connectivity and substructure connectivity of k-ary n-cube networks",
+   "Structure Connectivity and Substructure Connectivity of k-Ary n-Cube Networks"
+  ]
+ },
+ "graph_family": "k_ary_n_cube",
+ "connectivity_type": "structure",
+ "fault_structure": "P_l",
+ "canonical_structure": "P_l",
+ "status": "published",
+ "summary": "Path-structure connectivity of Q_n^k (k >= 4) is piecewise by the parity of l.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/k_ary_n_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/P_l.json",
+ "finite_validation": null
+}

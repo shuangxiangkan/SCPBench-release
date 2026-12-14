@@ -1,0 +1,32 @@
+{
+ "theorem_group": "exchanged-hypercube-K-1-m-2024-substructure",
+ "statement": {
+  "connectivity": "kappa_s(EH(s,t); K_{1,r})",
+  "value": "ceil(s/2) + 1",
+  "conditions": [
+   "s, t and r are integers",
+   "2 <= r <= s - 1 <= t - 1"
+  ],
+  "plain": "kappa_s(EH(s,t);K_{1,r})=ceil(s/2)+1 for 2<=r<=s-1<=t-1."
+ },
+ "source": {
+  "paper": "Structure Fault Tolerance of Exchanged Hypercube",
+  "authors": [
+   "Heqin Liu",
+   "Dongqin Cheng"
+  ],
+  "journal": "The Computer Journal 67(2) (2024) 527-536",
+  "doi": "10.1093/comjnl/bxac194",
+  "theorem": "Theorem 3.4"
+ },
+ "graph_family": "exchanged_hypercube",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_{1,r}",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Original star-substructure theorem for exchanged hypercubes.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/exchanged_hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": null
+}

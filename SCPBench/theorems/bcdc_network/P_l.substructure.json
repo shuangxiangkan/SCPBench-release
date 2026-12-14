@@ -1,0 +1,34 @@
+{
+ "theorem_group": "bcdc-network-p-l-substructure",
+ "statement": {
+  "connectivity": "kappa_s(B_n; P_k)",
+  "value": "(2n - 2)/k if 4 <= k <= n - 1 and k divides n - 1; ceil((2n - 1)/k) otherwise",
+  "conditions": [
+   "n and k are integers",
+   "n >= 4",
+   "4 <= k <= 2n - 1"
+  ],
+  "plain": "kappa(B_n; P_k) = kappa_s(B_n; P_k) = (2n-2)/k if 4 <= k <= n-1 and k | (n-1), and ceil((2n-1)/k) otherwise."
+ },
+ "source": {
+  "paper": "The structure connectivity of Data Center Networks",
+  "authors": [
+   "Lina Ba",
+   "Heping Zhang"
+  ],
+  "journal": "arXiv:2212.13003 (2022)",
+  "journal_page": null,
+  "theorem": "Theorem 4.11",
+  "related_papers": []
+ },
+ "graph_family": "bcdc_network",
+ "connectivity_type": "substructure",
+ "fault_structure": "P_k",
+ "canonical_structure": "P_l",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: Path-structure connectivity of B_n, two-branch formula.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/bcdc_network.json",
+ "structure_definition": "SCPBench/definitions/structures/P_l.json",
+ "finite_validation": "SCPBench/theorems/bcdc_network/P_l.substructure_validation.json"
+}

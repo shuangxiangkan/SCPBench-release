@@ -1,0 +1,38 @@
+{
+ "theorem_group": "alternating-group-graph-P-l-substructure",
+ "statement": {
+  "connectivity": "kappa_s(AG_n; P_l)",
+  "value": "ceil((2n - 4)/(l - floor(l/3)))",
+  "conditions": [
+   "n and l are integers",
+   "n >= 4",
+   "4 <= l <= 3n - 7"
+  ],
+  "plain": "kappa(AG_n; P_l) = kappa_s(AG_n; P_l) = ceil((2n - 4)/(l - floor(l/3))) for n >= 4 and 4 <= l <= 3n - 7."
+ },
+ "source": {
+  "paper": "Structure and substructure connectivity of alternating group graphs",
+  "authors": [
+   "Xiaowang Li",
+   "Shuming Zhou",
+   "Xiangyu Ren",
+   "Xia Guo"
+  ],
+  "journal": "Applied Mathematics and Computation 391 (2021) 125639",
+  "journal_page": null,
+  "theorem": "Theorem 4.4",
+  "related_papers": [
+   "Structure Connectivity and Substructure Connectivity of Alternating Group Graphs"
+  ]
+ },
+ "graph_family": "alternating_group_graph",
+ "connectivity_type": "substructure",
+ "fault_structure": "P_l",
+ "canonical_structure": "P_l",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: Path-structure connectivity of AG_n is ceil((2n - 4)/(l - floor(l/3))).",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/alternating_group_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/P_l.json",
+ "finite_validation": "SCPBench/theorems/alternating_group_graph/P_l.substructure_validation.json"
+}

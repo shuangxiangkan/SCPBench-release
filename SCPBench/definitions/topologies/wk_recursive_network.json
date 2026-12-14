@@ -1,0 +1,34 @@
+{
+  "id": "wk_recursive_network",
+  "symbol": "WK(d,t)",
+  "parameters": [
+    "d",
+    "t"
+  ],
+  "definition": "The WK-recursive network WK(d,t) is recursively constructed from d copies of WK(d,t-1), with additional inter-copy links arranged according to the WK-recursive construction.",
+  "example": {
+    "name": "WK(3,1)",
+    "d": 3,
+    "t": 1,
+    "vertices": [
+      "0",
+      "1",
+      "2"
+    ],
+    "edges": [
+      [
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "2"
+      ],
+      [
+        "2",
+        "0"
+      ]
+    ]
+  },
+  "generator": "wk_recursive_network"
+}

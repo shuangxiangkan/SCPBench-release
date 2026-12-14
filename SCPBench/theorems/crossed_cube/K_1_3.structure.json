@@ -1,0 +1,36 @@
+{
+ "theorem_group": "crossed-cube-K-1-3-structure",
+ "statement": {
+  "connectivity": "kappa(CQ_n; K_1,3)",
+  "value": "ceil(n/2)",
+  "conditions": [
+   "n is an integer",
+   "n >= 4"
+  ],
+  "plain": "kappa(CQ_n; K_1,3) = kappa_s(CQ_n; K_1,3) = ceil(n/2) for n >= 4."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of the crossed cube",
+  "authors": [
+   "Zhuowen Pan",
+   "Dongqin Cheng"
+  ],
+  "journal": "Theoretical Computer Science 824-825 (2020) 67-80",
+  "journal_page": 79,
+  "theorem": "Theorem 5",
+  "related_papers": []
+ },
+ "graph_family": "crossed_cube",
+ "connectivity_type": "structure",
+ "fault_structure": "K_1,3",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 3
+ },
+ "status": "published",
+ "summary": "K_1,3-structure connectivity of CQ_n is ceil(n/2), matching the hypercube value.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/crossed_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/crossed_cube/K_1_3.finite_validation.json"
+}

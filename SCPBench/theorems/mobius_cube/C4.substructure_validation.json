@@ -1,0 +1,262 @@
+{
+ "theorem_group": "mobius-cube-C4-substructure",
+ "method": "exact_enumeration",
+ "connectivity_type": "substructure",
+ "topology": "mobius_cube",
+ "structure": "C4",
+ "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+ "semantics_note": "kappa_s: each element of the cut may be a copy of ANY CONNECTED SUBGRAPH of H (not H itself), so kappa_s(G;H) <= kappa(G;H). Copies are subgraphs (not induced) and may overlap; the checker deletes the union of their vertex sets.",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "mobius_cube",
+   "topology_parameters": {
+    "n": 4,
+    "variant": 0
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 16,
+   "exact_value": 2,
+   "num_copies": 384,
+   "checked_combinations": 17900,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000",
+      "0001",
+      "0010"
+     ]
+    },
+    {
+     "vertices": [
+      "0100",
+      "0111",
+      "1011",
+      "1100"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.086115,
+   "num_edges": 32
+  },
+  {
+   "topology": "mobius_cube",
+   "topology_parameters": {
+    "n": 4,
+    "variant": 1
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 16,
+   "exact_value": 2,
+   "num_copies": 396,
+   "checked_combinations": 18500,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000",
+      "0001",
+      "0010"
+     ]
+    },
+    {
+     "vertices": [
+      "0100",
+      "0111",
+      "1011",
+      "1100"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.091421,
+   "num_edges": 32
+  },
+  {
+   "topology": "mobius_cube",
+   "topology_parameters": {
+    "n": 5,
+    "variant": 0
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 32,
+   "exact_value": 3,
+   "num_copies": 1556,
+   "checked_combinations": 1482805,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00000"
+     ]
+    },
+    {
+     "vertices": [
+      "00011",
+      "00110",
+      "00111"
+     ]
+    },
+    {
+     "vertices": [
+      "01010",
+      "01101",
+      "10010",
+      "11101"
+     ]
+    }
+   ],
+   "elapsed_seconds": 11.05721,
+   "num_edges": 80
+  },
+  {
+   "topology": "mobius_cube",
+   "topology_parameters": {
+    "n": 5,
+    "variant": 1
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 32,
+   "exact_value": 3,
+   "num_copies": 1604,
+   "checked_combinations": 1567590,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00000"
+     ]
+    },
+    {
+     "vertices": [
+      "00011",
+      "00110",
+      "00111"
+     ]
+    },
+    {
+     "vertices": [
+      "01010",
+      "01101",
+      "10010",
+      "11101"
+     ]
+    }
+   ],
+   "elapsed_seconds": 11.62805,
+   "num_edges": 80
+  },
+  {
+   "topology": "mobius_cube",
+   "topology_parameters": {
+    "n": 4,
+    "variant": 0
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 6
+   },
+   "num_vertices": 16,
+   "exact_value": 2,
+   "num_copies": 2148,
+   "checked_combinations": 2921,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000"
+     ]
+    },
+    {
+     "vertices": [
+      "0011",
+      "0110",
+      "0111",
+      "1010",
+      "1011"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.152436,
+   "num_edges": 32
+  },
+  {
+   "topology": "mobius_cube",
+   "topology_parameters": {
+    "n": 5,
+    "variant": 1
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 6
+   },
+   "num_vertices": 32,
+   "exact_value": 2,
+   "num_copies": 19288,
+   "checked_combinations": 2222280,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00000",
+      "00001",
+      "00100"
+     ]
+    },
+    {
+     "vertices": [
+      "00010",
+      "00110",
+      "01101",
+      "01110",
+      "11010",
+      "11101"
+     ]
+    }
+   ],
+   "elapsed_seconds": 18.0783,
+   "num_edges": 80
+  }
+ ],
+ "status": "passed",
+ "canonical_structure": "C_l",
+ "structure_parameters": {
+  "l": 4
+ }
+}

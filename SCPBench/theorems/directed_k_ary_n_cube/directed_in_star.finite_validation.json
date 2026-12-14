@@ -1,0 +1,162 @@
+{
+ "theorem_group": "directed-k-ary-n-cube-directed-in-star-structure",
+ "method": "exact_enumeration",
+ "topology": "directed_k_ary_n_cube",
+ "structure": "in-star K_1,t",
+ "topology_definition": "../../definitions/topologies/directed_k_ary_n_cube.json",
+ "structure_definition": "../../definitions/structures/directed_in_star.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "connectivity_criterion": "not strongly connected (directed)",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "directed_k_ary_n_cube",
+   "topology_parameters": {
+    "n": 2,
+    "k": 3
+   },
+   "structure": "directed_in_star",
+   "structure_parameters": {
+    "t": 1
+   },
+   "num_vertices": 9,
+   "exact_value": 2,
+   "num_copies": 18,
+   "checked_combinations": 19,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "00",
+     "leaves": [
+      "02"
+     ],
+     "vertices": [
+      "00",
+      "02"
+     ]
+    },
+    {
+     "center": "00",
+     "leaves": [
+      "20"
+     ],
+     "vertices": [
+      "00",
+      "20"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.000364,
+   "num_edges": 18
+  },
+  {
+   "topology": "directed_k_ary_n_cube",
+   "topology_parameters": {
+    "n": 3,
+    "k": 3
+   },
+   "structure": "directed_in_star",
+   "structure_parameters": {
+    "t": 1
+   },
+   "num_vertices": 27,
+   "exact_value": 3,
+   "num_copies": 81,
+   "checked_combinations": 3355,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "000",
+     "leaves": [
+      "002"
+     ],
+     "vertices": [
+      "000",
+      "002"
+     ]
+    },
+    {
+     "center": "000",
+     "leaves": [
+      "020"
+     ],
+     "vertices": [
+      "000",
+      "020"
+     ]
+    },
+    {
+     "center": "102",
+     "leaves": [
+      "122"
+     ],
+     "vertices": [
+      "102",
+      "122"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.045271,
+   "num_edges": 81
+  },
+  {
+   "topology": "directed_k_ary_n_cube",
+   "topology_parameters": {
+    "n": 3,
+    "k": 3
+   },
+   "structure": "directed_in_star",
+   "structure_parameters": {
+    "t": 2
+   },
+   "num_vertices": 27,
+   "exact_value": 2,
+   "num_copies": 81,
+   "checked_combinations": 115,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "000",
+     "leaves": [
+      "002",
+      "020"
+     ],
+     "vertices": [
+      "000",
+      "002",
+      "020"
+     ]
+    },
+    {
+     "center": "102",
+     "leaves": [
+      "002",
+      "122"
+     ],
+     "vertices": [
+      "002",
+      "102",
+      "122"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.002712,
+   "num_edges": 81
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "directed_in_star"
+}

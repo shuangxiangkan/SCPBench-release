@@ -1,0 +1,27 @@
+{
+  "id": "folded_crossed_cube",
+  "symbol": "FCQ_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "The n-dimensional folded crossed cube FCQ_n is obtained from the crossed cube CQ_n by joining every vertex u = u_{n-1}...u_0 to its complementary vertex bar(u) = bar(u_{n-1})...bar(u_0). Thus V(FCQ_n) = V(CQ_n) and E(FCQ_n) = E(CQ_n) union {u bar(u) : u in V(CQ_n)}.",
+  "example": {
+    "name": "FCQ_2",
+    "n": 2,
+    "vertices": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "edges": [
+      ["00", "01"],
+      ["00", "10"],
+      ["00", "11"],
+      ["01", "10"],
+      ["01", "11"],
+      ["10", "11"]
+    ]
+  },
+  "generator": "folded_crossed_cube"
+}

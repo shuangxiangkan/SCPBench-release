@@ -1,0 +1,90 @@
+{
+ "theorem_group": "alternating-group-graph-K-1-structure",
+ "method": "exact_enumeration",
+ "topology": "alternating_group_graph",
+ "structure": "K_1",
+ "topology_definition": "../../definitions/topologies/alternating_group_graph.json",
+ "structure_definition": "../../definitions/structures/K_1.json",
+ "scope": "finite instances only; this does not prove the general theorem for all n. AG_6 (360 vertices) and larger are beyond exhaustive search.",
+ "instances": [
+  {
+   "topology": "alternating_group_graph",
+   "topology_parameters": {
+    "n": 3
+   },
+   "structure": "K_1",
+   "structure_parameters": {},
+   "num_vertices": 3,
+   "num_edges": 3,
+   "exact_value": 2,
+   "num_copies": 3,
+   "checked_combinations": 4,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "123"
+     ]
+    },
+    {
+     "vertices": [
+      "231"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.000152
+  },
+  {
+   "topology": "alternating_group_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1",
+   "structure_parameters": {},
+   "num_vertices": 12,
+   "num_edges": 24,
+   "exact_value": 4,
+   "num_copies": 12,
+   "checked_combinations": 325,
+   "status": "exact",
+   "expected_formula_value": 4,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234"
+     ]
+    },
+    {
+     "vertices": [
+      "1342"
+     ]
+    },
+    {
+     "vertices": [
+      "2431"
+     ]
+    },
+    {
+     "vertices": [
+      "3412"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.002487
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "K_1",
+ "structure_parameters": {
+  "m": 1
+ }
+}

@@ -1,0 +1,138 @@
+{
+ "theorem_group": "data-center-network-K-m-structure",
+ "method": "exact_enumeration",
+ "topology": "data_center_network",
+ "structure": "K_s",
+ "topology_definition": "../../definitions/topologies/data_center_network.json",
+ "structure_definition": "../../definitions/structures/K_m.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only (DCell D_{m,n}).",
+ "instances": [
+  {
+   "topology": "data_center_network",
+   "topology_parameters": {
+    "m": 1,
+    "n": 4
+   },
+   "structure": "K_m",
+   "structure_parameters": {
+    "m": 3
+   },
+   "exact_value": 2,
+   "num_copies": 20,
+   "checked_combinations": 27,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0,0",
+      "0,1",
+      "0,2"
+     ]
+    },
+    {
+     "vertices": [
+      "1,1",
+      "1,2",
+      "1,3"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.002993,
+   "num_vertices": 20,
+   "num_edges": 40
+  },
+  {
+   "topology": "data_center_network",
+   "topology_parameters": {
+    "m": 1,
+    "n": 5
+   },
+   "structure": "K_m",
+   "structure_parameters": {
+    "m": 3
+   },
+   "exact_value": 3,
+   "num_copies": 60,
+   "checked_combinations": 1879,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0,0",
+      "0,1",
+      "0,2"
+     ]
+    },
+    {
+     "vertices": [
+      "0,0",
+      "0,1",
+      "0,3"
+     ]
+    },
+    {
+     "vertices": [
+      "5,0",
+      "5,1",
+      "5,2"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.021192,
+   "num_vertices": 30,
+   "num_edges": 75
+  },
+  {
+   "topology": "data_center_network",
+   "topology_parameters": {
+    "m": 1,
+    "n": 5
+   },
+   "structure": "K_m",
+   "structure_parameters": {
+    "m": 4
+   },
+   "exact_value": 2,
+   "num_copies": 30,
+   "checked_combinations": 39,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0,0",
+      "0,1",
+      "0,2",
+      "0,3"
+     ]
+    },
+    {
+     "vertices": [
+      "1,1",
+      "1,2",
+      "1,3",
+      "1,4"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.036959,
+   "num_vertices": 30,
+   "num_edges": 75
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "K_m"
+}

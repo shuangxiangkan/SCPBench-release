@@ -1,0 +1,35 @@
+{
+ "theorem_group": "n-k-star-graph-K-m-structure",
+ "statement": {
+  "connectivity": "kappa(S_{n,k}; K_t)",
+  "value": "ceil((n - k)/t) + k - 1",
+  "conditions": [
+   "n, k and t are integers",
+   "2 <= k <= n - 2",
+   "2 <= t <= n - k"
+  ],
+  "plain": "kappa(S_{n,k}; K_t) = kappa_s(S_{n,k}; K_t) = ceil((n-k)/t) + k - 1 for 2 <= k <= n-2 and 2 <= t <= n-k."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of (n, k)-star graph networks",
+  "authors": [
+   "Chunfang Li",
+   "Shangwei Lin",
+   "Shengjia Li"
+  ],
+  "journal": "2018 15th International Symposium on Pervasive Systems, Algorithms and Networks (I-SPAN), IEEE, pp. 240-246",
+  "journal_page": null,
+  "theorem": "Theorems 2 (t = 2) and 3 (3 <= t <= n - k)",
+  "related_papers": []
+ },
+ "graph_family": "n_k_star_graph",
+ "connectivity_type": "structure",
+ "fault_structure": "K_t",
+ "canonical_structure": "K_m",
+ "status": "published",
+ "summary": "Complete-graph structure connectivity of S_{n,k} is ceil((n-k)/t) + k - 1.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/n_k_star_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/K_m.json",
+ "finite_validation": "SCPBench/theorems/n_k_star_graph/K_m.finite_validation.json"
+}

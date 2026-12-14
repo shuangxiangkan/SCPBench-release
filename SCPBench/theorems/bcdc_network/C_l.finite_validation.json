@@ -1,0 +1,103 @@
+{
+ "theorem_group": "bcdc-network-c-l-structure",
+ "method": "exact_enumeration",
+ "topology": "bcdc_network",
+ "structure": "C_k",
+ "topology_definition": "../../definitions/topologies/bcdc_network.json",
+ "structure_definition": "../../definitions/structures/C_l.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only. B_5 (80 vertices) is the smallest in-condition size (n >= 5).",
+ "instances": [
+  {
+   "topology": "bcdc_network",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 6
+   },
+   "num_vertices": 80,
+   "exact_value": 2,
+   "num_copies": 5216,
+   "checked_combinations": 25242,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00000|00001",
+      "00000|00010",
+      "00000|00100",
+      "00000|01000",
+      "00100|01100",
+      "01000|01100"
+     ]
+    },
+    {
+     "vertices": [
+      "10000|10001",
+      "10000|10010",
+      "10000|10100",
+      "10000|11000",
+      "10100|11100",
+      "11000|11100"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.768292,
+   "num_edges": 320
+  },
+  {
+   "topology": "bcdc_network",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 7
+   },
+   "num_vertices": 80,
+   "exact_value": 2,
+   "num_copies": 29664,
+   "checked_combinations": 39480,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00000|00001",
+      "00000|00010",
+      "00000|00100",
+      "00000|01000",
+      "00001|00011",
+      "00011|01001",
+      "01000|01001"
+     ]
+    },
+    {
+     "vertices": [
+      "00001|10011",
+      "10000|10001",
+      "10000|10010",
+      "10000|10100",
+      "10000|11000",
+      "10001|10011",
+      "10010|10011"
+     ]
+    }
+   ],
+   "elapsed_seconds": 3.917839,
+   "num_edges": 320
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "C_l"
+}

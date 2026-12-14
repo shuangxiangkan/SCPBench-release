@@ -1,0 +1,96 @@
+{
+ "theorem_group": "folded-divide-and-swap-cube-K-1-substructure",
+ "method": "exact_enumeration",
+ "connectivity_type": "substructure",
+ "topology": "folded_divide_and_swap_cube",
+ "structure": "K_1",
+ "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+ "semantics_note": "kappa_s: each element of the cut may be a copy of ANY CONNECTED SUBGRAPH of H (not H itself), so kappa_s(G;H) <= kappa(G;H). Copies are subgraphs (not induced) and may overlap; the checker deletes the union of their vertex sets.",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "folded_divide_and_swap_cube",
+   "topology_parameters": {
+    "n": 2
+   },
+   "structure": "K_1",
+   "structure_parameters": {},
+   "num_vertices": 4,
+   "exact_value": 3,
+   "num_copies": 4,
+   "checked_combinations": 11,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 3,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00"
+     ]
+    },
+    {
+     "vertices": [
+      "01"
+     ]
+    },
+    {
+     "vertices": [
+      "10"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.000156,
+   "num_edges": 6
+  },
+  {
+   "topology": "folded_divide_and_swap_cube",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1",
+   "structure_parameters": {},
+   "num_vertices": 16,
+   "exact_value": 4,
+   "num_copies": 16,
+   "checked_combinations": 697,
+   "status": "exact",
+   "expected_formula_value": 4,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 4,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000"
+     ]
+    },
+    {
+     "vertices": [
+      "0001"
+     ]
+    },
+    {
+     "vertices": [
+      "0010"
+     ]
+    },
+    {
+     "vertices": [
+      "0011"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.004163,
+   "num_edges": 32
+  }
+ ],
+ "status": "passed",
+ "canonical_structure": "K_1",
+ "structure_parameters": {
+  "m": 1
+ }
+}

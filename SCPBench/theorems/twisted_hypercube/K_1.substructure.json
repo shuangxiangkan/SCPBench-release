@@ -1,0 +1,34 @@
+{
+ "theorem_group": "twisted-hypercube-K-1-substructure",
+ "statement": {
+  "connectivity": "kappa_s(H_n; K_1)",
+  "value": "n",
+  "conditions": [
+   "n is an integer",
+   "n >= 3"
+  ],
+  "plain": "kappa(H_n; K_1) = kappa_s(H_n; K_1) = kappa(H_n) = n for n >= 3."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of twisted hypercubes",
+  "authors": [
+   "Dong Li",
+   "Xiaolan Hu",
+   "Huiqing Liu"
+  ],
+  "journal": "arXiv:1803.08408v1 [math.CO] (2018)",
+  "journal_page": null,
+  "theorem": "Section 4 preamble (K_1 = P_1; kappa(H_n) = n)",
+  "related_papers": []
+ },
+ "graph_family": "twisted_hypercube",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1",
+ "canonical_structure": "K_1",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: K_1-structure connectivity of H_n equals the ordinary connectivity n.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/twisted_hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1.json",
+ "finite_validation": "SCPBench/theorems/twisted_hypercube/K_1.substructure_validation.json"
+}

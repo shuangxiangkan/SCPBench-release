@@ -1,0 +1,48 @@
+{
+ "theorem_group": "bubble-sort-star-graph-K-1-1-structure",
+ "statement": {
+  "connectivity": "kappa(BS_n; K_1,1)",
+  "value": "2n - 3",
+  "conditions": [
+   "n is an integer",
+   "n >= 4"
+  ],
+  "plain": "kappa(BS_n; K_1,1) = 2n - 3 for n >= 4."
+ },
+ "source": {
+  "paper": "Structure Fault Tolerance of Bubble-Sort Star Graphs",
+  "authors": [
+   "Lantao You",
+   "Jianfeng Jiang",
+   "Yuejuan Han"
+  ],
+  "journal": "Information 14(2) (2023) 120",
+  "theorem": "Theorem 2",
+  "related_papers": []
+ },
+ "graph_family": "bubble_sort_star_graph",
+ "connectivity_type": "structure",
+ "fault_structure": "K_1,1",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ },
+ "status": "published",
+ "summary": "K_1,1-structure connectivity of BS_n is 2n - 3; boundary case at n = 4, where the exact value is 4.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/bubble_sort_star_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": null,
+ "boundary_case": {
+  "topology_parameters": {
+   "n": 4
+  },
+  "structure_parameters": {
+   "m": 1
+  },
+  "formula_value": 5,
+  "exact_value": 4,
+  "details": "boundary-cases/README.md",
+  "solver_output": "boundary-cases/bubble_sort_star_graph_BS4_K11.json"
+ }
+}

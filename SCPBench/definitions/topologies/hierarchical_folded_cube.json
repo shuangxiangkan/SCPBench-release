@@ -1,0 +1,28 @@
+{
+  "id": "hierarchical_folded_cube",
+  "symbol": "HFQ_n",
+  "parameters": ["n"],
+  "definition": "The hierarchical folded cube HFQ_n consists of 2^n clusters T_alpha, each isomorphic to the folded cube FQ_n. A vertex is a pair (alpha,d) of n-bit strings. Vertices (alpha,d) and (beta,q) are adjacent when: alpha = beta and d,q differ in one bit; alpha = beta and d is the complement of q; alpha != beta, alpha = d, and beta = q is the complement of alpha; or alpha != beta, alpha != d, and (beta,q) = (d,alpha).",
+  "example": {
+    "name": "HFQ_2",
+    "n": 2,
+    "vertices": [
+      "00|00", "00|01", "00|10", "00|11", "01|00", "01|01", "01|10", "01|11",
+      "10|00", "10|01", "10|10", "10|11", "11|00", "11|01", "11|10", "11|11"
+    ],
+    "edges": [
+      ["00|00", "00|01"], ["00|00", "00|10"], ["00|00", "00|11"], ["00|00", "11|11"],
+      ["00|01", "00|10"], ["00|01", "00|11"], ["00|01", "01|00"],
+      ["00|10", "00|11"], ["00|10", "10|00"], ["00|11", "11|00"],
+      ["01|00", "01|01"], ["01|00", "01|10"], ["01|00", "01|11"],
+      ["01|01", "01|10"], ["01|01", "01|11"], ["01|01", "10|10"],
+      ["01|10", "01|11"], ["01|10", "10|01"], ["01|11", "11|01"],
+      ["10|00", "10|01"], ["10|00", "10|10"], ["10|00", "10|11"],
+      ["10|01", "10|10"], ["10|01", "10|11"], ["10|10", "10|11"],
+      ["10|11", "11|10"], ["11|00", "11|01"], ["11|00", "11|10"],
+      ["11|00", "11|11"], ["11|01", "11|10"], ["11|01", "11|11"],
+      ["11|10", "11|11"]
+    ]
+  },
+  "generator": "hierarchical_folded_cube"
+}

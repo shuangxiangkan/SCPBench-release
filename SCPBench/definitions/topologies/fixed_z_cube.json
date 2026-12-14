@@ -1,0 +1,39 @@
+{
+  "id": "fixed_z_cube",
+  "symbol": "Z_{n,k}",
+  "parameters": [
+    "n",
+    "k"
+  ],
+  "definition": "Fix k >= 0. Z_{1,k} is K_2. For n >= 2, Z_{n,k} consists of two copies 0Z_{n-1,k} and 1Z_{n-1,k}, with 0x joined to 1phi_k(x). For a d-bit x, phi_k is the identity when d <= k; when k < d <= 2k it XORs the first d-k bits with the last d-k bits; and when d >= 2k+1 it XORs the first k bits with the last k bits, leaving all other bits unchanged.",
+  "example": {
+    "name": "Z_{3,1}",
+    "n": 3,
+    "k": 1,
+    "vertices": [
+      "000",
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110",
+      "111"
+    ],
+    "edges": [
+      ["000", "001"],
+      ["000", "010"],
+      ["000", "100"],
+      ["001", "011"],
+      ["001", "111"],
+      ["010", "011"],
+      ["010", "110"],
+      ["011", "101"],
+      ["100", "101"],
+      ["100", "110"],
+      ["101", "111"],
+      ["110", "111"]
+    ]
+  },
+  "generator": "fixed_z_cube"
+}

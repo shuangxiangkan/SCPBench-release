@@ -1,0 +1,35 @@
+{
+  "theorem_group": "enhanced-hypercube-K-1-2-substructure",
+  "method": "exact_enumeration",
+  "topology": "enhanced_hypercube",
+  "structure": "K_1,2",
+  "topology_definition": "../../definitions/topologies/enhanced_hypercube.json",
+  "structure_definition": "../../definitions/structures/K_1_m.json",
+  "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+  "scope": "Finite instances only; this does not prove the general theorem.",
+  "instances": [{
+    "topology": "enhanced_hypercube",
+    "topology_parameters": {"n": 5, "k": 2},
+    "structure": "K_1,m",
+    "structure_parameters": {"m": 2},
+    "num_vertices": 32,
+    "num_edges": 96,
+    "exact_value": 3,
+    "num_copies": 608,
+    "checked_combinations": 19205701,
+    "status": "exact",
+    "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+    "expected_formula_value": 3,
+    "matches_theorem_formula": true,
+    "checker_version": "scpbench-exact",
+    "witness": [
+      {"vertices": ["00000", "00001", "00010"]},
+      {"vertices": ["00100", "01011", "01100"]},
+      {"vertices": ["00111", "10011", "10111"]}
+    ]
+  }],
+  "status": "passed",
+  "connectivity_type": "substructure",
+  "canonical_structure": "K_1,m",
+  "structure_parameters": {"m": 2}
+}

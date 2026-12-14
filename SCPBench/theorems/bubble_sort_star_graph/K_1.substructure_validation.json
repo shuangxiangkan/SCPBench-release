@@ -1,0 +1,64 @@
+{
+ "theorem_group": "bubble-sort-star-graph-K-1-substructure",
+ "method": "exact_enumeration",
+ "connectivity_type": "substructure",
+ "topology": "bubble_sort_star_graph",
+ "structure": "K_1",
+ "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+ "semantics_note": "kappa_s: each element of the cut may be a copy of ANY CONNECTED SUBGRAPH of H (not H itself), so kappa_s(G;H) <= kappa(G;H). Copies are subgraphs (not induced) and may overlap; the checker deletes the union of their vertex sets.",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "bubble_sort_star_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1",
+   "structure_parameters": {},
+   "num_vertices": 24,
+   "exact_value": 5,
+   "num_copies": 24,
+   "checked_combinations": 16450,
+   "status": "exact",
+   "expected_formula_value": 5,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 5,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234"
+     ]
+    },
+    {
+     "vertices": [
+      "1342"
+     ]
+    },
+    {
+     "vertices": [
+      "2314"
+     ]
+    },
+    {
+     "vertices": [
+      "3124"
+     ]
+    },
+    {
+     "vertices": [
+      "4321"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.105356,
+   "num_edges": 60
+  }
+ ],
+ "status": "passed",
+ "canonical_structure": "K_1",
+ "structure_parameters": {
+  "m": 1
+ }
+}

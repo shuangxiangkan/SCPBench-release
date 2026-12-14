@@ -1,0 +1,37 @@
+{
+  "id": "hypercube",
+  "symbol": "Q_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "For an integer n >= 1, the n-dimensional hypercube Q_n is the graph with vertex set {0,1}^n. Two vertices u and v are adjacent if and only if u and v differ in exactly one coordinate.",
+  "example": {
+    "name": "Q_2",
+    "n": 2,
+    "vertices": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "edges": [
+      [
+        "00",
+        "01"
+      ],
+      [
+        "00",
+        "10"
+      ],
+      [
+        "01",
+        "11"
+      ],
+      [
+        "10",
+        "11"
+      ]
+    ]
+  },
+  "generator": "hypercube"
+}

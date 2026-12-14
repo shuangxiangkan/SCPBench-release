@@ -1,0 +1,34 @@
+{
+ "theorem_group": "q-plus-cayley-graph-K-1-m-substructure",
+ "statement": {
+  "connectivity": "kappa_s(Q_n^+(q); K_{1,m})",
+  "value": "ceil((n + 1)/2)",
+  "conditions": [
+   "n, q and m are integers",
+   "n > 6",
+   "5 <= q <= n",
+   "2 <= m <= n - 1"
+  ],
+  "plain": "The star-substructure connectivity of Q_n^+(q) is ceil((n+1)/2)."
+ },
+ "source": {
+  "paper": "Structure connectivity of a class of Cayley graph",
+  "authors": [
+   "Lina Ba",
+   "Chunsong Bai"
+  ],
+  "journal": "International Journal of Computer Mathematics: Computer Systems Theory 10(1-2) (2025) 1-12",
+  "doi": "10.1080/23799927.2024.2424746",
+  "theorem": "Theorem 4.5"
+ },
+ "graph_family": "q_plus_cayley_graph",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_{1,m}",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Star-substructure connectivity of Q_n^+ Cayley graphs.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/q_plus_cayley_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": null
+}

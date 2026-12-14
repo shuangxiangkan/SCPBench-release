@@ -1,0 +1,32 @@
+{
+ "theorem_group": "circulant-graph-connected-graph-H-structure",
+ "statement": {
+  "connectivity": "kappa(Cir(n, Omega); H)",
+  "value": null,
+  "conditions": [
+   "No closed formula: the source gives equivalence conditions, not a value."
+  ],
+  "plain": "The source characterises WHEN kappa_s(G; K_1,m) = 1 (Theorem 2.4, an equivalence), rather than giving a formula for a general connected H."
+ },
+ "source": {
+  "paper": "Structure and substructure connectivity of circulant graphs and hypercubes",
+  "authors": [
+   "T. Tamizh Chelvam",
+   "M. Sivagami"
+  ],
+  "journal": "Arab Journal of Mathematical Sciences 27(1) (2021)",
+  "theorem": "Theorem 2.4 (an equivalence, not a formula)",
+  "related_papers": []
+ },
+ "graph_family": "circulant_graph",
+ "connectivity_type": "structure",
+ "fault_structure": "connected_graph_H",
+ "canonical_structure": "connected_graph_H",
+ "status": "catalog_stub",
+ "formula_status": "not_determined_in_source",
+ "summary": "No closed formula: the source gives an equivalence condition, not a value for general H.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/circulant_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/connected_graph_H.json",
+ "finite_validation": null
+}

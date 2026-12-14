@@ -1,0 +1,36 @@
+{
+  "id": "bcdc_network",
+  "symbol": "B_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "The n-dimensional BCDC network B_n is a server-centric data center network. As characterised in Ba and Zhang (arXiv:2212.13003, Lemma 4.2(iii)), B_n is the line graph of the n-dimensional crossed cube CQ_n: its vertices are the edges of CQ_n, and two vertices are adjacent iff the corresponding edges of CQ_n share an endpoint. B_n is (2n-2)-regular with n*2^(n-1) vertices and kappa(B_n) = 2n-2. The neighbourhood of any vertex induces two disjoint copies of K_{n-1} (Lemma 4.4).",
+  "example": {
+    "instance": "B_2 (line graph of CQ_2 = C_4)",
+    "vertices": [
+      "00|01",
+      "00|10",
+      "01|11",
+      "10|11"
+    ],
+    "edges": [
+      [
+        "00|01",
+        "00|10"
+      ],
+      [
+        "00|01",
+        "01|11"
+      ],
+      [
+        "00|10",
+        "10|11"
+      ],
+      [
+        "01|11",
+        "10|11"
+      ]
+    ]
+  },
+  "generator": "bcdc_network"
+}

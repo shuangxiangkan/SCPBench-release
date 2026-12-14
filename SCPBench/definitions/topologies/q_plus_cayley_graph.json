@@ -1,0 +1,14 @@
+{
+  "id": "q_plus_cayley_graph",
+  "symbol": "Q_n^+(q)",
+  "parameters": ["n", "q"],
+  "definition": "Let e_1,...,e_n be the standard basis of Z_2^n and E_q=e_1+...+e_q. The graph Q_n^+(q) is Cay(Z_2^n,{e_1,...,e_n,E_q}); hence two binary strings are adjacent when they differ in one coordinate or in exactly the designated first q coordinates. The paper assumes n >= 5 and 5 <= q <= n.",
+  "example": {
+    "name": "Q_3^+(3)",
+    "n": 3,
+    "q": 3,
+    "vertices": ["000", "001", "010", "011", "100", "101", "110", "111"],
+    "edges": [["000", "001"], ["000", "010"], ["000", "100"], ["000", "111"], ["001", "011"], ["001", "101"], ["001", "110"], ["010", "011"], ["010", "101"], ["010", "110"], ["011", "100"], ["011", "111"], ["100", "101"], ["100", "110"], ["101", "111"], ["110", "111"]]
+  },
+  "generator": "q_plus_cayley_graph"
+}

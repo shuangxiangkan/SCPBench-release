@@ -1,0 +1,36 @@
+{
+ "theorem_group": "folded-locally-twisted-cube-C-l-structure",
+ "statement": {
+  "connectivity": "kappa(FLTQ_n; C_2k)",
+  "value": "ceil((n + 1)/k)",
+  "conditions": [
+   "n and k are integers",
+   "n >= 6",
+   "5 <= k <= n",
+   "writing n + 1 = kq + r, the condition 0 < r < k - 1 must hold"
+  ],
+  "plain": "kappa(FLTQ_n; C_2k) = kappa_s(FLTQ_n; C_2k) = ceil((n+1)/k) for n >= 6 and 5 <= k <= n, provided n + 1 = kq + r with 0 < r < k - 1."
+ },
+ "source": {
+  "paper": "Structure connectivity of folded locally twisted cubes",
+  "authors": [
+   "Lina Ba"
+  ],
+  "journal": "International Journal of Computer Mathematics: Computer Systems Theory 10(1-2) (2025) 32-43",
+  "journal_page": null,
+  "theorem": "Theorem 5.5",
+  "related_papers": [
+   "Super fault-tolerance assessment of locally twisted cubes based on the structure connectivity"
+  ]
+ },
+ "graph_family": "folded_locally_twisted_cube",
+ "connectivity_type": "structure",
+ "fault_structure": "C_2k",
+ "canonical_structure": "C_l",
+ "status": "published",
+ "summary": "Even-cycle structure connectivity of FLTQ_n is ceil((n+1)/k), under a remainder condition.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/folded_locally_twisted_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/C_l.json",
+ "finite_validation": null
+}

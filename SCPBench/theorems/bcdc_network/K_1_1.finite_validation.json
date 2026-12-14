@@ -1,0 +1,144 @@
+{
+ "theorem_group": "bcdc-network-k-1-1-structure",
+ "method": "exact_enumeration",
+ "topology": "bcdc_network",
+ "structure": "K_1,1",
+ "topology_definition": "../../definitions/topologies/bcdc_network.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only. B_4 has 32 vertices and B_5 has 80; B_6 has 192 and is beyond reach for the larger cut sizes.",
+ "instances": [
+  {
+   "topology": "bcdc_network",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 32,
+   "exact_value": 4,
+   "num_copies": 96,
+   "checked_combinations": 150289,
+   "status": "exact",
+   "expected_formula_value": 4,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "0000|0001",
+     "leaves": [
+      "0000|0010"
+     ],
+     "vertices": [
+      "0000|0001",
+      "0000|0010"
+     ]
+    },
+    {
+     "center": "0000|0001",
+     "leaves": [
+      "0000|0100"
+     ],
+     "vertices": [
+      "0000|0001",
+      "0000|0100"
+     ]
+    },
+    {
+     "center": "0010|1010",
+     "leaves": [
+      "1000|1010"
+     ],
+     "vertices": [
+      "0010|1010",
+      "1000|1010"
+     ]
+    },
+    {
+     "center": "1000|1001",
+     "leaves": [
+      "1000|1100"
+     ],
+     "vertices": [
+      "1000|1001",
+      "1000|1100"
+     ]
+    }
+   ],
+   "elapsed_seconds": 1.125988,
+   "num_edges": 96
+  },
+  {
+   "topology": "bcdc_network",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 80,
+   "exact_value": 4,
+   "num_copies": 320,
+   "checked_combinations": 6180266,
+   "status": "exact",
+   "expected_formula_value": 4,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "00000|00001",
+     "leaves": [
+      "00000|00010"
+     ],
+     "vertices": [
+      "00000|00001",
+      "00000|00010"
+     ]
+    },
+    {
+     "center": "00000|00100",
+     "leaves": [
+      "00000|01000"
+     ],
+     "vertices": [
+      "00000|00100",
+      "00000|01000"
+     ]
+    },
+    {
+     "center": "10000|10001",
+     "leaves": [
+      "10000|10010"
+     ],
+     "vertices": [
+      "10000|10001",
+      "10000|10010"
+     ]
+    },
+    {
+     "center": "10000|10100",
+     "leaves": [
+      "10000|11000"
+     ],
+     "vertices": [
+      "10000|10100",
+      "10000|11000"
+     ]
+    }
+   ],
+   "elapsed_seconds": 112.842379,
+   "num_edges": 320
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ }
+}

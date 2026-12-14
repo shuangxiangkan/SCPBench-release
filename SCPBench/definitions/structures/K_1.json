@@ -1,0 +1,12 @@
+{
+  "id": "K_1",
+  "symbol": "K_1",
+  "definition": "K_1 is the one-vertex graph with no edges.",
+  "example": {
+    "vertices": [
+      "v"
+    ],
+    "edges": []
+  },
+  "recognizer": "single_vertex"
+}

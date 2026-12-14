@@ -1,0 +1,35 @@
+{
+ "theorem_group": "folded-locally-twisted-cube-K-1-m-substructure",
+ "statement": {
+  "connectivity": "kappa_s(FLTQ_n; K_1,m)",
+  "value": "ceil((n + 1)/2)",
+  "conditions": [
+   "n and m are integers",
+   "n >= 9",
+   "2 <= m <= n/2"
+  ],
+  "plain": "kappa(FLTQ_n; K_1,m) = kappa_s(FLTQ_n; K_1,m) = ceil((n+1)/2) for n >= 9 and 2 <= m <= n/2."
+ },
+ "source": {
+  "paper": "Structure connectivity of folded locally twisted cubes",
+  "authors": [
+   "Lina Ba"
+  ],
+  "journal": "International Journal of Computer Mathematics: Computer Systems Theory 10(1-2) (2025) 32-43",
+  "journal_page": null,
+  "theorem": "Theorem 4.5",
+  "related_papers": [
+   "Super fault-tolerance assessment of locally twisted cubes based on the structure connectivity"
+  ]
+ },
+ "graph_family": "folded_locally_twisted_cube",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1,m",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: Star-structure connectivity of FLTQ_n is ceil((n+1)/2), independent of m.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/folded_locally_twisted_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": null
+}

@@ -1,0 +1,51 @@
+{
+ "theorem_group": "complete-bipartite-graph-K-1-m-structure",
+ "method": "exact_enumeration",
+ "topology": "complete_bipartite_graph",
+ "structure": "K_1,m",
+ "topology_definition": "../../definitions/topologies/complete_bipartite_graph.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "scope": "Finite legal instance only; this does not prove the general theorem.",
+ "instances": [
+  {
+   "topology": "complete_bipartite_graph",
+   "topology_parameters": {
+    "n1": 2,
+    "n2": 3
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 5,
+   "num_edges": 6,
+   "exact_value": 1,
+   "num_copies": 9,
+   "checked_combinations": 7,
+   "status": "exact",
+   "expected_formula_value": 1,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "R:0",
+     "leaves": [
+      "L:0",
+      "L:1"
+     ],
+     "vertices": [
+      "L:0",
+      "L:1",
+      "R:0"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.000177
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "K_1,m"
+}

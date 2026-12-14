@@ -1,0 +1,196 @@
+{
+ "theorem_group": "k-ary-n-cube-K-1-structure",
+ "method": "exact_enumeration",
+ "topology": "k_ary_n_cube",
+ "structure": "K_1",
+ "topology_definition": "../../definitions/topologies/k_ary_n_cube.json",
+ "structure_definition": "../../definitions/structures/K_1.json",
+ "scope": "finite instances only; this does not prove the general theorem for all n and k. Instances with more than 27 vertices were skipped as too large for exhaustive search.",
+ "instances": [
+  {
+   "topology": "k_ary_n_cube",
+   "topology_parameters": {
+    "n": 2,
+    "k": 3
+   },
+   "structure": "K_1",
+   "structure_parameters": {},
+   "num_vertices": 9,
+   "num_edges": 18,
+   "exact_value": 4,
+   "num_copies": 9,
+   "checked_combinations": 147,
+   "status": "exact",
+   "expected_formula_value": 4,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00"
+     ]
+    },
+    {
+     "vertices": [
+      "01"
+     ]
+    },
+    {
+     "vertices": [
+      "12"
+     ]
+    },
+    {
+     "vertices": [
+      "22"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.001008
+  },
+  {
+   "topology": "k_ary_n_cube",
+   "topology_parameters": {
+    "n": 2,
+    "k": 4
+   },
+   "structure": "K_1",
+   "structure_parameters": {},
+   "num_vertices": 16,
+   "num_edges": 32,
+   "exact_value": 4,
+   "num_copies": 16,
+   "checked_combinations": 818,
+   "status": "exact",
+   "expected_formula_value": 4,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00"
+     ]
+    },
+    {
+     "vertices": [
+      "02"
+     ]
+    },
+    {
+     "vertices": [
+      "11"
+     ]
+    },
+    {
+     "vertices": [
+      "31"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.005308
+  },
+  {
+   "topology": "k_ary_n_cube",
+   "topology_parameters": {
+    "n": 2,
+    "k": 5
+   },
+   "structure": "K_1",
+   "structure_parameters": {},
+   "num_vertices": 25,
+   "num_edges": 50,
+   "exact_value": 4,
+   "num_copies": 25,
+   "checked_combinations": 2953,
+   "status": "exact",
+   "expected_formula_value": 4,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00"
+     ]
+    },
+    {
+     "vertices": [
+      "02"
+     ]
+    },
+    {
+     "vertices": [
+      "11"
+     ]
+    },
+    {
+     "vertices": [
+      "41"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.022722
+  },
+  {
+   "topology": "k_ary_n_cube",
+   "topology_parameters": {
+    "n": 3,
+    "k": 3
+   },
+   "structure": "K_1",
+   "structure_parameters": {},
+   "num_vertices": 27,
+   "num_edges": 81,
+   "exact_value": 6,
+   "num_copies": 27,
+   "checked_combinations": 107321,
+   "status": "exact",
+   "expected_formula_value": 6,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "000"
+     ]
+    },
+    {
+     "vertices": [
+      "001"
+     ]
+    },
+    {
+     "vertices": [
+      "012"
+     ]
+    },
+    {
+     "vertices": [
+      "022"
+     ]
+    },
+    {
+     "vertices": [
+      "102"
+     ]
+    },
+    {
+     "vertices": [
+      "202"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.705808
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "K_1",
+ "structure_parameters": {
+  "m": 1
+ }
+}

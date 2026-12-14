@@ -1,0 +1,36 @@
+{
+ "theorem_group": "fully-connected-cubic-network-K-1-1-structure",
+ "statement": {
+  "connectivity": "kappa(FC_n; K_1,1)",
+  "value": "3",
+  "conditions": [
+   "n is an integer",
+   "n >= 2"
+  ],
+  "plain": "kappa(FC_n; K_1,1) = kappa_s(FC_n; K_1,1) = 3 for n >= 2."
+ },
+ "source": {
+  "paper": "Structure Fault Tolerance of Fully Connected Cubic Networks",
+  "authors": [
+   "Eminjan Sabir",
+   "Cheng-Kuan Lin"
+  ],
+  "journal": "Mathematics 13(9) (2025) 1532",
+  "journal_page": null,
+  "theorem": "Theorem 2",
+  "related_papers": []
+ },
+ "graph_family": "fully_connected_cubic_network",
+ "connectivity_type": "structure",
+ "fault_structure": "K_1,1",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ },
+ "status": "published",
+ "summary": "K_1,1-structure connectivity of FC_n is 3.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/fully_connected_cubic_network.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/fully_connected_cubic_network/K_1_1.finite_validation.json"
+}

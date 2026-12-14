@@ -1,0 +1,33 @@
+{
+ "theorem_group": "complete-bipartite-graph-K-1-m-structure",
+ "statement": {
+  "connectivity": "kappa(K_{n_1,n_2}; K_{1,m})",
+  "value": "ceil(n_1/m)",
+  "conditions": [
+   "n_1, n_2 and m are positive integers",
+   "m <= n_1 <= n_2"
+  ],
+  "plain": "kappa(K_{n_1,n_2};K_{1,m})=ceil(n_1/m) when m<=n_1<=n_2."
+ },
+ "source": {
+  "paper": "The structure fault-tolerability analysis of product graphs",
+  "authors": [
+   "Huifen Ge",
+   "Shumin Zhang",
+   "Chengfu Ye"
+  ],
+  "journal": "Journal of the Chinese Institute of Engineers (2026)",
+  "doi": "10.1080/02533839.2026.2649560",
+  "theorem": "Theorem 2.2"
+ },
+ "graph_family": "complete_bipartite_graph",
+ "connectivity_type": "structure",
+ "fault_structure": "K_{1,m}",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Star-structure connectivity of complete bipartite graphs.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/complete_bipartite_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/complete_bipartite_graph/K_1_m.finite_validation.json"
+}

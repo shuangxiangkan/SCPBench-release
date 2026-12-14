@@ -1,0 +1,35 @@
+{
+ "theorem_group": "exchanged-hypercube-K-1-m-substructure",
+ "statement": {
+  "connectivity": "kappa_s(EH(s,t); K_1,r)",
+  "value": "ceil(s/2) + 1",
+  "conditions": [
+   "s, t and r are integers",
+   "t >= s >= 3",
+   "2 <= r <= t + 1"
+  ],
+  "plain": "kappa_s(EH(s,t); K_1,r) = ceil(s/2) + 1 for t >= s >= 3 and 2 <= r <= t + 1."
+ },
+ "source": {
+  "paper": "Star and h-step-limited star connectivity of exchanged hypercubes",
+  "authors": [
+   "Kaige Pan"
+  ],
+  "journal": "Information and Computation 311 (2026) 105478",
+  "doi": "10.1016/j.ic.2026.105478",
+  "theorem": "Theorem 2",
+  "related_papers": [
+   "Structure Fault Tolerance of Exchanged Hypercube"
+  ]
+ },
+ "graph_family": "exchanged_hypercube",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1,r",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Star-substructure connectivity of EH(s,t) has the same value as the structure case but a wider admissible star range.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/exchanged_hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/exchanged_hypercube/K_1_m.substructure_validation.json"
+}

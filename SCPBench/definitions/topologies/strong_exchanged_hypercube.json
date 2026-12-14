@@ -1,0 +1,39 @@
+{
+  "id": "strong_exchanged_hypercube",
+  "symbol": "SEH(s,t)",
+  "parameters": [
+    "s",
+    "t"
+  ],
+  "definition": "The strong exchanged hypercube is an exchanged-hypercube variant obtained from binary strings partitioned into coordinate groups, with hypercube edges inside groups and additional exchange edges between groups according to the strong exchanged-hypercube rule.",
+  "example": {
+    "name": "SEH(1,1) example",
+    "s": 1,
+    "t": 1,
+    "vertices": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "edges": [
+      [
+        "00",
+        "01"
+      ],
+      [
+        "00",
+        "10"
+      ],
+      [
+        "01",
+        "11"
+      ],
+      [
+        "10",
+        "11"
+      ]
+    ]
+  },
+  "generator": "strong_exchanged_hypercube"
+}

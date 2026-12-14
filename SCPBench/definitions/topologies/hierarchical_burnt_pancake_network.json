@@ -1,0 +1,18 @@
+{
+  "id": "hierarchical_burnt_pancake_network",
+  "symbol": "HBP_n",
+  "parameters": ["n"],
+  "definition": "The n-dimensional hierarchical burnt pancake network HBP_n consists of 2^n * n! vertex-disjoint modules, one for each signed permutation x of [n], with every module isomorphic to the burnt pancake graph BP_n. A vertex is a pair (x,y) of signed permutations. Within a module, (x,y) is adjacent to (x,y^i) for each signed prefix reversal i in [1,n]. Its unique external neighbor is (y,x) when x != y, and (x^n,x^n) when x = y, where x^n is the signed reversal of the whole of x. HBP_n is (n+1)-regular with (2^n * n!)^2 vertices.",
+  "example": {
+    "name": "HBP_1",
+    "n": 1,
+    "vertices": ["+1|+1", "+1|-1", "-1|+1", "-1|-1"],
+    "edges": [
+      ["+1|+1", "+1|-1"],
+      ["+1|+1", "-1|-1"],
+      ["+1|-1", "-1|+1"],
+      ["-1|+1", "-1|-1"]
+    ]
+  },
+  "generator": "hierarchical_burnt_pancake_network"
+}

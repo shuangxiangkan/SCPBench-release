@@ -1,0 +1,33 @@
+{
+ "theorem_group": "pancake-graph-P-l-structure",
+ "statement": {
+  "connectivity": "kappa(P_n; P_l)",
+  "value": "n - 1 if 1 <= l <= 4; n - 2 if l = 5; n - 3 if l = 6; floor(n/2) if l = 7 or 8",
+  "conditions": [
+   "n and l are integers",
+   "n >= 5",
+   "1 <= l <= 8"
+  ],
+  "plain": "kappa(P_n; P_l) = kappa_s(P_n; P_l) = n - 1 for 1 <= l <= 4; = n - 2 for l = 5; = n - 3 for l = 6; = floor(n/2) for l = 7, 8; for n >= 5."
+ },
+ "source": {
+  "paper": "On the super substructure connectivity of pancake graphs",
+  "authors": [
+   "Liqing Lin",
+   "Li Wang"
+  ],
+  "journal": "Journal of Applied Mathematics and Computing 72 (2026) 242",
+  "doi": "10.1007/s12190-026-02900-1",
+  "theorem": "Theorem 1.7"
+ },
+ "graph_family": "pancake_graph",
+ "connectivity_type": "structure",
+ "fault_structure": "P_l",
+ "canonical_structure": "P_l",
+ "status": "published",
+ "summary": "Path-structure connectivity of pancake graphs for paths on at most eight vertices.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/pancake_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/P_l.json",
+ "finite_validation": "SCPBench/theorems/pancake_graph/P_l.finite_validation.json"
+}

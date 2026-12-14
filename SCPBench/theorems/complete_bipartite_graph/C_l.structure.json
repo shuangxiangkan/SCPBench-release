@@ -1,0 +1,35 @@
+{
+ "theorem_group": "complete-bipartite-graph-C-l-structure",
+ "statement": {
+  "connectivity": "kappa(K_{n_1,n_2}; C_{2t})",
+  "value": "n_1/t",
+  "conditions": [
+   "n_1, n_2 and t are positive integers",
+   "2 <= t",
+   "t divides n_1",
+   "n_1 <= n_2 - 2"
+  ],
+  "plain": "For C_{2t}, if t divides n_1 and n_1<=n_2-2, cycle-structure connectivity is n_1/t."
+ },
+ "source": {
+  "paper": "The structure fault-tolerability analysis of product graphs",
+  "authors": [
+   "Huifen Ge",
+   "Shumin Zhang",
+   "Chengfu Ye"
+  ],
+  "journal": "Journal of the Chinese Institute of Engineers (2026)",
+  "doi": "10.1080/02533839.2026.2649560",
+  "theorem": "Theorem 2.4"
+ },
+ "graph_family": "complete_bipartite_graph",
+ "connectivity_type": "structure",
+ "fault_structure": "C_{2t}",
+ "canonical_structure": "C_l",
+ "status": "published",
+ "summary": "Even-cycle structure connectivity of complete bipartite graphs.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/complete_bipartite_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/C_l.json",
+ "finite_validation": "SCPBench/theorems/complete_bipartite_graph/C_l.finite_validation.json"
+}

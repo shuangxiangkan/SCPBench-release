@@ -1,0 +1,33 @@
+{
+ "theorem_group": "folded-crossed-cube-K-1-m-2025-base-structure",
+ "statement": {
+  "connectivity": "kappa(FCQ_n; K_{1,m})",
+  "value": "ceil((n + 1)/2)",
+  "conditions": [
+   "n and m are integers",
+   "n >= 8",
+   "2 <= m <= n/2"
+  ],
+  "plain": "kappa(FCQ_n;K_{1,m})=ceil((n+1)/2) for n>=8 and 2<=m<=n/2."
+ },
+ "source": {
+  "paper": "Structure connectivity of folded cross cubes",
+  "authors": [
+   "Lina Ba",
+   "Heping Zhang"
+  ],
+  "journal": "The Computer Journal 68(5) (2025) 502-509",
+  "doi": "10.1093/comjnl/bxae127",
+  "theorem": "Theorem 3.10"
+ },
+ "graph_family": "folded_crossed_cube",
+ "connectivity_type": "structure",
+ "fault_structure": "K_{1,m}",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Star-structure connectivity of folded crossed cubes in the base range.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/folded_crossed_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": null
+}

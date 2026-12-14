@@ -1,0 +1,38 @@
+{
+  "id": "T_l",
+  "symbol": "T_l",
+  "parameters": [
+    "l"
+  ],
+  "definition": "T_l denotes an l-leaves 2-step star: it is obtained from the star K_{1,l} by subdividing each edge once, so each leaf is at distance two from the center.",
+  "example": {
+    "name": "T_2",
+    "vertices": [
+      "c",
+      "m1",
+      "m2",
+      "l1",
+      "l2"
+    ],
+    "edges": [
+      [
+        "c",
+        "m1"
+      ],
+      [
+        "m1",
+        "l1"
+      ],
+      [
+        "c",
+        "m2"
+      ],
+      [
+        "m2",
+        "l2"
+      ]
+    ]
+  },
+  "recognizer": "two_step_star(leaves=l)",
+  "copy_semantics": "A copy of this structure in a host graph is any subgraph isomorphic to it (following the structure-connectivity literature); the copy need not be an induced subgraph of the host graph."
+}

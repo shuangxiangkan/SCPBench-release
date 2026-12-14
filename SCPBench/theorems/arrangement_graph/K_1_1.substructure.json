@@ -1,0 +1,37 @@
+{
+ "theorem_group": "arrangement-graph-K-1-1-substructure",
+ "statement": {
+  "connectivity": "kappa_s(A_{n,k}; K_1,1)",
+  "value": "k * ceil((n - k)/2)",
+  "conditions": [
+   "n and k are integers",
+   "k >= 3",
+   "n >= k + 2"
+  ],
+  "plain": "kappa(A_{n,k}; K_1,1) = kappa_s(A_{n,k}; K_1,1) = k * ceil((n-k)/2) for k >= 3 and n >= k + 2."
+ },
+ "source": {
+  "paper": "Structure Fault-tolerance of Arrangement Graphs",
+  "authors": [
+   "Yafei Lei",
+   "Jixiang Meng"
+  ],
+  "journal": "Applied Mathematics and Computation 381 (2020) 125287",
+  "journal_page": null,
+  "theorem": "Theorem 3.3",
+  "related_papers": []
+ },
+ "graph_family": "arrangement_graph",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1,1",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ },
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: K_1,1-structure connectivity of A_{n,k} is k*ceil((n-k)/2).",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/arrangement_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/arrangement_graph/K_1_1.substructure_validation.json"
+}

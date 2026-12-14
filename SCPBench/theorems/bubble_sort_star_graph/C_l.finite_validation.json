@@ -1,0 +1,62 @@
+{
+ "theorem_group": "bubble-sort-star-graph-C-l-structure",
+ "method": "exact_enumeration",
+ "topology": "bubble_sort_star_graph",
+ "structure": "C_2k",
+ "topology_definition": "../../definitions/topologies/bubble_sort_star_graph.json",
+ "structure_definition": "../../definitions/structures/C_l.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only. BS_5 (120 vertices) is the smallest in-condition size; C_4 is beyond exhaustive reach there.",
+ "instances": [
+  {
+   "topology": "bubble_sort_star_graph",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 8
+   },
+   "num_vertices": 120,
+   "exact_value": 2,
+   "num_copies": 173040,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "12345",
+      "12354",
+      "12453",
+      "12534",
+      "12543",
+      "21345",
+      "21435",
+      "21453"
+     ]
+    },
+    {
+     "vertices": [
+      "14235",
+      "24135",
+      "32145",
+      "32415",
+      "32451",
+      "42135",
+      "52431",
+      "54231"
+     ]
+    }
+   ],
+   "checked_combinations": 1643279,
+   "elapsed_seconds": 48.441115,
+   "num_edges": 420
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "C_l"
+}

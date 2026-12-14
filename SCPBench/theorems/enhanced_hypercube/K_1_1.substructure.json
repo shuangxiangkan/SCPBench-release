@@ -1,0 +1,36 @@
+{
+ "theorem_group": "enhanced-hypercube-K-1-1-substructure",
+ "statement": {
+  "connectivity": "kappa_s(Q_{n,k}; K_1,1)",
+  "value": "n",
+  "conditions": [
+   "n and k are integers",
+   "n >= 5",
+   "2 <= k <= n - 3"
+  ],
+  "plain": "kappa_s(Q_{n,k}; K_1,1) = n for n >= 5 and 2 <= k <= n - 3."
+ },
+ "source": {
+  "paper": "The Structure connectivity of Enhanced Hypercube Networks",
+  "authors": [
+   "Yanjuan Zhang",
+   "Hongmei Liu"
+  ],
+  "journal": "Journal of Combinatorial Mathematics and Combinatorial Computing 110 (2019) 171-180",
+  "journal_page": 176,
+  "theorem": "Theorem 6"
+ },
+ "graph_family": "enhanced_hypercube",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1,1",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ },
+ "status": "published",
+ "summary": "Edge-substructure connectivity of the enhanced hypercube.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/enhanced_hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": null
+}

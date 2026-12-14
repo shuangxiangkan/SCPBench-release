@@ -1,0 +1,82 @@
+{
+ "theorem_group": "complete-bipartite-graph-P-l-structure",
+ "method": "exact_enumeration",
+ "topology": "complete_bipartite_graph",
+ "structure": "P_l",
+ "topology_definition": "../../definitions/topologies/complete_bipartite_graph.json",
+ "structure_definition": "../../definitions/structures/P_l.json",
+ "scope": "Finite legal instances checking both parities of the path order.",
+ "instances": [
+  {
+   "topology": "complete_bipartite_graph",
+   "topology_parameters": {
+    "n1": 2,
+    "n2": 4
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 2
+   },
+   "num_vertices": 6,
+   "num_edges": 8,
+   "exact_value": 2,
+   "num_copies": 8,
+   "checked_combinations": 12,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "L:0",
+      "R:0"
+     ]
+    },
+    {
+     "vertices": [
+      "L:1",
+      "R:0"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.00017
+  },
+  {
+   "topology": "complete_bipartite_graph",
+   "topology_parameters": {
+    "n1": 2,
+    "n2": 4
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 3
+   },
+   "num_vertices": 6,
+   "num_edges": 8,
+   "exact_value": 1,
+   "num_copies": 16,
+   "checked_combinations": 1,
+   "status": "exact",
+   "expected_formula_value": 1,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "L:0",
+      "L:1",
+      "R:0"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.000181
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "P_l"
+}

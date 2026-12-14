@@ -1,0 +1,47 @@
+{
+  "id": "split_star_network",
+  "symbol": "SS_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "The split-star network is a permutation interconnection network derived from the star graph by using a restricted set of permutation generators that split the star graph into a lower-degree Cayley-type network.",
+  "example": {
+    "name": "SS_3 example",
+    "n": 3,
+    "vertices": [
+      "123",
+      "132",
+      "213",
+      "231",
+      "312",
+      "321"
+    ],
+    "edges": [
+      [
+        "123",
+        "231"
+      ],
+      [
+        "231",
+        "312"
+      ],
+      [
+        "312",
+        "123"
+      ],
+      [
+        "132",
+        "321"
+      ],
+      [
+        "321",
+        "213"
+      ],
+      [
+        "213",
+        "132"
+      ]
+    ]
+  },
+  "generator": "split_star_network"
+}

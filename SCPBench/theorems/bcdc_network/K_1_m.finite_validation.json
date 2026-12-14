@@ -1,0 +1,392 @@
+{
+ "theorem_group": "bcdc-network-k-1-m-structure",
+ "method": "exact_enumeration",
+ "topology": "bcdc_network",
+ "structure": "K_1,t",
+ "topology_definition": "../../definitions/topologies/bcdc_network.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only. B_4 has 32 vertices and B_5 has 80; B_6 has 192 and is beyond reach for the larger cut sizes.",
+ "instances": [
+  {
+   "topology": "bcdc_network",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 32,
+   "exact_value": 2,
+   "num_copies": 352,
+   "checked_combinations": 593,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "0000|0001",
+     "leaves": [
+      "0000|0010",
+      "0000|0100"
+     ],
+     "vertices": [
+      "0000|0001",
+      "0000|0010",
+      "0000|0100"
+     ]
+    },
+    {
+     "center": "1000|1001",
+     "leaves": [
+      "1000|1010",
+      "1000|1100"
+     ],
+     "vertices": [
+      "1000|1001",
+      "1000|1010",
+      "1000|1100"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.007803,
+   "num_edges": 96
+  },
+  {
+   "topology": "bcdc_network",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 3
+   },
+   "num_vertices": 32,
+   "exact_value": 2,
+   "num_copies": 592,
+   "checked_combinations": 1567,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "0000|0001",
+     "leaves": [
+      "0000|0010",
+      "0000|0100",
+      "0001|0011"
+     ],
+     "vertices": [
+      "0000|0001",
+      "0000|0010",
+      "0000|0100",
+      "0001|0011"
+     ]
+    },
+    {
+     "center": "1000|1001",
+     "leaves": [
+      "0011|1001",
+      "1000|1010",
+      "1000|1100"
+     ],
+     "vertices": [
+      "0011|1001",
+      "1000|1001",
+      "1000|1010",
+      "1000|1100"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.016194,
+   "num_edges": 96
+  },
+  {
+   "topology": "bcdc_network",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 4
+   },
+   "num_vertices": 32,
+   "exact_value": 2,
+   "num_copies": 480,
+   "checked_combinations": 2221,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "0000|0001",
+     "leaves": [
+      "0000|0010",
+      "0000|0100",
+      "0001|0011",
+      "0001|0111"
+     ],
+     "vertices": [
+      "0000|0001",
+      "0000|0010",
+      "0000|0100",
+      "0001|0011",
+      "0001|0111"
+     ]
+    },
+    {
+     "center": "1000|1001",
+     "leaves": [
+      "0011|1001",
+      "1000|1010",
+      "1000|1100",
+      "1001|1011"
+     ],
+     "vertices": [
+      "0011|1001",
+      "1000|1001",
+      "1000|1010",
+      "1000|1100",
+      "1001|1011"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.019364,
+   "num_edges": 96
+  },
+  {
+   "topology": "bcdc_network",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 5
+   },
+   "num_vertices": 32,
+   "exact_value": 2,
+   "num_copies": 192,
+   "checked_combinations": 335,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "0000|0001",
+     "leaves": [
+      "0000|0010",
+      "0000|0100",
+      "0000|1000",
+      "0001|0011",
+      "0001|0111"
+     ],
+     "vertices": [
+      "0000|0001",
+      "0000|0010",
+      "0000|0100",
+      "0000|1000",
+      "0001|0011",
+      "0001|0111"
+     ]
+    },
+    {
+     "center": "1001|1011",
+     "leaves": [
+      "0011|1001",
+      "1000|1001",
+      "1001|1111",
+      "1010|1011",
+      "1011|1101"
+     ],
+     "vertices": [
+      "0011|1001",
+      "1000|1001",
+      "1001|1011",
+      "1001|1111",
+      "1010|1011",
+      "1011|1101"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.005146,
+   "num_edges": 96
+  },
+  {
+   "topology": "bcdc_network",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 80,
+   "exact_value": 3,
+   "num_copies": 1600,
+   "checked_combinations": 2089859,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "00000|00001",
+     "leaves": [
+      "00000|00010",
+      "00000|00100"
+     ],
+     "vertices": [
+      "00000|00001",
+      "00000|00010",
+      "00000|00100"
+     ]
+    },
+    {
+     "center": "01000|01001",
+     "leaves": [
+      "01000|01010",
+      "01000|01100"
+     ],
+     "vertices": [
+      "01000|01001",
+      "01000|01010",
+      "01000|01100"
+     ]
+    },
+    {
+     "center": "10000|11000",
+     "leaves": [
+      "00000|10000",
+      "01000|11000"
+     ],
+     "vertices": [
+      "00000|10000",
+      "01000|11000",
+      "10000|11000"
+     ]
+    }
+   ],
+   "elapsed_seconds": 38.733826,
+   "num_edges": 320
+  },
+  {
+   "topology": "bcdc_network",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 3
+   },
+   "num_vertices": 80,
+   "exact_value": 2,
+   "num_copies": 4000,
+   "checked_combinations": 6478,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "00000|00001",
+     "leaves": [
+      "00000|00010",
+      "00000|00100",
+      "00000|01000"
+     ],
+     "vertices": [
+      "00000|00001",
+      "00000|00010",
+      "00000|00100",
+      "00000|01000"
+     ]
+    },
+    {
+     "center": "10000|10001",
+     "leaves": [
+      "10000|10010",
+      "10000|10100",
+      "10000|11000"
+     ],
+     "vertices": [
+      "10000|10001",
+      "10000|10010",
+      "10000|10100",
+      "10000|11000"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.1448,
+   "num_edges": 320
+  },
+  {
+   "topology": "bcdc_network",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 4
+   },
+   "num_vertices": 80,
+   "exact_value": 2,
+   "num_copies": 5472,
+   "checked_combinations": 14272,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "00000|00001",
+     "leaves": [
+      "00000|00010",
+      "00000|00100",
+      "00000|01000",
+      "00001|00011"
+     ],
+     "vertices": [
+      "00000|00001",
+      "00000|00010",
+      "00000|00100",
+      "00000|01000",
+      "00001|00011"
+     ]
+    },
+    {
+     "center": "10000|10001",
+     "leaves": [
+      "00011|10001",
+      "10000|10010",
+      "10000|10100",
+      "10000|11000"
+     ],
+     "vertices": [
+      "00011|10001",
+      "10000|10001",
+      "10000|10010",
+      "10000|10100",
+      "10000|11000"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.324546,
+   "num_edges": 320
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "K_1,m"
+}

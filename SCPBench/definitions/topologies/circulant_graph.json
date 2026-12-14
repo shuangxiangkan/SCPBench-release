@@ -1,0 +1,43 @@
+{
+  "id": "circulant_graph",
+  "symbol": "Cay(Z_n,S)",
+  "parameters": [
+    "n",
+    "S"
+  ],
+  "definition": "For a positive integer n and a connection set S subset Z_n, the circulant graph has vertex set Z_n and edges joining x and y whenever x-y or y-x belongs to S modulo n.",
+  "example": {
+    "name": "Cay(Z_5,{1})",
+    "n": 5,
+    "vertices": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "edges": [
+      [
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "2"
+      ],
+      [
+        "2",
+        "3"
+      ],
+      [
+        "3",
+        "4"
+      ],
+      [
+        "4",
+        "0"
+      ]
+    ]
+  },
+  "generator": "circulant_graph"
+}

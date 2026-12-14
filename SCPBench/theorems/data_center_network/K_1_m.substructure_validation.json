@@ -1,0 +1,281 @@
+{
+ "theorem_group": "data-center-network-K-1-m-substructure",
+ "method": "exact_enumeration",
+ "connectivity_type": "substructure",
+ "topology": "data_center_network",
+ "structure": "K_1,t",
+ "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+ "semantics_note": "kappa_s: each element of the cut may be a copy of ANY CONNECTED SUBGRAPH of H (not H itself), so kappa_s(G;H) <= kappa(G;H). Copies are subgraphs (not induced) and may overlap; the checker deletes the union of their vertex sets.",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "data_center_network",
+   "topology_parameters": {
+    "m": 1,
+    "n": 3
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 12,
+   "exact_value": 2,
+   "num_copies": 30,
+   "checked_combinations": 50,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 2,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0,0"
+     ]
+    },
+    {
+     "vertices": [
+      "1,1",
+      "1,2"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.001069,
+   "num_edges": 18
+  },
+  {
+   "topology": "data_center_network",
+   "topology_parameters": {
+    "m": 1,
+    "n": 3
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 12,
+   "exact_value": 2,
+   "num_copies": 58,
+   "checked_combinations": 78,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 2,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0,0"
+     ]
+    },
+    {
+     "vertices": [
+      "1,1",
+      "1,2"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.001918,
+   "num_edges": 18
+  },
+  {
+   "topology": "data_center_network",
+   "topology_parameters": {
+    "m": 1,
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 20,
+   "exact_value": 2,
+   "num_copies": 140,
+   "checked_combinations": 234,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 2,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0,0"
+     ]
+    },
+    {
+     "vertices": [
+      "1,1",
+      "1,2",
+      "1,3"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.005488,
+   "num_edges": 40
+  },
+  {
+   "topology": "data_center_network",
+   "topology_parameters": {
+    "m": 1,
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 3
+   },
+   "num_vertices": 20,
+   "exact_value": 2,
+   "num_copies": 205,
+   "checked_combinations": 299,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 2,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0,0"
+     ]
+    },
+    {
+     "vertices": [
+      "1,1",
+      "1,2",
+      "1,3"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.012374,
+   "num_edges": 40
+  },
+  {
+   "topology": "data_center_network",
+   "topology_parameters": {
+    "m": 1,
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 20,
+   "exact_value": 3,
+   "num_copies": 60,
+   "checked_combinations": 2087,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 3,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0,0"
+     ]
+    },
+    {
+     "vertices": [
+      "1,1"
+     ]
+    },
+    {
+     "vertices": [
+      "1,2",
+      "1,3"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.013257,
+   "num_edges": 40
+  },
+  {
+   "topology": "data_center_network",
+   "topology_parameters": {
+    "m": 2,
+    "n": 2
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 42,
+   "exact_value": 3,
+   "num_copies": 105,
+   "checked_combinations": 5785,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 3,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0,0,0"
+     ]
+    },
+    {
+     "vertices": [
+      "0,1,1"
+     ]
+    },
+    {
+     "vertices": [
+      "3,0,0"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.071485,
+   "num_edges": 63
+  },
+  {
+   "topology": "data_center_network",
+   "topology_parameters": {
+    "m": 2,
+    "n": 2
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 42,
+   "exact_value": 3,
+   "num_copies": 231,
+   "checked_combinations": 27268,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 3,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0,0,0"
+     ]
+    },
+    {
+     "vertices": [
+      "0,1,1"
+     ]
+    },
+    {
+     "vertices": [
+      "3,0,0"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.300591,
+   "num_edges": 63
+  }
+ ],
+ "status": "passed",
+ "canonical_structure": "K_1,m"
+}

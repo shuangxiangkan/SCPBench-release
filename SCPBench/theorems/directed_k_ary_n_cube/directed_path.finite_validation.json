@@ -1,0 +1,84 @@
+{
+ "theorem_group": "directed-k-ary-n-cube-directed-path-structure",
+ "method": "exact_enumeration",
+ "topology": "directed_k_ary_n_cube",
+ "structure": "directed P_t",
+ "topology_definition": "../../definitions/topologies/directed_k_ary_n_cube.json",
+ "structure_definition": "../../definitions/structures/directed_path.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "connectivity_criterion": "not strongly connected (directed)",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "directed_k_ary_n_cube",
+   "topology_parameters": {
+    "n": 2,
+    "k": 3
+   },
+   "structure": "directed_path",
+   "structure_parameters": {
+    "l": 2
+   },
+   "num_vertices": 9,
+   "exact_value": 2,
+   "num_copies": 18,
+   "checked_combinations": 19,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00",
+      "01"
+     ]
+    },
+    {
+     "vertices": [
+      "00",
+      "10"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.000329,
+   "num_edges": 18
+  },
+  {
+   "topology": "directed_k_ary_n_cube",
+   "topology_parameters": {
+    "n": 2,
+    "k": 3
+   },
+   "structure": "directed_path",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 9,
+   "exact_value": 1,
+   "num_copies": 54,
+   "checked_combinations": 1,
+   "status": "exact",
+   "expected_formula_value": 1,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00",
+      "01",
+      "02",
+      "12"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.000371,
+   "num_edges": 18
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "directed_path"
+}

@@ -1,0 +1,35 @@
+{
+ "theorem_group": "data-center-network-K-m-structure",
+ "statement": {
+  "connectivity": "kappa(D_{m,n}; K_s)",
+  "value": "ceil((n - 1)/s) + m",
+  "conditions": [
+   "m, n and s are integers",
+   "3 <= s <= n - 1"
+  ],
+  "plain": "kappa(D_{m,n}; K_s) = ceil((n-1)/s) + m for 3 <= s <= n - 1."
+ },
+ "source": {
+  "paper": "The structure connectivity of Data Center Networks",
+  "authors": [
+   "Lina Ba",
+   "Heping Zhang"
+  ],
+  "journal": "arXiv:2212.13003 (2022)",
+  "journal_page": null,
+  "theorem": "Theorem 3.8",
+  "related_papers": [
+   "Structure connectivity and substructure connectivity of data center network"
+  ]
+ },
+ "graph_family": "data_center_network",
+ "connectivity_type": "structure",
+ "fault_structure": "K_s",
+ "canonical_structure": "K_m",
+ "status": "published",
+ "summary": "Complete-graph structure connectivity of D_{m,n} is ceil((n-1)/s) + m.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/data_center_network.json",
+ "structure_definition": "SCPBench/definitions/structures/K_m.json",
+ "finite_validation": "SCPBench/theorems/data_center_network/K_m.finite_validation.json"
+}

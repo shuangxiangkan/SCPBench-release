@@ -1,0 +1,177 @@
+{
+ "theorem_group": "crossed-cube-K-1-1-structure",
+ "method": "exact_enumeration",
+ "topology": "crossed_cube",
+ "structure": "K_1,1",
+ "topology_definition": "../../definitions/topologies/crossed_cube.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "scope": "finite instances only; this does not prove the general theorem for all n.",
+ "instances": [
+  {
+   "topology": "crossed_cube",
+   "topology_parameters": {
+    "n": 3
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 8,
+   "num_edges": 12,
+   "exact_value": 2,
+   "num_copies": 12,
+   "checked_combinations": 32,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "000",
+     "leaves": [
+      "010"
+     ],
+     "vertices": [
+      "000",
+      "010"
+     ]
+    },
+    {
+     "center": "101",
+     "leaves": [
+      "111"
+     ],
+     "vertices": [
+      "101",
+      "111"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.000399
+  },
+  {
+   "topology": "crossed_cube",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 16,
+   "num_edges": 32,
+   "exact_value": 3,
+   "num_copies": 32,
+   "checked_combinations": 1300,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "0000",
+     "leaves": [
+      "0010"
+     ],
+     "vertices": [
+      "0000",
+      "0010"
+     ]
+    },
+    {
+     "center": "0101",
+     "leaves": [
+      "0111"
+     ],
+     "vertices": [
+      "0101",
+      "0111"
+     ]
+    },
+    {
+     "center": "1001",
+     "leaves": [
+      "1011"
+     ],
+     "vertices": [
+      "1001",
+      "1011"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.006555
+  },
+  {
+   "topology": "crossed_cube",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 32,
+   "num_edges": 80,
+   "exact_value": 4,
+   "num_copies": 80,
+   "checked_combinations": 206938,
+   "status": "exact",
+   "expected_formula_value": 4,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "00000",
+     "leaves": [
+      "00010"
+     ],
+     "vertices": [
+      "00000",
+      "00010"
+     ]
+    },
+    {
+     "center": "00101",
+     "leaves": [
+      "00111"
+     ],
+     "vertices": [
+      "00101",
+      "00111"
+     ]
+    },
+    {
+     "center": "01001",
+     "leaves": [
+      "01011"
+     ],
+     "vertices": [
+      "01001",
+      "01011"
+     ]
+    },
+    {
+     "center": "10001",
+     "leaves": [
+      "10011"
+     ],
+     "vertices": [
+      "10001",
+      "10011"
+     ]
+    }
+   ],
+   "elapsed_seconds": 1.519909
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ }
+}

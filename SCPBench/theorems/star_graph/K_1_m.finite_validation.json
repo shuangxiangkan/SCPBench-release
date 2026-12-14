@@ -1,0 +1,127 @@
+{
+ "theorem_group": "star-graph-K-1-m-structure",
+ "method": "exact_enumeration",
+ "topology": "star_graph",
+ "structure": "K_1,t",
+ "topology_definition": "../../definitions/topologies/star_graph.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "star_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 24,
+   "num_edges": 36,
+   "exact_value": 3,
+   "num_copies": 36,
+   "checked_combinations": 776,
+   "status": "exact",
+   "copy_semantics": "subgraphs_may_overlap",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "1234",
+     "leaves": [
+      "2134"
+     ],
+     "vertices": [
+      "1234",
+      "2134"
+     ]
+    },
+    {
+     "center": "1243",
+     "leaves": [
+      "3241"
+     ],
+     "vertices": [
+      "1243",
+      "3241"
+     ]
+    },
+    {
+     "center": "1432",
+     "leaves": [
+      "2431"
+     ],
+     "vertices": [
+      "1432",
+      "2431"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.007226
+  },
+  {
+   "topology": "star_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 24,
+   "num_edges": 36,
+   "exact_value": 3,
+   "num_copies": 72,
+   "checked_combinations": 2776,
+   "status": "exact",
+   "copy_semantics": "subgraphs_may_overlap",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "1234",
+     "leaves": [
+      "2134",
+      "3214"
+     ],
+     "vertices": [
+      "1234",
+      "2134",
+      "3214"
+     ]
+    },
+    {
+     "center": "1243",
+     "leaves": [
+      "2143",
+      "3241"
+     ],
+     "vertices": [
+      "1243",
+      "2143",
+      "3241"
+     ]
+    },
+    {
+     "center": "1423",
+     "leaves": [
+      "2413",
+      "3421"
+     ],
+     "vertices": [
+      "1423",
+      "2413",
+      "3421"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.018605
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "K_1,m"
+}

@@ -1,0 +1,36 @@
+{
+ "theorem_group": "hierarchical-star-network-K-1-1-structure",
+ "method": "exact_enumeration",
+ "topology": "hierarchical_star_network",
+ "structure": "K_1,m",
+ "topology_definition": "../../definitions/topologies/hierarchical_star_network.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "scope": "The smallest theorem-valid instance HS_3 is checked exactly.",
+ "instances": [
+  {
+   "topology_parameters": {
+    "n": 3
+   },
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 36,
+   "num_edges": 54,
+   "exact_value": 3,
+   "num_copies": 54,
+   "checked_combinations": 1626,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": null,
+   "topology": "hierarchical_star_network",
+   "structure": "K_1,m",
+   "copy_semantics": "subgraphs_may_overlap"
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "K_1,m"
+}

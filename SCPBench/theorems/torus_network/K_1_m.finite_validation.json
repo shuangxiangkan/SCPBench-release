@@ -1,0 +1,119 @@
+{
+ "theorem_group": "torus-network-K-1-m-structure",
+ "method": "exact_enumeration",
+ "topology": "torus_network",
+ "structure": "K_1,m",
+ "topology_definition": "../../definitions/topologies/torus_network.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "scope": "Smallest legal torus, checking the minimum and maximum star orders.",
+ "instances": [
+  {
+   "topology": "torus_network",
+   "topology_parameters": {
+    "m": 3,
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 12,
+   "num_edges": 24,
+   "exact_value": 2,
+   "num_copies": 64,
+   "checked_combinations": 101,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "00",
+     "leaves": [
+      "01",
+      "03"
+     ],
+     "vertices": [
+      "00",
+      "01",
+      "03"
+     ]
+    },
+    {
+     "center": "12",
+     "leaves": [
+      "11",
+      "22"
+     ],
+     "vertices": [
+      "11",
+      "12",
+      "22"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.001142
+  },
+  {
+   "topology": "torus_network",
+   "topology_parameters": {
+    "m": 3,
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 4
+   },
+   "num_vertices": 12,
+   "num_edges": 24,
+   "exact_value": 2,
+   "num_copies": 12,
+   "checked_combinations": 14,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "00",
+     "leaves": [
+      "01",
+      "03",
+      "10",
+      "20"
+     ],
+     "vertices": [
+      "00",
+      "01",
+      "03",
+      "10",
+      "20"
+     ]
+    },
+    {
+     "center": "02",
+     "leaves": [
+      "01",
+      "03",
+      "12",
+      "22"
+     ],
+     "vertices": [
+      "01",
+      "02",
+      "03",
+      "12",
+      "22"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.000576
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "K_1,m"
+}

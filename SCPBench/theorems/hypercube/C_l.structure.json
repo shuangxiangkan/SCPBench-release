@@ -1,0 +1,40 @@
+{
+ "theorem_group": "hypercube-C-l-structure",
+ "statement": {
+  "connectivity": "kappa(Q_n; C_k)",
+  "value": "ceil(2n/k)",
+  "conditions": [
+   "n and k are integers",
+   "n >= 3",
+   "k is even",
+   "6 <= k <= 2n, or n >= 5 and 6 <= k <= 2^(n - 2)"
+  ],
+  "plain": "kappa(Q_n; C_k) = ceil(2n/k) for even k when 6 <= k <= 2n, or when n >= 5 and 6 <= k <= 2^(n - 2). The C_4 case is recorded separately. For even 2^(n - 2) + 2 <= k <= 2^(n - 1), the 2020 source proves only the lower bound ceil(2n/k), not equality."
+ },
+ "source": {
+  "paper": "P_k and C_k structure and substructure connectivity of hypercubes",
+  "authors": [
+   "Yihan Chen",
+   "Bicheng Zhang"
+  ],
+  "journal": "arXiv:2002.10134v1 [math.CO] (2020)",
+  "journal_page": null,
+  "theorem": "Theorem 4.10, combined with Theorem 2.14 of Sabir and Meng (2018)",
+  "related_papers": [
+   "Structure fault tolerance of hypercubes and folded hypercubes",
+   "Structure connectivity and substructure connectivity of hypercubes",
+   "Characterizations of Minimum Structure- and Substructure-Cuts of Hypercubes",
+   "Fault-tolerability analysis of hypercubes based on 3-component path-structure connectivity"
+  ]
+ },
+ "graph_family": "hypercube",
+ "connectivity_type": "structure",
+ "fault_structure": "C_k",
+ "canonical_structure": "C_l",
+ "status": "published",
+ "summary": "Even-cycle structure connectivity of Q_n is ceil(2n/k) on the union of the two proven exact ranges.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/C_l.json",
+ "finite_validation": "SCPBench/theorems/hypercube/C_l.finite_validation.json"
+}

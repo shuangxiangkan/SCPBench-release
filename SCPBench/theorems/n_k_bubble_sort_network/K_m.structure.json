@@ -1,0 +1,41 @@
+{
+ "theorem_group": "n-k-bubble-sort-network-K-m-structure",
+ "statement": {
+  "connectivity": "kappa(B_(n,k); K_t)",
+  "value": "n - 1 if t = 1; ceil((n - 1)/t) if k = 1 and t >= 2; ceil((n - k)/t) + k - 1 if k >= 2 and t >= 2",
+  "conditions": [
+   "n, k, and t are integers",
+   "for t = 1: n >= 3 and k in {1, 2}, or n >= 5 and 3 <= k <= n - 2",
+   "for k = 1 and t >= 2: n >= 3 and 2 <= t <= n - 1",
+   "for k = 2 and t = 2: n >= 4",
+   "for k = 2 and t >= 3: n >= 5 and 3 <= t <= n - 2",
+   "for k >= 3 and t >= 2: n >= 5, 3 <= k <= n - 2, and 2 <= t <= n - k"
+  ],
+  "plain": "The complete-graph structure connectivity of B_(n,k) is n - 1 for K_1. For B_(n,1) = K_n and 2 <= t <= n - 1 it is ceil((n - 1)/t). For k >= 2 in the stated ranges it is ceil((n - k)/t) + k - 1. In every case the structure and substructure values are equal."
+ },
+ "source": {
+  "paper": "The (strong) structure connectivity and (strong) substructure connectivity of the (n, k)-bubble-sort network",
+  "authors": [
+   "Jia Guo",
+   "Mei Lu",
+   "Xin Wang"
+  ],
+  "journal": "Applied Mathematics and Computation 425 (2022) 127078",
+  "journal_page": null,
+  "doi": "10.1016/j.amc.2022.127078",
+  "theorem": "Theorems 3.2, 3.5, 3.10, and 3.13; Corollary 3.4",
+  "related_papers": [
+   "Structure connectivity and substructure connectivity of (n, k)-star graph networks"
+  ]
+ },
+ "graph_family": "n_k_bubble_sort_network",
+ "connectivity_type": "structure",
+ "fault_structure": "K_t",
+ "canonical_structure": "K_m",
+ "status": "published",
+ "summary": "Complete-graph structure connectivity of B_(n,k) is piecewise for K_1, the complete graph B_(n,1), and the general k >= 2 network.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/n_k_bubble_sort_network.json",
+ "structure_definition": "SCPBench/definitions/structures/K_m.json",
+ "finite_validation": "SCPBench/theorems/n_k_bubble_sort_network/K_m.finite_validation.json"
+}

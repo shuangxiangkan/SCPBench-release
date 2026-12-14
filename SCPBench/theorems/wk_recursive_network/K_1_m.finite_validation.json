@@ -1,0 +1,263 @@
+{
+ "theorem_group": "wk-recursive-network-K-1-m-structure",
+ "method": "exact_enumeration",
+ "topology": "wk_recursive_network",
+ "structure": "K_1,N",
+ "topology_definition": "../../definitions/topologies/wk_recursive_network.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "wk_recursive_network",
+   "topology_parameters": {
+    "d": 4,
+    "t": 2
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 16,
+   "exact_value": 2,
+   "num_copies": 30,
+   "checked_combinations": 44,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "00",
+     "leaves": [
+      "01"
+     ],
+     "vertices": [
+      "00",
+      "01"
+     ]
+    },
+    {
+     "center": "12",
+     "leaves": [
+      "13"
+     ],
+     "vertices": [
+      "12",
+      "13"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.000742,
+   "num_edges": 30
+  },
+  {
+   "topology": "wk_recursive_network",
+   "topology_parameters": {
+    "d": 4,
+    "t": 2
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 16,
+   "exact_value": 1,
+   "num_copies": 52,
+   "checked_combinations": 5,
+   "status": "exact",
+   "expected_formula_value": 1,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "01",
+     "leaves": [
+      "02",
+      "03"
+     ],
+     "vertices": [
+      "01",
+      "02",
+      "03"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.00049,
+   "num_edges": 30
+  },
+  {
+   "topology": "wk_recursive_network",
+   "topology_parameters": {
+    "d": 4,
+    "t": 2
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 3
+   },
+   "num_vertices": 16,
+   "exact_value": 1,
+   "num_copies": 40,
+   "checked_combinations": 4,
+   "status": "exact",
+   "expected_formula_value": 1,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "01",
+     "leaves": [
+      "02",
+      "03",
+      "10"
+     ],
+     "vertices": [
+      "01",
+      "02",
+      "03",
+      "10"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.000439,
+   "num_edges": 30
+  },
+  {
+   "topology": "wk_recursive_network",
+   "topology_parameters": {
+    "d": 5,
+    "t": 2
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 25,
+   "exact_value": 2,
+   "num_copies": 60,
+   "checked_combinations": 297,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "01",
+     "leaves": [
+      "02"
+     ],
+     "vertices": [
+      "01",
+      "02"
+     ]
+    },
+    {
+     "center": "03",
+     "leaves": [
+      "04"
+     ],
+     "vertices": [
+      "03",
+      "04"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.002714,
+   "num_edges": 60
+  },
+  {
+   "topology": "wk_recursive_network",
+   "topology_parameters": {
+    "d": 5,
+    "t": 2
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 25,
+   "exact_value": 2,
+   "num_copies": 130,
+   "checked_combinations": 171,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "00",
+     "leaves": [
+      "01",
+      "02"
+     ],
+     "vertices": [
+      "00",
+      "01",
+      "02"
+     ]
+    },
+    {
+     "center": "12",
+     "leaves": [
+      "13",
+      "14"
+     ],
+     "vertices": [
+      "12",
+      "13",
+      "14"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.002125,
+   "num_edges": 60
+  },
+  {
+   "topology": "wk_recursive_network",
+   "topology_parameters": {
+    "d": 5,
+    "t": 2
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 3
+   },
+   "num_vertices": 25,
+   "exact_value": 1,
+   "num_copies": 145,
+   "checked_combinations": 8,
+   "status": "exact",
+   "expected_formula_value": 1,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "01",
+     "leaves": [
+      "02",
+      "03",
+      "04"
+     ],
+     "vertices": [
+      "01",
+      "02",
+      "03",
+      "04"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.001206,
+   "num_edges": 60
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "K_1,m"
+}

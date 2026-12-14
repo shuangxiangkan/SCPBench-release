@@ -1,0 +1,32 @@
+{
+  "id": "alternating_group_graph",
+  "symbol": "AG_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "The alternating group graph AG_n is the Cayley graph on the alternating group A_n with the standard generating set of 3-cycles used for alternating group interconnection networks.",
+  "example": {
+    "name": "AG_3",
+    "n": 3,
+    "vertices": [
+      "123",
+      "231",
+      "312"
+    ],
+    "edges": [
+      [
+        "123",
+        "231"
+      ],
+      [
+        "231",
+        "312"
+      ],
+      [
+        "312",
+        "123"
+      ]
+    ]
+  },
+  "generator": "alternating_group_graph"
+}

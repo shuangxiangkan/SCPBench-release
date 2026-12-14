@@ -1,0 +1,39 @@
+{
+ "theorem_group": "hierarchical-folded-cube-K-1-m-substructure",
+ "statement": {
+  "connectivity": "kappa_s(HFQ_n; K_1,r)",
+  "value": "ceil((n + 2)/2)",
+  "conditions": [
+   "n and r are integers",
+   "n >= 7",
+   "2 <= r <= n - 1"
+  ],
+  "plain": "kappa_s(HFQ_n; K_1,r) = kappa(HFQ_n; K_1,r) = ceil((n + 2)/2) for n >= 7 and 2 <= r <= n - 1."
+ },
+ "source": {
+  "paper": "Hyper star structure connectivity of hierarchical folded cubic networks",
+  "authors": [
+   "Huimei Guo",
+   "Rong-Xia Hao",
+   "Jou-Ming Chang",
+   "Young Soo Kwon"
+  ],
+  "journal": "The Journal of Supercomputing 80 (2024) 14224-14241",
+  "journal_page": 14227,
+  "doi": "10.1007/s11227-024-05992-3",
+  "theorem": "Theorem 1",
+  "related_papers": [
+   "Hyper star structure fault tolerance of half hypercube"
+  ]
+ },
+ "graph_family": "hierarchical_folded_cube",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1,r",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Star-substructure connectivity of HFQ_n equals its star-structure connectivity in the theorem's range.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/hierarchical_folded_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": null
+}

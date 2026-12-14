@@ -1,0 +1,58 @@
+{
+ "theorem_group": "modified-bubble-sort-graph-C-l-structure",
+ "method": "exact_enumeration",
+ "topology": "modified_bubble_sort_graph",
+ "structure": "C_2l",
+ "topology_definition": "../../definitions/topologies/modified_bubble_sort_graph.json",
+ "structure_definition": "../../definitions/structures/C_l.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only. MB_4 = 24, MB_5 = 120, MB_6 = 720 vertices. MB_4 instances for P_l sit below the theorem's n >= 5 range but are recorded because the values match.",
+ "instances": [
+  {
+   "topology": "modified_bubble_sort_graph",
+   "topology_parameters": {
+    "n": 6
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 6
+   },
+   "num_vertices": 720,
+   "exact_value": 2,
+   "num_copies": 7920,
+   "checked_combinations": 71580,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "123456",
+      "123465",
+      "124365",
+      "213456",
+      "214356",
+      "214365"
+     ]
+    },
+    {
+     "vertices": [
+      "124536",
+      "142356",
+      "142536",
+      "624351",
+      "624531",
+      "642351"
+     ]
+    }
+   ],
+   "elapsed_seconds": 15.736355,
+   "num_edges": 2160
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "C_l"
+}

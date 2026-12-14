@@ -1,0 +1,104 @@
+{
+ "theorem_group": "divide-and-swap-cube-K-1-1-structure",
+ "method": "exact_enumeration",
+ "topology": "divide_and_swap_cube",
+ "structure": "K_1,1",
+ "topology_definition": "../../definitions/topologies/divide_and_swap_cube.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only. These instances are the paper's own stated EXCEPTION (n = 2, 4, value 2), not the theorem's main branch (n >= 8), whose smallest instance DSC_8 has 256 vertices and is beyond exhaustive reach.",
+ "instances": [
+  {
+   "topology": "divide_and_swap_cube",
+   "topology_parameters": {
+    "n": 2
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 4,
+   "num_edges": 4,
+   "exact_value": 2,
+   "num_copies": 4,
+   "checked_combinations": 5,
+   "status": "exact",
+   "copy_semantics": "subgraphs_may_overlap",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "00",
+     "leaves": [
+      "10"
+     ],
+     "vertices": [
+      "00",
+      "10"
+     ]
+    },
+    {
+     "center": "00",
+     "leaves": [
+      "11"
+     ],
+     "vertices": [
+      "00",
+      "11"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.000122
+  },
+  {
+   "topology": "divide_and_swap_cube",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 16,
+   "num_edges": 24,
+   "exact_value": 2,
+   "num_copies": 24,
+   "checked_combinations": 66,
+   "status": "exact",
+   "copy_semantics": "subgraphs_may_overlap",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "0000",
+     "leaves": [
+      "1100"
+     ],
+     "vertices": [
+      "0000",
+      "1100"
+     ]
+    },
+    {
+     "center": "0111",
+     "leaves": [
+      "1011"
+     ],
+     "vertices": [
+      "0111",
+      "1011"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.001151
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ }
+}

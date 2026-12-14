@@ -1,0 +1,120 @@
+{
+ "theorem_group": "hypercube-C-l-substructure",
+ "method": "exact_enumeration",
+ "connectivity_type": "substructure",
+ "topology": "hypercube",
+ "structure": "C_2k",
+ "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+ "semantics_note": "kappa_s: each element of the cut may be a copy of ANY CONNECTED SUBGRAPH of H (not H itself), so kappa_s(G;H) <= kappa(G;H). Copies are subgraphs (not induced) and may overlap; the checker deletes the union of their vertex sets.",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "hypercube",
+   "topology_parameters": {
+    "n": 3
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 6
+   },
+   "num_vertices": 8,
+   "exact_value": 1,
+   "num_copies": 138,
+   "checked_combinations": 81,
+   "status": "exact",
+   "expected_formula_value": 1,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 1,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "000",
+      "001",
+      "010",
+      "101",
+      "110"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.013891,
+   "num_edges": 12
+  },
+  {
+   "topology": "hypercube",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 8
+   },
+   "num_vertices": 16,
+   "exact_value": 1,
+   "num_copies": 7304,
+   "checked_combinations": 2162,
+   "status": "exact",
+   "expected_formula_value": 1,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 1,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000",
+      "0001",
+      "0010",
+      "0101",
+      "0110",
+      "1100",
+      "1101"
+     ]
+    }
+   ],
+   "elapsed_seconds": 1.3202,
+   "num_edges": 32
+  },
+  {
+   "topology": "hypercube",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 6
+   },
+   "num_vertices": 16,
+   "exact_value": 2,
+   "num_copies": 2024,
+   "checked_combinations": 2753,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 2,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000"
+     ]
+    },
+    {
+     "vertices": [
+      "0011",
+      "0101",
+      "0111",
+      "1001",
+      "1011"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.150421,
+   "num_edges": 32
+  }
+ ],
+ "status": "passed",
+ "canonical_structure": "C_l"
+}

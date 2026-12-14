@@ -1,0 +1,35 @@
+{
+ "theorem_group": "balanced-hypercube-P-l-substructure",
+ "statement": {
+  "connectivity": "kappa_s(BH_n; P_k)",
+  "value": "ceil(n/ceil(k/6)) if k mod 6 in {0, 3, 4, 5}; ceil((2n - 1)/ceil(k/3)) if k mod 6 in {1, 2}",
+  "conditions": [
+   "n and k are integers",
+   "4 <= k <= n"
+  ],
+  "plain": "kappa(BH_n; P_k) = kappa_s(BH_n; P_k) = ceil(n/ceil(k/6)) if k mod 6 is 0, 3, 4, or 5, and ceil((2n - 1)/ceil(k/3)) if k mod 6 is 1 or 2, for 4 <= k <= n."
+ },
+ "source": {
+  "paper": "Structure fault tolerance of balanced hypercubes",
+  "authors": [
+   "Heqin Liu",
+   "Dongqin Cheng"
+  ],
+  "journal": "Theoretical Computer Science 845 (2020) 198-207",
+  "journal_page": 204,
+  "theorem": "Theorem 1",
+  "related_papers": [
+   "Structure and substructure connectivity of balanced hypercubes"
+  ]
+ },
+ "graph_family": "balanced_hypercube",
+ "connectivity_type": "substructure",
+ "fault_structure": "P_k",
+ "canonical_structure": "P_l",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: Path-structure connectivity of BH_n is piecewise by k mod 6.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/balanced_hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/P_l.json",
+ "finite_validation": null
+}

@@ -1,0 +1,47 @@
+{
+  "theorem_group": "transposition-tree-cayley-graph-K-1-m-substructure",
+  "method": "exact_enumeration",
+  "connectivity_type": "substructure",
+  "topology": "transposition_tree_cayley_graph",
+  "structure": "K_1,m",
+  "topology_definition": "../../definitions/topologies/transposition_tree_cayley_graph.json",
+  "structure_definition": "../../definitions/structures/K_1_m.json",
+  "scope": "The theorem-valid t >= 2 branch on the n = 4 path and star transposition trees, allowing all connected star subgraphs.",
+  "instances": [
+    {
+      "topology": "transposition_tree_cayley_graph", "topology_parameters": {"n": 4, "tree_edges": [[1, 2], [2, 3], [3, 4]]},
+      "derived_couple_number": 1, "structure": "K_1,m", "structure_parameters": {"m": 2},
+      "num_vertices": 24, "num_edges": 36, "exact_value": 2, "num_copies": 132,
+      "checked_combinations": 214, "status": "exact", "expected_formula_value": 2,
+      "matches_theorem_formula": true, "copy_semantics": "connected_subgraphs_of_H_may_overlap", "checker_version": "scpbench-exact",
+      "witness": [{"vertices": ["1234"]}, {"vertices": ["1342", "3124", "3142"]}]
+    },
+    {
+      "topology": "transposition_tree_cayley_graph", "topology_parameters": {"n": 4, "tree_edges": [[1, 2], [2, 3], [3, 4]]},
+      "derived_couple_number": 1, "structure": "K_1,m", "structure_parameters": {"m": 3},
+      "num_vertices": 24, "num_edges": 36, "exact_value": 2, "num_copies": 156,
+      "checked_combinations": 238, "status": "exact", "expected_formula_value": 2,
+      "matches_theorem_formula": true, "copy_semantics": "connected_subgraphs_of_H_may_overlap", "checker_version": "scpbench-exact",
+      "witness": [{"vertices": ["1234"]}, {"vertices": ["1342", "3124", "3142"]}]
+    },
+    {
+      "topology": "transposition_tree_cayley_graph", "topology_parameters": {"n": 4, "tree_edges": [[1, 2], [1, 3], [1, 4]]},
+      "derived_couple_number": 0, "structure": "K_1,m", "structure_parameters": {"m": 2},
+      "num_vertices": 24, "num_edges": 36, "exact_value": 3, "num_copies": 132,
+      "checked_combinations": 9679, "status": "exact", "expected_formula_value": 3,
+      "matches_theorem_formula": true, "copy_semantics": "connected_subgraphs_of_H_may_overlap", "checker_version": "scpbench-exact",
+      "witness": [{"vertices": ["1234"]}, {"vertices": ["2314"]}, {"vertices": ["4213"]}]
+    },
+    {
+      "topology": "transposition_tree_cayley_graph", "topology_parameters": {"n": 4, "tree_edges": [[1, 2], [1, 3], [1, 4]]},
+      "derived_couple_number": 0, "structure": "K_1,m", "structure_parameters": {"m": 3},
+      "num_vertices": 24, "num_edges": 36, "exact_value": 3, "num_copies": 156,
+      "checked_combinations": 13315, "status": "exact", "expected_formula_value": 3,
+      "matches_theorem_formula": true, "copy_semantics": "connected_subgraphs_of_H_may_overlap", "checker_version": "scpbench-exact",
+      "witness": [{"vertices": ["1234"]}, {"vertices": ["2314"]}, {"vertices": ["4213"]}]
+    }
+  ],
+  "status": "passed",
+  "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+  "canonical_structure": "K_1,m"
+}

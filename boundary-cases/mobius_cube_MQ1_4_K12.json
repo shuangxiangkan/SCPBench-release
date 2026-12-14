@@ -1,0 +1,57 @@
+{
+ "topology": "mobius_cube",
+ "topology_parameters": {
+  "variant": 1,
+  "n": 4
+ },
+ "structure": "K_1,m",
+ "structure_parameters": {
+  "m": 2
+ },
+ "exact_value": 3,
+ "num_copies": 96,
+ "checked_combinations": 5246,
+ "status": "exact",
+ "copy_semantics": "subgraphs_may_overlap",
+ "checker_version": "scpbench-exact",
+ "witness": [
+  {
+   "center": "0000",
+   "leaves": [
+    "0001",
+    "0010"
+   ],
+   "vertices": [
+    "0000",
+    "0001",
+    "0010"
+   ]
+  },
+  {
+   "center": "0001",
+   "leaves": [
+    "0000",
+    "0101"
+   ],
+   "vertices": [
+    "0000",
+    "0001",
+    "0101"
+   ]
+  },
+  {
+   "center": "1000",
+   "leaves": [
+    "0111",
+    "1001"
+   ],
+   "vertices": [
+    "0111",
+    "1000",
+    "1001"
+   ]
+  }
+ ],
+ "published_formula": "ceil(n/2)",
+ "formula_value": 2
+}

@@ -1,0 +1,219 @@
+{
+ "theorem_group": "alternating-group-graph-C-l-structure",
+ "method": "exact_enumeration",
+ "topology": "alternating_group_graph",
+ "structure": "C_k",
+ "topology_definition": "../../definitions/topologies/alternating_group_graph.json",
+ "structure_definition": "../../definitions/structures/C_l.json",
+ "scope": "finite instances only; this does not prove the general theorem for all n. AG_6 (360 vertices) and larger are beyond exhaustive search.",
+ "instances": [
+  {
+   "topology": "alternating_group_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 6
+   },
+   "num_vertices": 12,
+   "num_edges": 24,
+   "exact_value": 1,
+   "num_copies": 52,
+   "checked_combinations": 4,
+   "status": "exact",
+   "expected_formula_value": 1,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234",
+      "1342",
+      "2314",
+      "2431",
+      "3241",
+      "3412"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.002295
+  },
+  {
+   "topology": "alternating_group_graph",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 6
+   },
+   "num_vertices": 60,
+   "num_edges": 180,
+   "exact_value": 2,
+   "num_copies": 960,
+   "checked_combinations": 1334,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "12345",
+      "14235",
+      "23145",
+      "24315",
+      "31245",
+      "43215"
+     ]
+    },
+    {
+     "vertices": [
+      "13425",
+      "15432",
+      "21435",
+      "25413",
+      "51423",
+      "53412"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.096163
+  },
+  {
+   "topology": "alternating_group_graph",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 7
+   },
+   "num_vertices": 60,
+   "num_edges": 180,
+   "exact_value": 2,
+   "num_copies": 3420,
+   "checked_combinations": 4946,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "12345",
+      "13425",
+      "14235",
+      "21435",
+      "23145",
+      "31245",
+      "41325"
+     ]
+    },
+    {
+     "vertices": [
+      "13425",
+      "15432",
+      "21435",
+      "25134",
+      "34125",
+      "53124",
+      "54132"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.255009
+  },
+  {
+   "topology": "alternating_group_graph",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 8
+   },
+   "num_vertices": 60,
+   "num_edges": 180,
+   "exact_value": 2,
+   "num_copies": 14130,
+   "checked_combinations": 14175,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "12345",
+      "13425",
+      "14235",
+      "21435",
+      "23145",
+      "24315",
+      "31245",
+      "32415"
+     ]
+    },
+    {
+     "vertices": [
+      "12345",
+      "15243",
+      "23145",
+      "24315",
+      "31245",
+      "35214",
+      "52314",
+      "54213"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.828564
+  },
+  {
+   "topology": "alternating_group_graph",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 9
+   },
+   "num_vertices": 60,
+   "num_edges": 180,
+   "exact_value": 1,
+   "num_copies": 65400,
+   "checked_combinations": 526,
+   "status": "exact",
+   "expected_formula_value": 1,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "12345",
+      "13425",
+      "15324",
+      "23145",
+      "24315",
+      "34125",
+      "35421",
+      "52314",
+      "54321"
+     ]
+    }
+   ],
+   "elapsed_seconds": 2.554615
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "C_l"
+}

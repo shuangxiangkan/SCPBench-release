@@ -1,0 +1,35 @@
+{
+ "theorem_group": "circulant-graph-K-1-structure",
+ "statement": {
+  "connectivity": "kappa(Cir(n, Omega); K_1)",
+  "value": "2k if 2k < n; n - 1 if 2k = n",
+  "conditions": [
+   "n and k are integers",
+   "n >= 2",
+   "1 <= k <= floor(n/2)",
+   "Omega = {1, ..., k, n-k, ..., n-1}"
+  ],
+  "plain": "kappa(Cir(n, Omega); K_1) = kappa_s(Cir(n, Omega); K_1) = |Omega|, the ordinary connectivity; |Omega| = 2k when 2k < n and n - 1 when 2k = n."
+ },
+ "source": {
+  "paper": "Structure and substructure connectivity of circulant graphs and hypercubes",
+  "authors": [
+   "T. Tamizh Chelvam",
+   "M. Sivagami"
+  ],
+  "journal": "Arab Journal of Mathematical Sciences 27(1) (2021)",
+  "journal_page": null,
+  "theorem": "Corollary 2.2 (from Theorem 2.1, citing Wang)",
+  "related_papers": []
+ },
+ "graph_family": "circulant_graph",
+ "connectivity_type": "structure",
+ "fault_structure": "K_1",
+ "canonical_structure": "K_1",
+ "status": "published",
+ "summary": "K_1-structure connectivity of the circulant graph equals its ordinary connectivity |Omega| (2k when 2k < n, n - 1 when 2k = n).",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/circulant_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1.json",
+ "finite_validation": "SCPBench/theorems/circulant_graph/K_1.finite_validation.json"
+}

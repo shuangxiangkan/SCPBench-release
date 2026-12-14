@@ -1,0 +1,36 @@
+{
+ "theorem_group": "hypercube-like-network-C4-structure",
+ "statement": {
+  "connectivity": "kappa(G_n; C4) for G_n in HL_n",
+  "value": null,
+  "conditions": [
+   "Only lower bounds are proved for a general member of the family."
+  ],
+  "plain": "For an arbitrary member of HL_n the source proves only a lower bound on kappa(G_n; C4), not an exact value."
+ },
+ "source": {
+  "paper": "Structure and Substructure Connectivity of Hypercube-Like Networks",
+  "authors": [
+   "Cheng-Kuan Lin",
+   "Eddie Cheng",
+   "Laszlo Liptak"
+  ],
+  "journal": "Parallel Processing Letters 30(3) (2020) 2040007",
+  "theorem": "Theorem 7 (K_1,m) / Theorem 10 (C4) — lower bounds",
+  "related_papers": []
+ },
+ "graph_family": "hypercube_like_network",
+ "connectivity_type": "structure",
+ "fault_structure": "C4",
+ "canonical_structure": "C_l",
+ "structure_parameters": {
+  "l": 4
+ },
+ "status": "catalog_stub",
+ "formula_status": "not_determined_in_source",
+ "summary": "Lower bounds only for a general HL_n member; exact C4 values exist only for specific members (Q_n, CQ_n, pancake), cataloged elsewhere.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/hypercube_like_network.json",
+ "structure_definition": "SCPBench/definitions/structures/C_l.json",
+ "finite_validation": null
+}

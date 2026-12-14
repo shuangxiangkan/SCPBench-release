@@ -1,0 +1,37 @@
+{
+  "id": "varietal_hypercube",
+  "symbol": "VQ_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "For n >= 1, VQ_1 is K_2. For n > 1, VQ_n consists of two copies 0VQ_{n-1} and 1VQ_{n-1}. If n is not divisible by 3, corresponding vertices of the two copies are joined. If n is divisible by 3, 0abx is joined to 1a(a xor b)x; equivalently, the allowed leading tail pairs are (00,00), (01,01), (10,11), and (11,10).",
+  "example": {
+    "name": "VQ_3",
+    "n": 3,
+    "vertices": [
+      "000",
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110",
+      "111"
+    ],
+    "edges": [
+      ["000", "001"],
+      ["000", "010"],
+      ["000", "100"],
+      ["001", "011"],
+      ["001", "101"],
+      ["010", "011"],
+      ["010", "111"],
+      ["011", "110"],
+      ["100", "101"],
+      ["100", "110"],
+      ["101", "111"],
+      ["110", "111"]
+    ]
+  },
+  "generator": "varietal_hypercube"
+}

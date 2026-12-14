@@ -1,0 +1,33 @@
+{
+ "theorem_group": "mobius-cube-K-1-substructure",
+ "statement": {
+  "connectivity": "kappa_s(MQ_n; K_1)",
+  "value": "n",
+  "conditions": [
+   "n is an integer",
+   "n >= 2",
+   "variant i in {0, 1}"
+  ],
+  "plain": "kappa(MQ^(i)_n; K_1) = kappa_s(MQ^(i)_n; K_1) = kappa(MQ^(i)_n) = n for i = 0, 1."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of Möbius cubes",
+  "authors": [
+   "Zhao et al."
+  ],
+  "journal": "The Computer Journal 67(12) (2024) 3207-3220",
+  "journal_page": 3208,
+  "theorem": "Theorem 2.1",
+  "related_papers": []
+ },
+ "graph_family": "mobius_cube",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1",
+ "canonical_structure": "K_1",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: K_1-structure connectivity of MQ_n equals the ordinary connectivity n, for both variants.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/mobius_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1.json",
+ "finite_validation": "SCPBench/theorems/mobius_cube/K_1.substructure_validation.json"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "bubble_sort_graph",
+  "symbol": "B_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "The n-dimensional bubble-sort graph B_n has as vertices all permutations x_1x_2...x_n of {1,2,...,n}. Two permutations are adjacent if one is obtained from the other by exchanging x_i and x_(i+1) for some 1 <= i <= n - 1. Thus B_n has n! vertices and is (n - 1)-regular.",
+  "example": {
+    "name": "B_3",
+    "n": 3,
+    "vertices": [
+      "123",
+      "132",
+      "213",
+      "231",
+      "312",
+      "321"
+    ],
+    "edges": [
+      ["123", "132"],
+      ["123", "213"],
+      ["132", "312"],
+      ["213", "231"],
+      ["231", "321"],
+      ["312", "321"]
+    ]
+  },
+  "generator": "bubble_sort_graph"
+}

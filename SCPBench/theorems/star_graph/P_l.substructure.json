@@ -1,0 +1,35 @@
+{
+ "theorem_group": "star-graph-P-l-substructure",
+ "statement": {
+  "connectivity": "kappa_s(S_n; P_l)",
+  "value": "n - 2 if l = 4; floor(n/2) if l = 5",
+  "conditions": [
+   "n is an integer",
+   "n >= 4",
+   "l in {4, 5}"
+  ],
+  "plain": "kappa(S_n; P_4) = kappa_s(S_n; P_4) = n - 2 for n >= 4, and kappa(S_n; P_5) = kappa_s(S_n; P_5) = floor(n/2) for n >= 4."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of star graphs",
+  "authors": [
+   "Chunfang Li",
+   "Shangwei Lin",
+   "Shengjia Li"
+  ],
+  "journal": "Discrete Applied Mathematics 284 (2020) 472-480",
+  "journal_page": null,
+  "theorem": "Theorems 3.7 and 3.10",
+  "related_papers": []
+ },
+ "graph_family": "star_graph",
+ "connectivity_type": "substructure",
+ "fault_structure": "P_l",
+ "canonical_structure": "P_l",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: Path-structure connectivity of S_n is determined only for P_4 (n-2) and P_5 (floor(n/2)).",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/star_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/P_l.json",
+ "finite_validation": "SCPBench/theorems/star_graph/P_l.substructure_validation.json"
+}

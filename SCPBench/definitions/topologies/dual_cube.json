@@ -1,0 +1,18 @@
+{
+  "id": "dual_cube",
+  "symbol": "D_n",
+  "parameters": ["n"],
+  "definition": "The n-dimensional dual cube D_n has all binary strings x_1 x_2 ... x_(2n-1) as vertices. Two vertices are adjacent when they differ in exactly one position i and one of the following holds: i = 2n-1; i <= n-1 and the last bit of both is 0; n <= i <= 2n-2 and the last bit of both is 1. D_n is n-regular with 2^(2n-1) vertices, and it is the exchanged hypercube EH(n-1,n-1), through which this benchmark generates it.",
+  "example": {
+    "name": "D_2",
+    "n": 2,
+    "vertices": ["000", "001", "010", "011", "100", "101", "110", "111"],
+    "edges": [
+      ["000", "001"], ["000", "100"],
+      ["001", "011"], ["010", "011"],
+      ["010", "110"], ["100", "101"],
+      ["101", "111"], ["110", "111"]
+    ]
+  },
+  "generator": "dual_cube"
+}

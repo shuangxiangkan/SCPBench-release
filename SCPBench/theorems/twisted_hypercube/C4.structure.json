@@ -1,0 +1,36 @@
+{
+ "theorem_group": "twisted-hypercube-C4-structure",
+ "statement": {
+  "connectivity": "kappa(H_n; C4)",
+  "value": null,
+  "conditions": [
+   "Not determined by the source paper."
+  ],
+  "plain": "The source paper determines kappa(H_n; T) only for T in {K_1, K_1,1, K_1,2, K_1,3, K_1,4, P_k}; C4 is not covered."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of twisted hypercubes",
+  "authors": [
+   "Dong Li",
+   "Xiaolan Hu",
+   "Huiqing Liu"
+  ],
+  "journal": "arXiv:1803.08408v1 [math.CO] (2018)",
+  "theorem": null,
+  "related_papers": []
+ },
+ "graph_family": "twisted_hypercube",
+ "connectivity_type": "structure",
+ "fault_structure": "C4",
+ "canonical_structure": "C_l",
+ "structure_parameters": {
+  "l": 4
+ },
+ "status": "catalog_stub",
+ "formula_status": "not_determined_in_source",
+ "summary": "Open in source: the paper proves no cycle result; finite evidence suggests n - 2.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/twisted_hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/C_l.json",
+ "finite_validation": null
+}

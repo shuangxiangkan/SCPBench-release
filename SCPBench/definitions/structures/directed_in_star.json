@@ -1,0 +1,27 @@
+{
+  "id": "directed_in_star",
+  "symbol": "K^-_{1,t}",
+  "parameters": [
+    "t"
+  ],
+  "definition": "K^-_{1,t} is the directed in-star on t+1 vertices: t leaves each have an arc directed into the common center.",
+  "example": {
+    "name": "K^-_{1,2}",
+    "vertices": [
+      "c",
+      "l1",
+      "l2"
+    ],
+    "edges": [
+      [
+        "l1",
+        "c"
+      ],
+      [
+        "l2",
+        "c"
+      ]
+    ]
+  },
+  "recognizer": "directed_in_star(leaves=t)"
+}

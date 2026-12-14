@@ -1,0 +1,61 @@
+{
+ "theorem_group": "balanced-hypercube-K-1-1-substructure",
+ "method": "exact_enumeration",
+ "connectivity_type": "substructure",
+ "topology": "balanced_hypercube",
+ "structure": "K_1,1",
+ "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+ "semantics_note": "kappa_s: each element of the cut may be a copy of ANY CONNECTED SUBGRAPH of H (not H itself), so kappa_s(G;H) <= kappa(G;H). Copies are subgraphs (not induced) and may overlap; the checker deletes the union of their vertex sets.",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "balanced_hypercube",
+   "topology_parameters": {
+    "n": 2
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 16,
+   "exact_value": 4,
+   "num_copies": 48,
+   "checked_combinations": 18728,
+   "status": "exact",
+   "expected_formula_value": 4,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 4,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00"
+     ]
+    },
+    {
+     "vertices": [
+      "01"
+     ]
+    },
+    {
+     "vertices": [
+      "20"
+     ]
+    },
+    {
+     "vertices": [
+      "21"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.083185,
+   "num_edges": 32
+  }
+ ],
+ "status": "passed",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ }
+}

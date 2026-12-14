@@ -1,0 +1,17 @@
+{
+  "id": "transposition_tree_cayley_graph",
+  "symbol": "Gamma_n(T)",
+  "parameters": ["n", "tree_edges"],
+  "definition": "Let T be a tree with vertex set {1,2,...,n}. The transposition-tree Cayley graph Gamma_n(T) has all permutations p_1p_2...p_n as vertices. Two permutations are adjacent exactly when one is obtained from the other by exchanging positions i and j for an edge {i,j} of T. The graph has n! vertices and is (n-1)-regular. Its couple number c(T) is the maximum number of pairwise disjoint pairs of tree edges such that the two edges in each pair have no common endpoint; SCPBench derives c(T) from tree_edges.",
+  "example": {
+    "name": "Gamma_3 for path 1-2-3",
+    "n": 3,
+    "tree_edges": [[1, 2], [2, 3]],
+    "vertices": ["123", "132", "213", "231", "312", "321"],
+    "edges": [
+      ["123", "132"], ["123", "213"], ["132", "312"],
+      ["213", "231"], ["231", "321"], ["312", "321"]
+    ]
+  },
+  "generator": "transposition_tree_cayley_graph"
+}

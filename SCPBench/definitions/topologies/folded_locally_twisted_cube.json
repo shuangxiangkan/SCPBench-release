@@ -1,0 +1,45 @@
+{
+  "id": "folded_locally_twisted_cube",
+  "symbol": "FLTQ_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "The folded locally twisted cube FLTQ_n is obtained from the locally twisted cube LTQ_n by adding a folding edge joining each vertex to its prescribed complementary vertex.",
+  "example": {
+    "name": "FLTQ_2",
+    "n": 2,
+    "vertices": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "edges": [
+      [
+        "00",
+        "01"
+      ],
+      [
+        "10",
+        "11"
+      ],
+      [
+        "00",
+        "10"
+      ],
+      [
+        "01",
+        "11"
+      ],
+      [
+        "00",
+        "11"
+      ],
+      [
+        "01",
+        "10"
+      ]
+    ]
+  },
+  "generator": "folded_locally_twisted_cube"
+}

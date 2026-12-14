@@ -1,0 +1,37 @@
+{
+ "theorem_group": "exchanged-hypercube-K-1-m-zhao2026-structure",
+ "statement": {
+  "connectivity": "kappa(EH(s,t); K_{1,r})",
+  "value": "ceil(s/2) + 1",
+  "conditions": [
+   "s, t and r are integers",
+   "1 <= r <= s <= t"
+  ],
+  "plain": "kappa(EH(s,t);K_{1,r})=ceil(s/2)+1 for 1<=r<=s<=t."
+ },
+ "source": {
+  "paper": "K_{1,r}-structure connectivity and neighbor connectivity in hierarchical networks",
+  "authors": [
+   "Liying Zhao",
+   "Shumin Zhang",
+   "Bo Zhu",
+   "Jou-Ming Chang"
+  ],
+  "journal": "Journal of Combinatorial Optimization 52 (2026) 25",
+  "doi": "10.1007/s10878-026-01469-6",
+  "theorem": "Corollary 4.3 (of Theorem 4.5)"
+ },
+ "graph_family": "exchanged_hypercube",
+ "connectivity_type": "structure",
+ "fault_structure": "K_{1,r}",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Star-structure connectivity of EH(s,t) is ceil(s/2) + 1 for 1 <= r <= s <= t.",
+ "dependencies": [
+  "exchanged-hypercube-K-1-m-structure",
+  "exchanged-hypercube-K-1-m-2024-structure"
+ ],
+ "topology_definition": "SCPBench/definitions/topologies/exchanged_hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": null
+}

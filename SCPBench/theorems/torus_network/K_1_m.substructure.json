@@ -1,0 +1,33 @@
+{
+ "theorem_group": "torus-network-K-1-m-substructure",
+ "statement": {
+  "connectivity": "kappa_s(T(m,n); K_{1,r})",
+  "value": "2",
+  "conditions": [
+   "m, n and r are integers",
+   "m >= 3",
+   "n >= 4",
+   "2 <= r <= 4"
+  ],
+  "plain": "kappa_s(T(m,n);K_{1,r})=2 for m>=3, n>=4 and 2<=r<=4."
+ },
+ "source": {
+  "paper": "Extra Connectivity and Structure Connectivity of 2-Dimensional Torus Networks",
+  "authors": [
+   "Dongqin Cheng"
+  ],
+  "journal": "International Journal of Foundations of Computer Science 33(2) (2022) 155-173",
+  "doi": "10.1142/S0129054122500058",
+  "theorem": "Theorem 18"
+ },
+ "graph_family": "torus_network",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_{1,r}",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Star-substructure connectivity of two-dimensional tori.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/torus_network.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/torus_network/K_1_m.substructure_validation.json"
+}

@@ -1,0 +1,211 @@
+{
+ "theorem_group": "bcdc-network-p-l-structure",
+ "method": "exact_enumeration",
+ "topology": "bcdc_network",
+ "structure": "P_k",
+ "topology_definition": "../../definitions/topologies/bcdc_network.json",
+ "structure_definition": "../../definitions/structures/P_l.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only. B_4 has 32 vertices and B_5 has 80; B_6 has 192 and is beyond reach for the larger cut sizes.",
+ "instances": [
+  {
+   "topology": "bcdc_network",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 32,
+   "exact_value": 2,
+   "num_copies": 1408,
+   "checked_combinations": 3599,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000|0001",
+      "0000|0010",
+      "0000|0100",
+      "0100|0101"
+     ]
+    },
+    {
+     "vertices": [
+      "0010|1010",
+      "1000|1001",
+      "1000|1010",
+      "1000|1100"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.036462,
+   "num_edges": 96
+  },
+  {
+   "topology": "bcdc_network",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 5
+   },
+   "num_vertices": 32,
+   "exact_value": 2,
+   "num_copies": 5824,
+   "checked_combinations": 9246,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000|0001",
+      "0000|0010",
+      "0000|0100",
+      "0000|1000",
+      "1000|1001"
+     ]
+    },
+    {
+     "vertices": [
+      "0010|1010",
+      "1000|1100",
+      "1010|1011",
+      "1010|1110",
+      "1100|1110"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.10891,
+   "num_edges": 96
+  },
+  {
+   "topology": "bcdc_network",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 6
+   },
+   "num_vertices": 32,
+   "exact_value": 2,
+   "num_copies": 22784,
+   "checked_combinations": 24387,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000|0001",
+      "0000|0010",
+      "0000|0100",
+      "0000|1000",
+      "0011|1001",
+      "1000|1001"
+     ]
+    },
+    {
+     "vertices": [
+      "0000|0001",
+      "0001|0111",
+      "0001|1011",
+      "0010|0011",
+      "0011|0101",
+      "0101|0111"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.366022,
+   "num_edges": 96
+  },
+  {
+   "topology": "bcdc_network",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 7
+   },
+   "num_vertices": 32,
+   "exact_value": 1,
+   "num_copies": 84344,
+   "checked_combinations": 226,
+   "status": "exact",
+   "expected_formula_value": 1,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000|0001",
+      "0000|0010",
+      "0000|0100",
+      "0100|1100",
+      "1000|1001",
+      "1000|1010",
+      "1000|1100"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.829214,
+   "num_edges": 96
+  },
+  {
+   "topology": "bcdc_network",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 80,
+   "exact_value": 2,
+   "num_copies": 8976,
+   "checked_combinations": 16544,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00000|00001",
+      "00000|00010",
+      "00000|00100",
+      "00000|01000"
+     ]
+    },
+    {
+     "vertices": [
+      "10000|10001",
+      "10000|10010",
+      "10000|10100",
+      "10000|11000"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.456999,
+   "num_edges": 320
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "P_l"
+}

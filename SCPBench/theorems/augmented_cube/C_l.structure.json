@@ -1,0 +1,43 @@
+{
+ "theorem_group": "augmented-cube-C-l-structure",
+ "statement": {
+  "connectivity": "kappa(AQ_n; C_N)",
+  "value": "n - 1 if N = 3; ceil((2n - 1)/(N - 1)) if 4 <= N <= 2n - 1",
+  "conditions": [
+   "n and N are integers",
+   "n >= 6",
+   "N = 3, or 4 <= N <= 2n - 1"
+  ],
+  "plain": "kappa(AQ_n; C_N) = n - 1 for n >= 6 and N = 3; kappa(AQ_n; C_N) = ceil((2n - 1)/(N - 1)) for n >= 6 and 4 <= N <= 2n - 1."
+ },
+ "source": {
+  "paper": "Structure Fault-tolerance of the Augmented Cube",
+  "authors": [
+   "Shuangxiang Kan",
+   "Jianxi Fan",
+   "Baolei Cheng",
+   "Xi Wang",
+   "Jingya Zhou"
+  ],
+  "journal": "Journal of Internet Technology 21(6) (2020) 1733-1746",
+  "journal_pages": [
+   1742,
+   1744
+  ],
+  "doi": "10.3966/160792642020112106015",
+  "theorem": "Theorems 7 and 8",
+  "related_papers": [
+   "Star Structure Connectivity of Folded hypercubes and Augmented cubes"
+  ]
+ },
+ "graph_family": "augmented_cube",
+ "connectivity_type": "structure",
+ "fault_structure": "C_N",
+ "canonical_structure": "C_l",
+ "status": "published",
+ "summary": "Cycle-structure connectivity of AQ_n is piecewise for triangles and longer cycles.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/augmented_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/C_l.json",
+ "finite_validation": null
+}

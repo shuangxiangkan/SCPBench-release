@@ -1,0 +1,33 @@
+{
+ "theorem_group": "hierarchical-star-network-K-1-m-substructure",
+ "statement": {
+  "connectivity": "kappa_s(HS_n; K_{1,r})",
+  "value": "n - 1",
+  "conditions": [
+   "n and r are integers",
+   "n >= 4",
+   "2 <= r <= n - 2"
+  ],
+  "plain": "kappa_s(HS_n;K_{1,r})=n-1 for n>=4 and 2<=r<=n-2."
+ },
+ "source": {
+  "paper": "Hyper Star Fault Tolerance of Hierarchical Star Networks",
+  "authors": [
+   "Lulu Yang",
+   "Xiaohui Hua"
+  ],
+  "journal": "Journal of Interconnection Networks 23(4) (2023) 2350001",
+  "doi": "10.1142/S0219265923500019",
+  "theorem": "Theorem 1.2"
+ },
+ "graph_family": "hierarchical_star_network",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_{1,r}",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Star-substructure connectivity of hierarchical star networks.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/hierarchical_star_network.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": null
+}

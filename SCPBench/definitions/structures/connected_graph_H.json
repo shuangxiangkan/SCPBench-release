@@ -1,0 +1,24 @@
+{
+  "id": "connected_graph_H",
+  "symbol": "H",
+  "definition": "H denotes an arbitrary connected graph used as the fault structure in the general definitions of H-structure connectivity and H-substructure connectivity.",
+  "example": {
+    "name": "generic connected H",
+    "vertices": [
+      "a",
+      "b",
+      "c"
+    ],
+    "edges": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "b",
+        "c"
+      ]
+    ]
+  },
+  "recognizer": null
+}

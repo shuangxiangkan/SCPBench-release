@@ -1,0 +1,152 @@
+{
+ "theorem_group": "hypercube-k1-structure",
+ "method": "exact_enumeration",
+ "topology": "hypercube",
+ "structure": "K_1",
+ "topology_definition": "../../definitions/topologies/hypercube.json",
+ "structure_definition": "../../definitions/structures/K_1.json",
+ "scope": "finite instances only; this does not prove the general theorem for all n",
+ "instances": [
+  {
+   "topology": "hypercube",
+   "structure": "K_1",
+   "exact_value": 1,
+   "num_copies": 2,
+   "checked_combinations": 1,
+   "status": "exact",
+   "expected_formula_value": 1,
+   "matches_theorem_formula": true,
+   "topology_parameters": {
+    "n": 1
+   },
+   "structure_parameters": {},
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0"
+     ]
+    }
+   ],
+   "elapsed_seconds": 9.6e-05,
+   "num_vertices": 2,
+   "num_edges": 1
+  },
+  {
+   "topology": "hypercube",
+   "structure": "K_1",
+   "exact_value": 2,
+   "num_copies": 4,
+   "checked_combinations": 7,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "topology_parameters": {
+    "n": 2
+   },
+   "structure_parameters": {},
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00"
+     ]
+    },
+    {
+     "vertices": [
+      "11"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.000111,
+   "num_vertices": 4,
+   "num_edges": 4
+  },
+  {
+   "topology": "hypercube",
+   "structure": "K_1",
+   "exact_value": 3,
+   "num_copies": 8,
+   "checked_combinations": 49,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "topology_parameters": {
+    "n": 3
+   },
+   "structure_parameters": {},
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "000"
+     ]
+    },
+    {
+     "vertices": [
+      "011"
+     ]
+    },
+    {
+     "vertices": [
+      "101"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.000374,
+   "num_vertices": 8,
+   "num_edges": 12
+  },
+  {
+   "topology": "hypercube",
+   "structure": "K_1",
+   "exact_value": 4,
+   "num_copies": 16,
+   "checked_combinations": 880,
+   "status": "exact",
+   "expected_formula_value": 4,
+   "matches_theorem_formula": true,
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure_parameters": {},
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000"
+     ]
+    },
+    {
+     "vertices": [
+      "0011"
+     ]
+    },
+    {
+     "vertices": [
+      "0101"
+     ]
+    },
+    {
+     "vertices": [
+      "1001"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.004805,
+   "num_vertices": 16,
+   "num_edges": 32
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "K_1",
+ "structure_parameters": {
+  "m": 1
+ }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "divide_and_swap_cube",
+  "symbol": "DSC_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "The divide-and-swap cube DSC_n is a recursively defined cube-like network on binary strings. Its construction divides the vertex label into parts and adds swap edges between recursively constructed subcubes according to the divide-and-swap rule.",
+  "example": {
+    "name": "DSC_1 example",
+    "n": 1,
+    "vertices": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "edges": [
+      [
+        "00",
+        "01"
+      ],
+      [
+        "10",
+        "11"
+      ],
+      [
+        "00",
+        "10"
+      ],
+      [
+        "01",
+        "11"
+      ]
+    ]
+  },
+  "generator": "divide_and_swap_cube"
+}

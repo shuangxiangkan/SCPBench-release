@@ -1,0 +1,37 @@
+{
+ "theorem_group": "bicube-network-K-1-1-structure",
+ "statement": {
+  "connectivity": "kappa(BQ_n; K_{1,1})",
+  "value": "n if n is odd; n - 1 if n is even",
+  "conditions": [
+   "n is an integer",
+   "n >= 5 when n is odd",
+   "n >= 4 when n is even"
+  ],
+  "plain": "K_{1,1}-structure connectivity is n in odd dimensions and n-1 in even dimensions."
+ },
+ "source": {
+  "paper": "Star structure fault tolerance of Bicube networks",
+  "authors": [
+   "Lulu Yang",
+   "Shuming Zhou",
+   "Qifan Zhang"
+  ],
+  "journal": "International Journal of Computer Mathematics: Computer Systems Theory 9(1) (2024) 21-32",
+  "doi": "10.1080/23799927.2023.2301379",
+  "theorem": "Theorems 3.2 and 3.3"
+ },
+ "graph_family": "bicube_network",
+ "connectivity_type": "structure",
+ "fault_structure": "K_{1,1}",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ },
+ "status": "published",
+ "summary": "Parity-dependent edge-star structure connectivity of BiCubes.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/bicube_network.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/bicube_network/K_1_1.finite_validation.json"
+}

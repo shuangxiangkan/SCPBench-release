@@ -1,0 +1,33 @@
+{
+  "id": "P_l",
+  "symbol": "P_l",
+  "parameters": [
+    "l"
+  ],
+  "definition": "For an integer l >= 1, P_l is the path on l vertices, with vertices v1, v2, ..., vl and edges v_i v_{i+1} for 1 <= i < l.",
+  "example": {
+    "name": "P_4",
+    "vertices": [
+      "v1",
+      "v2",
+      "v3",
+      "v4"
+    ],
+    "edges": [
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v3",
+        "v4"
+      ]
+    ]
+  },
+  "recognizer": "path_subgraph(order=l)",
+  "copy_semantics": "A copy of this structure in a host graph is any subgraph isomorphic to it (following the structure-connectivity literature); the copy need not be an induced subgraph of the host graph."
+}

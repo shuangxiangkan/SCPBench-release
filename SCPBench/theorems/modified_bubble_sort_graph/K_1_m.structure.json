@@ -1,0 +1,37 @@
+{
+ "theorem_group": "modified-bubble-sort-graph-K-1-m-structure",
+ "statement": {
+  "connectivity": "kappa(MB_n; K_1,l)",
+  "value": "ceil(n/2)",
+  "conditions": [
+   "n and l are integers",
+   "n >= 4 and l in {2, 3}",
+   "or n >= 6 and l = 4"
+  ],
+  "plain": "kappa(MB_n; K_1,l) = kappa_s(MB_n; K_1,l) = ceil(n/2) for n >= 4 and l = 2, 3; and for n >= 6 and l = 4."
+ },
+ "source": {
+  "paper": "Reliability evaluation of Modified bubble-sort graph networks based on structure fault pattern",
+  "authors": [
+   "Na Wang",
+   "Jixiang Meng",
+   "Yingzhi Tian"
+  ],
+  "journal": "Applied Mathematics and Computation 430 (2022) 127257",
+  "journal_page": null,
+  "theorem": "Theorem 3.17",
+  "related_papers": [
+   "Extra path-structure connectivity of modified bubble-sort networks"
+  ]
+ },
+ "graph_family": "modified_bubble_sort_graph",
+ "connectivity_type": "structure",
+ "fault_structure": "K_1,l",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Star-structure connectivity of MB_n is ceil(n/2), proved exactly only for l in {2,3} (and l=4 when n>=6).",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/modified_bubble_sort_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/modified_bubble_sort_graph/K_1_m.finite_validation.json"
+}

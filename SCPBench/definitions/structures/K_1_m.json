@@ -1,0 +1,49 @@
+{
+  "id": "K_1,m",
+  "symbol": "K_{1,m}",
+  "parameters": [
+    "m"
+  ],
+  "definition": "For an integer m >= 1, K_{1,m} is the star with one center vertex and m leaf vertices; the center is adjacent to every leaf and the leaves are pairwise non-adjacent.",
+  "example": {
+    "name": "K_{1,4}",
+    "vertices": [
+      "c",
+      "l1",
+      "l2",
+      "l3",
+      "l4"
+    ],
+    "edges": [
+      [
+        "c",
+        "l1"
+      ],
+      [
+        "c",
+        "l2"
+      ],
+      [
+        "c",
+        "l3"
+      ],
+      [
+        "c",
+        "l4"
+      ]
+    ]
+  },
+  "recognizer": "star(leaves=m)",
+  "aliases": {
+    "K_1,1": {
+      "m": 1
+    },
+    "K_1,2": {
+      "m": 2
+    },
+    "K_1,3": {
+      "m": 3
+    }
+  },
+  "copy_semantics": "A copy of this structure in a host graph is any subgraph isomorphic to it (following the structure-connectivity literature); the copy need not be an induced subgraph of the host graph."
+}

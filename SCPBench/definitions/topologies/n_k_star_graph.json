@@ -1,0 +1,73 @@
+{
+  "id": "n_k_star_graph",
+  "symbol": "S_{n,k}",
+  "parameters": [
+    "n",
+    "k"
+  ],
+  "definition": "The (n,k)-star graph S_{n,k} has vertices given by length-k arrangements of distinct symbols from {1,2,...,n}. Its edges are the usual star edges, swapping the first position with another occupied position, together with residual edges that replace the first symbol by an unused symbol.",
+  "example": {
+    "name": "S_{3,2}",
+    "n": 3,
+    "k": 2,
+    "vertices": [
+      "12",
+      "13",
+      "21",
+      "23",
+      "31",
+      "32"
+    ],
+    "edges": [
+      [
+        "12",
+        "21"
+      ],
+      [
+        "13",
+        "31"
+      ],
+      [
+        "21",
+        "12"
+      ],
+      [
+        "23",
+        "32"
+      ],
+      [
+        "31",
+        "13"
+      ],
+      [
+        "32",
+        "23"
+      ],
+      [
+        "12",
+        "32"
+      ],
+      [
+        "13",
+        "23"
+      ],
+      [
+        "21",
+        "31"
+      ],
+      [
+        "23",
+        "13"
+      ],
+      [
+        "31",
+        "21"
+      ],
+      [
+        "32",
+        "12"
+      ]
+    ]
+  },
+  "generator": "n_k_star_graph"
+}

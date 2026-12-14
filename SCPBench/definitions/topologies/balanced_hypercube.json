@@ -1,0 +1,37 @@
+{
+  "id": "balanced_hypercube",
+  "symbol": "BH_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "For an integer n >= 1, the balanced hypercube BH_n has vertices represented by n-tuples over {0,1,2,3}. Its edges are defined by the standard balanced-hypercube dimension rules: one inner index changes modulo 4, and in outer dimensions the inner index and one outer coordinate change together according to the parity of the inner index.",
+  "example": {
+    "name": "BH_1",
+    "n": 1,
+    "vertices": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "edges": [
+      [
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "2"
+      ],
+      [
+        "2",
+        "3"
+      ],
+      [
+        "3",
+        "0"
+      ]
+    ]
+  },
+  "generator": "balanced_hypercube"
+}

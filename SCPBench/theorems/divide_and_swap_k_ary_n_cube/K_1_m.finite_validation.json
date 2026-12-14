@@ -1,0 +1,39 @@
+{
+  "theorem_group": "divide-and-swap-k-ary-n-cube-K-1-m-structure",
+  "method": "exact_enumeration",
+  "connectivity_type": "structure",
+  "topology": "divide_and_swap_k_ary_n_cube",
+  "structure": "K_1,m",
+  "topology_definition": "../../definitions/topologies/divide_and_swap_k_ary_n_cube.json",
+  "structure_definition": "../../definitions/structures/K_1_m.json",
+  "scope": "The two theorem-valid star sizes on the smallest legal network DSC_2^4. The separate m = 1 theorem first applies at n = 4 and is not claimed by these instances.",
+  "instances": [
+    {
+      "topology": "divide_and_swap_k_ary_n_cube", "topology_parameters": {"n": 2, "k": 4},
+      "structure": "K_1,m", "structure_parameters": {"m": 2},
+      "num_vertices": 16, "num_edges": 24, "exact_value": 2, "num_copies": 48,
+      "checked_combinations": 55, "status": "exact", "expected_formula_value": 2,
+      "matches_theorem_formula": true, "copy_semantics": "subgraphs_may_overlap",
+      "checker_version": "scpbench-exact",
+      "witness": [
+        {"center": "00", "leaves": ["10", "30"], "vertices": ["00", "10", "30"]},
+        {"center": "02", "leaves": ["12", "32"], "vertices": ["02", "12", "32"]}
+      ]
+    },
+    {
+      "topology": "divide_and_swap_k_ary_n_cube", "topology_parameters": {"n": 2, "k": 4},
+      "structure": "K_1,m", "structure_parameters": {"m": 3},
+      "num_vertices": 16, "num_edges": 24, "exact_value": 2, "num_copies": 16,
+      "checked_combinations": 22, "status": "exact", "expected_formula_value": 2,
+      "matches_theorem_formula": true, "copy_semantics": "subgraphs_may_overlap",
+      "checker_version": "scpbench-exact",
+      "witness": [
+        {"center": "00", "leaves": ["10", "30", "33"], "vertices": ["00", "10", "30", "33"]},
+        {"center": "12", "leaves": ["02", "21", "22"], "vertices": ["02", "12", "21", "22"]}
+      ]
+    }
+  ],
+  "status": "passed",
+  "copy_semantics": "subgraphs_may_overlap",
+  "canonical_structure": "K_1,m"
+}

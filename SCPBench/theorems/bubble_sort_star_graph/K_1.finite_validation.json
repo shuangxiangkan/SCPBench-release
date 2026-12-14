@@ -1,0 +1,64 @@
+{
+ "theorem_group": "bubble-sort-star-graph-K-1-structure",
+ "method": "exact_enumeration",
+ "topology": "bubble_sort_star_graph",
+ "structure": "K_1",
+ "topology_definition": "../../definitions/topologies/bubble_sort_star_graph.json",
+ "structure_definition": "../../definitions/structures/K_1.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only. BS_4 (24 vertices) is the only exhaustively searchable size for most structures; BS_5 has 120 vertices.",
+ "instances": [
+  {
+   "topology": "bubble_sort_star_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1",
+   "structure_parameters": {},
+   "num_vertices": 24,
+   "num_edges": 60,
+   "exact_value": 5,
+   "num_copies": 24,
+   "checked_combinations": 16450,
+   "status": "exact",
+   "copy_semantics": "subgraphs_may_overlap",
+   "expected_formula_value": 5,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234"
+     ]
+    },
+    {
+     "vertices": [
+      "1342"
+     ]
+    },
+    {
+     "vertices": [
+      "2314"
+     ]
+    },
+    {
+     "vertices": [
+      "3124"
+     ]
+    },
+    {
+     "vertices": [
+      "4321"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.105687
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "K_1",
+ "structure_parameters": {
+  "m": 1
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "theorem_group": "augmented-cube-k1-structure",
+ "statement": {
+  "connectivity": "kappa(AQ_n; K_1)",
+  "value": "2n - 1",
+  "conditions": [
+   "n is an integer",
+   "n >= 4"
+  ],
+  "plain": "kappa(AQ_n; K_1) = 2n - 1 for n >= 4"
+ },
+ "source": {
+  "paper": "Structure Fault-tolerance of the Augmented Cube",
+  "authors": [
+   "Shuangxiang Kan",
+   "Jianxi Fan",
+   "Baolei Cheng",
+   "Xi Wang",
+   "Jingya Zhou"
+  ],
+  "journal": "Journal of Internet Technology 21(6) (2020) 1733-1746",
+  "journal_page": 1735,
+  "doi": "10.3966/160792642020112106015",
+  "theorem": "Theorem 2 (from Theorem 1)"
+ },
+ "graph_family": "augmented_cube",
+ "connectivity_type": "structure",
+ "fault_structure": "K_1",
+ "canonical_structure": "K_1",
+ "status": "published",
+ "summary": "K_1-structure connectivity reduces to ordinary vertex connectivity; for augmented cubes the published connectivity is 2n - 1 when n >= 4, with AQ_3 as an exception.",
+ "dependencies": [
+  {
+   "id": "k1-reduction",
+   "statement": "K_1-structure cuts are exactly ordinary vertex cuts."
+  },
+  {
+   "id": "augmented-cube-connectivity",
+   "statement": "For n >= 4, kappa(AQ_n) = 2n - 1."
+  }
+ ],
+ "topology_definition": "SCPBench/definitions/topologies/augmented_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1.json",
+ "finite_validation": "SCPBench/theorems/augmented_cube/K_1.finite_validation.json"
+}

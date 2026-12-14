@@ -1,0 +1,106 @@
+{
+ "theorem_group": "strong-exchanged-hypercube-C4-structure",
+ "method": "exact_enumeration",
+ "topology": "strong_exchanged_hypercube",
+ "structure": "C4",
+ "topology_definition": "../../definitions/topologies/strong_exchanged_hypercube.json",
+ "structure_definition": "../../definitions/structures/C_l.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "strong_exchanged_hypercube",
+   "topology_parameters": {
+    "s": 2,
+    "t": 2
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 32,
+   "exact_value": 2,
+   "num_copies": 24,
+   "checked_combinations": 40,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00000",
+      "00001",
+      "01000",
+      "01001"
+     ]
+    },
+    {
+     "vertices": [
+      "10001",
+      "10011",
+      "11001",
+      "11011"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.002362,
+   "num_edges": 56
+  },
+  {
+   "topology": "strong_exchanged_hypercube",
+   "topology_parameters": {
+    "s": 3,
+    "t": 3
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 128,
+   "exact_value": 3,
+   "num_copies": 176,
+   "checked_combinations": 24739,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000000",
+      "0000001",
+      "0010000",
+      "0010001"
+     ]
+    },
+    {
+     "vertices": [
+      "0100000",
+      "0110000",
+      "1100000",
+      "1110000"
+     ]
+    },
+    {
+     "vertices": [
+      "1000001",
+      "1000011",
+      "1010001",
+      "1010011"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.745282,
+   "num_edges": 288
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "C_l",
+ "structure_parameters": {
+  "l": 4
+ }
+}

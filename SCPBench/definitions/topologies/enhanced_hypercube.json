@@ -1,0 +1,31 @@
+{
+  "id": "enhanced_hypercube",
+  "symbol": "Q_{n,k}",
+  "parameters": ["n", "k"],
+  "definition": "For integers n >= 1 and 1 <= k <= n, the enhanced hypercube Q_{n,k} has vertex set {0,1}^n. Two vertices are adjacent if they differ in exactly one coordinate, or if they agree in coordinates 1,...,k-1 and differ in every coordinate k,...,n. Equivalently, Q_{n,k} is Q_n augmented by the perfect matching x -> x_1...x_{k-1}\\bar{x}_k...\\bar{x}_n. The source paper studies 1 <= k <= n-1 and mainly uses 2 <= k <= n-1.",
+  "example": {
+    "name": "Q_{3,2}",
+    "n": 3,
+    "k": 2,
+    "vertices": ["000", "001", "010", "011", "100", "101", "110", "111"],
+    "edges": [
+      ["000", "001"],
+      ["000", "010"],
+      ["000", "011"],
+      ["000", "100"],
+      ["001", "010"],
+      ["001", "011"],
+      ["001", "101"],
+      ["010", "011"],
+      ["010", "110"],
+      ["011", "111"],
+      ["100", "101"],
+      ["100", "110"],
+      ["100", "111"],
+      ["101", "110"],
+      ["101", "111"],
+      ["110", "111"]
+    ]
+  },
+  "generator": "enhanced_hypercube"
+}

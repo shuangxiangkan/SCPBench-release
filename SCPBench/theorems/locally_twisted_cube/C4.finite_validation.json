@@ -1,0 +1,159 @@
+{
+ "theorem_group": "locally-twisted-cube-C4-structure",
+ "method": "exact_enumeration",
+ "topology": "locally_twisted_cube",
+ "structure": "C4",
+ "topology_definition": "../../definitions/topologies/locally_twisted_cube.json",
+ "structure_definition": "../../definitions/structures/C_l.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only; this does not prove the general theorem for all n.",
+ "instances": [
+  {
+   "topology": "locally_twisted_cube",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 16,
+   "num_edges": 32,
+   "exact_value": 2,
+   "num_copies": 16,
+   "checked_combinations": 44,
+   "status": "exact",
+   "copy_semantics": "subgraphs_may_overlap",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000",
+      "0010",
+      "0100",
+      "0110"
+     ]
+    },
+    {
+     "vertices": [
+      "1001",
+      "1011",
+      "1101",
+      "1111"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.001356
+  },
+  {
+   "topology": "locally_twisted_cube",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 32,
+   "num_edges": 80,
+   "exact_value": 3,
+   "num_copies": 56,
+   "checked_combinations": 4257,
+   "status": "exact",
+   "copy_semantics": "subgraphs_may_overlap",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00000",
+      "00010",
+      "00100",
+      "00110"
+     ]
+    },
+    {
+     "vertices": [
+      "01001",
+      "01011",
+      "01101",
+      "01111"
+     ]
+    },
+    {
+     "vertices": [
+      "11000",
+      "11010",
+      "11100",
+      "11110"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.034103
+  },
+  {
+   "topology": "locally_twisted_cube",
+   "topology_parameters": {
+    "n": 6
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 64,
+   "num_edges": 192,
+   "exact_value": 4,
+   "num_copies": 176,
+   "checked_combinations": 2394044,
+   "status": "exact",
+   "copy_semantics": "subgraphs_may_overlap",
+   "expected_formula_value": 4,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "000000",
+      "000010",
+      "000100",
+      "000110"
+     ]
+    },
+    {
+     "vertices": [
+      "001001",
+      "001011",
+      "001101",
+      "001111"
+     ]
+    },
+    {
+     "vertices": [
+      "011000",
+      "011010",
+      "011100",
+      "011110"
+     ]
+    },
+    {
+     "vertices": [
+      "101000",
+      "101010",
+      "101100",
+      "101110"
+     ]
+    }
+   ],
+   "elapsed_seconds": 32.186612
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "C_l",
+ "structure_parameters": {
+  "l": 4
+ }
+}

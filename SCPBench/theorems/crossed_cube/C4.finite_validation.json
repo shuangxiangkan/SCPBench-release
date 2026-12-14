@@ -1,0 +1,104 @@
+{
+ "theorem_group": "crossed-cube-C4-structure",
+ "method": "exact_enumeration",
+ "topology": "crossed_cube",
+ "structure": "C4",
+ "topology_definition": "../../definitions/topologies/crossed_cube.json",
+ "structure_definition": "../../definitions/structures/C_l.json",
+ "scope": "finite instances only; this does not prove the general theorem for all n.",
+ "instances": [
+  {
+   "topology": "crossed_cube",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 16,
+   "num_edges": 32,
+   "exact_value": 2,
+   "num_copies": 16,
+   "checked_combinations": 31,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000",
+      "0001",
+      "0010",
+      "0011"
+     ]
+    },
+    {
+     "vertices": [
+      "1100",
+      "1101",
+      "1110",
+      "1111"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.001551
+  },
+  {
+   "topology": "crossed_cube",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 32,
+   "num_edges": 80,
+   "exact_value": 3,
+   "num_copies": 48,
+   "checked_combinations": 2101,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00000",
+      "00001",
+      "00010",
+      "00011"
+     ]
+    },
+    {
+     "vertices": [
+      "01100",
+      "01101",
+      "01110",
+      "01111"
+     ]
+    },
+    {
+     "vertices": [
+      "11000",
+      "11001",
+      "11010",
+      "11011"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.021075
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "C_l",
+ "structure_parameters": {
+  "l": 4
+ }
+}

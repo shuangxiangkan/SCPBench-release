@@ -1,0 +1,31 @@
+{
+  "id": "directed_cycle",
+  "symbol": "C_l^->",
+  "parameters": [
+    "l"
+  ],
+  "definition": "A directed cycle on l vertices has vertices v1, v2, ..., vl and arcs v_i -> v_{i+1} for 1 <= i < l together with v_l -> v_1.",
+  "example": {
+    "name": "directed C_3",
+    "vertices": [
+      "v1",
+      "v2",
+      "v3"
+    ],
+    "edges": [
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v2",
+        "v3"
+      ],
+      [
+        "v3",
+        "v1"
+      ]
+    ]
+  },
+  "recognizer": "directed_cycle(length=l)"
+}

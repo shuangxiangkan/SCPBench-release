@@ -1,0 +1,32 @@
+{
+ "theorem_group": "exchanged-hypercube-P-l-2024-substructure",
+ "statement": {
+  "connectivity": "kappa_s(EH(s,t); P_k)",
+  "value": "ceil(s/a) + 1 if b = 0 or k - 2b <= 4; ceil(s/a) otherwise, where a = ceil(k/2) and b = s mod a",
+  "conditions": [
+   "s, t and k are integers",
+   "2 <= k <= s - 1 <= t - 1"
+  ],
+  "plain": "Under Theorem 3.1, P_k-substructure connectivity equals P_k-structure connectivity."
+ },
+ "source": {
+  "paper": "Structure Fault Tolerance of Exchanged Hypercube",
+  "authors": [
+   "Heqin Liu",
+   "Dongqin Cheng"
+  ],
+  "journal": "The Computer Journal 67(2) (2024) 527-536",
+  "doi": "10.1093/comjnl/bxac194",
+  "theorem": "Theorem 3.1"
+ },
+ "graph_family": "exchanged_hypercube",
+ "connectivity_type": "substructure",
+ "fault_structure": "P_k",
+ "canonical_structure": "P_l",
+ "status": "published",
+ "summary": "Remainder-dependent path-substructure connectivity of exchanged hypercubes.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/exchanged_hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/P_l.json",
+ "finite_validation": null
+}

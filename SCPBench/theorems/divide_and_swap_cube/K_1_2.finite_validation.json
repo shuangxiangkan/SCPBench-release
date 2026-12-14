@@ -1,0 +1,65 @@
+{
+ "theorem_group": "divide-and-swap-cube-K-1-2-structure",
+ "method": "exact_enumeration",
+ "topology": "divide_and_swap_cube",
+ "structure": "K_1,2",
+ "topology_definition": "../../definitions/topologies/divide_and_swap_cube.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "divide_and_swap_cube",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 16,
+   "num_edges": 24,
+   "exact_value": 2,
+   "num_copies": 48,
+   "checked_combinations": 53,
+   "status": "exact",
+   "copy_semantics": "subgraphs_may_overlap",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "0000",
+     "leaves": [
+      "1000",
+      "1100"
+     ],
+     "vertices": [
+      "0000",
+      "1000",
+      "1100"
+     ]
+    },
+    {
+     "center": "0001",
+     "leaves": [
+      "1001",
+      "1101"
+     ],
+     "vertices": [
+      "0001",
+      "1001",
+      "1101"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.001139
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 2
+ }
+}

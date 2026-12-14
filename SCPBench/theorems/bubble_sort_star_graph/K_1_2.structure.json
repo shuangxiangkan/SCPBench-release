@@ -1,0 +1,37 @@
+{
+ "theorem_group": "bubble-sort-star-graph-K-1-2-structure",
+ "statement": {
+  "connectivity": "kappa(BS_n; K_1,2)",
+  "value": "n - 1",
+  "conditions": [
+   "n is an integer",
+   "n >= 4"
+  ],
+  "plain": "kappa(BS_n; K_1,2) = kappa_s(BS_n; K_1,2) = n - 1 for n >= 4."
+ },
+ "source": {
+  "paper": "Structure Fault Tolerance of Bubble-Sort Star Graphs",
+  "authors": [
+   "Lantao You",
+   "Jianfeng Jiang",
+   "Yuejuan Han"
+  ],
+  "journal": "Information 14(2) (2023) 120",
+  "journal_page": null,
+  "theorem": "Theorem 3",
+  "related_papers": []
+ },
+ "graph_family": "bubble_sort_star_graph",
+ "connectivity_type": "structure",
+ "fault_structure": "K_1,2",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 2
+ },
+ "status": "published",
+ "summary": "K_1,2-structure connectivity of BS_n is n - 1.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/bubble_sort_star_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/bubble_sort_star_graph/K_1_2.finite_validation.json"
+}

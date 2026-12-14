@@ -1,0 +1,38 @@
+{
+ "theorem_group": "modified-bubble-sort-graph-P-l-substructure",
+ "statement": {
+  "connectivity": "kappa_s(MB_n; P_l)",
+  "value": "ceil(2n/(l + 1)) if l is odd; ceil(2n/l) if l is even",
+  "conditions": [
+   "n and l are integers",
+   "n >= 5",
+   "3 <= l <= 2n - 1 for odd l",
+   "2 <= l <= 2n for even l"
+  ],
+  "plain": "kappa(MB_n; P_l) = kappa_s(MB_n; P_l) = ceil(2n/(l+1)) for odd l with 3 <= l <= 2n-1, and ceil(2n/l) for even l with 2 <= l <= 2n, for n >= 5."
+ },
+ "source": {
+  "paper": "Reliability evaluation of Modified bubble-sort graph networks based on structure fault pattern",
+  "authors": [
+   "Na Wang",
+   "Jixiang Meng",
+   "Yingzhi Tian"
+  ],
+  "journal": "Applied Mathematics and Computation 430 (2022) 127257",
+  "journal_page": null,
+  "theorem": "Theorem 3.3",
+  "related_papers": [
+   "Extra path-structure connectivity of modified bubble-sort networks"
+  ]
+ },
+ "graph_family": "modified_bubble_sort_graph",
+ "connectivity_type": "substructure",
+ "fault_structure": "P_l",
+ "canonical_structure": "P_l",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: Path-structure connectivity of MB_n is piecewise by the parity of l.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/modified_bubble_sort_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/P_l.json",
+ "finite_validation": "SCPBench/theorems/modified_bubble_sort_graph/P_l.substructure_validation.json"
+}

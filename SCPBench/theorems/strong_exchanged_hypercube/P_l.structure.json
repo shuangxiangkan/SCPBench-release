@@ -1,0 +1,34 @@
+{
+ "theorem_group": "strong-exchanged-hypercube-P-l-structure",
+ "statement": {
+  "connectivity": "kappa(SEH(s,t); P_k)",
+  "value": "s if k = 2; ceil(2(s + 1)/(k + 1)) if k is odd; ceil(2(s + 1)/k) if k is even (k >= 3)",
+  "conditions": [
+   "s, t and k are integers",
+   "k = 2 with 1 <= s <= t",
+   "or 3 <= k <= 2s + 1 with 2 < s <= t"
+  ],
+  "plain": "kappa(SEH(s,t); P_2) = s for 1 <= s <= t (Theorem 2); and for 2 < s <= t and 3 <= k <= 2s+1, kappa(SEH(s,t); P_k) = ceil(2(s+1)/(k+1)) if k is odd and ceil(2(s+1)/k) if k is even (Theorem 3)."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of strong exchanged hypercube",
+  "authors": [
+   "Zheng Ma",
+   "Shengzhang Ren"
+  ],
+  "journal": "Theoretical Computer Science 1069 (2026) 115801",
+  "journal_page": null,
+  "theorem": "Theorems 2 and 3",
+  "related_papers": []
+ },
+ "graph_family": "strong_exchanged_hypercube",
+ "connectivity_type": "structure",
+ "fault_structure": "P_k",
+ "canonical_structure": "P_l",
+ "status": "published",
+ "summary": "Path-structure connectivity of SEH(s,t): P_2 is s; longer paths follow a parity-piecewise formula.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/strong_exchanged_hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/P_l.json",
+ "finite_validation": "SCPBench/theorems/strong_exchanged_hypercube/P_l.finite_validation.json"
+}

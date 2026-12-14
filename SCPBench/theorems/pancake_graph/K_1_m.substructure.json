@@ -1,0 +1,35 @@
+{
+ "theorem_group": "pancake-graph-K-1-m-substructure",
+ "statement": {
+  "connectivity": "kappa_s(Pancake_n; K_1,t)",
+  "value": "n - 1",
+  "conditions": [
+   "n and t are integers",
+   "n >= 3",
+   "1 <= t <= n - 2"
+  ],
+  "plain": "kappa(P_n; K_1,t) = kappa_s(P_n; K_1,t) = n - 1 for n >= 3 and 1 <= t <= n - 2."
+ },
+ "source": {
+  "paper": "Star structure connectivities of pancake graphs and burnt pancake graphs",
+  "authors": [
+   "Subinur Dilixiati",
+   "Eminjan Sabir",
+   "Jixiang Meng"
+  ],
+  "journal": "International Journal of Parallel, Emergent and Distributed Systems 36(5) (2021) 440-448",
+  "journal_page": null,
+  "theorem": "Theorem 3.4",
+  "related_papers": []
+ },
+ "graph_family": "pancake_graph",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1,t",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: Star-structure connectivity of the pancake graph is n - 1.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/pancake_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/pancake_graph/K_1_m.substructure_validation.json"
+}

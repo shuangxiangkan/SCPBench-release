@@ -1,0 +1,27 @@
+{
+  "id": "data_center_network",
+  "symbol": "DCN",
+  "parameters": [
+    "network_parameters"
+  ],
+  "definition": "A data center network topology is a server-switch interconnection graph specified by the construction parameters of the chosen data center architecture, such as recursively built server groups and switch-mediated links.",
+  "example": {
+    "name": "toy DCN",
+    "vertices": [
+      "s0",
+      "s1",
+      "sw0"
+    ],
+    "edges": [
+      [
+        "s0",
+        "sw0"
+      ],
+      [
+        "s1",
+        "sw0"
+      ]
+    ]
+  },
+  "generator": "data_center_network"
+}

@@ -1,0 +1,36 @@
+{
+ "theorem_group": "folded-divide-and-swap-cube-K-1-2-substructure",
+ "statement": {
+  "connectivity": "kappa_s(FDSC_n; K_1,2)",
+  "value": "floor(d/2) + 1 (where n = 2^d)",
+  "conditions": [
+   "n = 2^d with d >= 1",
+   "2 <= m <= d + 1 with m = 2"
+  ],
+  "plain": "kappa(FDSC_n; K_1,2) = kappa_s(FDSC_n; K_1,2) = floor(d/2) + 1."
+ },
+ "source": {
+  "paper": "Structure and substructure connectivity of folded divide-and-swap cube",
+  "authors": [
+   "Muhammed Türkmen",
+   "et al."
+  ],
+  "journal": "The Journal of Supercomputing 81:600 (2025)",
+  "journal_page": null,
+  "theorem": "Theorem 12 (m = 2)",
+  "related_papers": []
+ },
+ "graph_family": "folded_divide_and_swap_cube",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1,2",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 2
+ },
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: K_1,2-structure connectivity of FDSC_n is floor(d/2) + 1.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/folded_divide_and_swap_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/folded_divide_and_swap_cube/K_1_2.substructure_validation.json"
+}

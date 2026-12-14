@@ -1,0 +1,36 @@
+{
+ "theorem_group": "folded-hypercube-C-l-substructure",
+ "statement": {
+  "connectivity": "kappa_s(FQ_n; C_2k)",
+  "value": "ceil((n + 1)/k)",
+  "conditions": [
+   "n and k are integers",
+   "n >= 7",
+   "3 <= k <= n"
+  ],
+  "plain": "kappa(FQ_n; C_2k) = kappa_s(FQ_n; C_2k) = ceil((n + 1)/k) for n >= 7 and 3 <= k <= n."
+ },
+ "source": {
+  "paper": "Structure fault tolerance of hypercubes and folded hypercubes",
+  "authors": [
+   "Eminjan Sabir",
+   "Jixiang Meng"
+  ],
+  "journal": "Theoretical Computer Science 711 (2018) 44-55",
+  "journal_page": 53,
+  "theorem": "Theorem 3.20",
+  "related_papers": [
+   "Star Structure Connectivity of Folded hypercubes and Augmented cubes"
+  ]
+ },
+ "graph_family": "folded_hypercube",
+ "connectivity_type": "substructure",
+ "fault_structure": "C_2k",
+ "canonical_structure": "C_l",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: Even-cycle structure connectivity of FQ_n is ceil((n + 1)/k).",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/folded_hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/C_l.json",
+ "finite_validation": null
+}

@@ -1,0 +1,21 @@
+{
+  "id": "n_k_bubble_sort_network",
+  "symbol": "B_(n,k)",
+  "parameters": ["n", "k"],
+  "definition": "The (n,k)-bubble-sort network B_(n,k) has as vertices all k-permutations u_1u_2...u_k of {1,2,...,n}. Two vertices are adjacent when one is obtained either by replacing the first symbol with a symbol not already present, while retaining positions 2 through k, or by exchanging the symbols in two consecutive positions t and t+1 for some 1 <= t <= k - 1. Thus B_(n,k) has n!/(n-k)! vertices and is (n-1)-regular.",
+  "example": {
+    "name": "B_(4,2)",
+    "n": 4,
+    "k": 2,
+    "vertices": ["12", "13", "14", "21", "23", "24", "31", "32", "34", "41", "42", "43"],
+    "edges": [
+      ["12", "21"], ["12", "32"], ["12", "42"],
+      ["13", "23"], ["13", "31"], ["13", "43"],
+      ["14", "24"], ["14", "34"], ["14", "41"],
+      ["21", "31"], ["21", "41"], ["23", "32"],
+      ["23", "43"], ["24", "34"], ["24", "42"],
+      ["31", "41"], ["32", "42"], ["34", "43"]
+    ]
+  },
+  "generator": "n_k_bubble_sort_network"
+}

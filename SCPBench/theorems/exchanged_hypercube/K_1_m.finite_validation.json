@@ -1,0 +1,57 @@
+{
+  "theorem_group": "exchanged-hypercube-K-1-m-structure",
+  "method": "exact_enumeration",
+  "topology": "exchanged_hypercube",
+  "structure": "K_1,m",
+  "topology_definition": "../../definitions/topologies/exchanged_hypercube.json",
+  "structure_definition": "../../definitions/structures/K_1_m.json",
+  "scope": "The smallest theorem-valid topology EH(3,3) is checked exactly for r = 2 and r = 3. These finite instances do not prove the formula for all s, t and r.",
+  "instances": [
+    {
+      "topology": "exchanged_hypercube",
+      "structure": "K_1,m",
+      "num_vertices": 128,
+      "num_edges": 256,
+      "exact_value": 3,
+      "num_copies": 768,
+      "checked_combinations": 306004,
+      "status": "exact",
+      "expected_formula_value": 3,
+      "matches_theorem_formula": true,
+      "topology_parameters": {"s": 3, "t": 3},
+      "structure_parameters": {"m": 2},
+      "copy_semantics": "subgraphs_may_overlap",
+      "checker_version": "scpbench-exact",
+      "witness": [
+        {"center": "0000000", "leaves": ["0000001", "0010000"], "vertices": ["0000000", "0000001", "0010000"]},
+        {"center": "0000010", "leaves": ["0010010", "0100010"], "vertices": ["0000010", "0010010", "0100010"]},
+        {"center": "0001111", "leaves": ["0000111", "0001011"], "vertices": ["0000111", "0001011", "0001111"]}
+      ]
+    },
+    {
+      "topology": "exchanged_hypercube",
+      "structure": "K_1,m",
+      "num_vertices": 128,
+      "num_edges": 256,
+      "exact_value": 3,
+      "num_copies": 512,
+      "checked_combinations": 136432,
+      "status": "exact",
+      "expected_formula_value": 3,
+      "matches_theorem_formula": true,
+      "topology_parameters": {"s": 3, "t": 3},
+      "structure_parameters": {"m": 3},
+      "copy_semantics": "subgraphs_may_overlap",
+      "checker_version": "scpbench-exact",
+      "witness": [
+        {"center": "0000000", "leaves": ["0000001", "0010000", "0100000"], "vertices": ["0000000", "0000001", "0010000", "0100000"]},
+        {"center": "0000010", "leaves": ["0010010", "0100010", "1000010"], "vertices": ["0000010", "0010010", "0100010", "1000010"]},
+        {"center": "0001111", "leaves": ["0000111", "0001011", "0001101"], "vertices": ["0000111", "0001011", "0001101", "0001111"]}
+      ]
+    }
+  ],
+  "status": "passed",
+  "connectivity_type": "structure",
+  "copy_semantics": "subgraphs_may_overlap",
+  "canonical_structure": "K_1,m"
+}

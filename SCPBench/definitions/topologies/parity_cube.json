@@ -1,0 +1,73 @@
+{
+  "id": "parity_cube",
+  "symbol": "PQ_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "The parity cube PQ_n has the n-bit strings u_n...u_1 as vertices. PQ_1 is K_2, PQ_2 is C_4, and PQ_3 is the twisted 3-cube. For n >= 4, PQ_n consists of zero- and one-prefixed copies of PQ_(n-1). A vertex u in the zero copy is joined to v in the one copy when v = u + e_n + sum from k=1 to ceil(n/2-1) of u_(2k-1)e_(2k) + sum from k=3 to n-1 of u_k e_2, with addition over GF(2).",
+  "example": {
+    "name": "PQ_3",
+    "n": 3,
+    "vertices": [
+      "000",
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110",
+      "111"
+    ],
+    "edges": [
+      [
+        "000",
+        "001"
+      ],
+      [
+        "000",
+        "010"
+      ],
+      [
+        "001",
+        "011"
+      ],
+      [
+        "010",
+        "011"
+      ],
+      [
+        "100",
+        "101"
+      ],
+      [
+        "100",
+        "110"
+      ],
+      [
+        "101",
+        "111"
+      ],
+      [
+        "110",
+        "111"
+      ],
+      [
+        "000",
+        "100"
+      ],
+      [
+        "001",
+        "111"
+      ],
+      [
+        "010",
+        "110"
+      ],
+      [
+        "011",
+        "101"
+      ]
+    ]
+  },
+  "generator": "parity_cube"
+}

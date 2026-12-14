@@ -1,0 +1,33 @@
+{
+ "theorem_group": "strong-exchanged-hypercube-K-1-m-structure",
+ "statement": {
+  "connectivity": "kappa(SEH(s,t); K_1,r)",
+  "value": "ceil((s + 1)/2)",
+  "conditions": [
+   "s, t and r are integers",
+   "2 <= r <= s <= t"
+  ],
+  "plain": "kappa(SEH(s,t); K_1,r) = kappa_s(SEH(s,t); K_1,r) = ceil((s+1)/2) for 2 <= r <= s <= t."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of strong exchanged hypercube",
+  "authors": [
+   "Zheng Ma",
+   "Shengzhang Ren"
+  ],
+  "journal": "Theoretical Computer Science 1069 (2026) 115801",
+  "journal_page": null,
+  "theorem": "Theorem 4",
+  "related_papers": []
+ },
+ "graph_family": "strong_exchanged_hypercube",
+ "connectivity_type": "structure",
+ "fault_structure": "K_1,r",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Star-structure connectivity of SEH(s,t) is ceil((s+1)/2), independent of r.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/strong_exchanged_hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/strong_exchanged_hypercube/K_1_m.finite_validation.json"
+}

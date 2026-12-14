@@ -1,0 +1,53 @@
+{
+ "theorem_group": "fully-connected-cubic-network-K-1-2-substructure",
+ "method": "exact_enumeration",
+ "connectivity_type": "substructure",
+ "topology": "fully_connected_cubic_network",
+ "structure": "K_1,2",
+ "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+ "semantics_note": "kappa_s: each element of the cut may be a copy of ANY CONNECTED SUBGRAPH of H (not H itself), so kappa_s(G;H) <= kappa(G;H). Copies are subgraphs (not induced) and may overlap; the checker deletes the union of their vertex sets.",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "fully_connected_cubic_network",
+   "topology_parameters": {
+    "n": 2
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 64,
+   "exact_value": 2,
+   "num_copies": 548,
+   "checked_combinations": 1310,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 2,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "01"
+     ]
+    },
+    {
+     "vertices": [
+      "02",
+      "04",
+      "06"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.047554,
+   "num_edges": 124
+  }
+ ],
+ "status": "passed",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 2
+ }
+}

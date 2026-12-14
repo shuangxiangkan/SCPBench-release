@@ -1,0 +1,45 @@
+{
+  "id": "folded_hypercube",
+  "symbol": "FQ_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "For an integer n >= 2, the folded hypercube FQ_n is obtained from the hypercube Q_n by adding, for every vertex x in {0,1}^n, an edge between x and its bitwise complement \\bar{x}.",
+  "example": {
+    "name": "FQ_2",
+    "n": 2,
+    "vertices": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "edges": [
+      [
+        "00",
+        "01"
+      ],
+      [
+        "00",
+        "10"
+      ],
+      [
+        "01",
+        "11"
+      ],
+      [
+        "10",
+        "11"
+      ],
+      [
+        "00",
+        "11"
+      ],
+      [
+        "01",
+        "10"
+      ]
+    ]
+  },
+  "generator": "folded_hypercube"
+}

@@ -1,0 +1,35 @@
+{
+ "theorem_group": "balanced-hypercube-C-l-substructure",
+ "statement": {
+  "connectivity": "kappa_s(BH_n; C_6alpha)",
+  "value": "ceil(n/alpha)",
+  "conditions": [
+   "n and alpha are integers",
+   "6 <= 6*alpha <= n"
+  ],
+  "plain": "kappa(BH_n; C_6alpha) = kappa_s(BH_n; C_6alpha) = ceil(n/alpha) for 6 <= 6*alpha <= n."
+ },
+ "source": {
+  "paper": "Structure fault tolerance of balanced hypercubes",
+  "authors": [
+   "Heqin Liu",
+   "Dongqin Cheng"
+  ],
+  "journal": "Theoretical Computer Science 845 (2020) 198-207",
+  "journal_page": 205,
+  "theorem": "Theorem 2",
+  "related_papers": [
+   "Structure and substructure connectivity of balanced hypercubes"
+  ]
+ },
+ "graph_family": "balanced_hypercube",
+ "connectivity_type": "substructure",
+ "fault_structure": "C_6alpha",
+ "canonical_structure": "C_l",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: Cycle-structure connectivity of BH_n for cycles of length 6*alpha is ceil(n/alpha).",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/balanced_hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/C_l.json",
+ "finite_validation": null
+}

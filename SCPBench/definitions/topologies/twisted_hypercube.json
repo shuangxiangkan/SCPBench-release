@@ -1,0 +1,37 @@
+{
+  "id": "twisted_hypercube",
+  "symbol": "TQ_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "The twisted hypercube TQ_n is a hypercube variant on binary strings in which the usual recursive connection between two copies of TQ_{n-1} is replaced by a prescribed twisted matching, reducing diameter while preserving a hypercube-like recursive structure.",
+  "example": {
+    "name": "TQ_2",
+    "n": 2,
+    "vertices": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "edges": [
+      [
+        "00",
+        "01"
+      ],
+      [
+        "10",
+        "11"
+      ],
+      [
+        "00",
+        "10"
+      ],
+      [
+        "01",
+        "11"
+      ]
+    ]
+  },
+  "generator": "twisted_hypercube"
+}

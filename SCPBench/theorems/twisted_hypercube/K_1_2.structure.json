@@ -1,0 +1,37 @@
+{
+ "theorem_group": "twisted-hypercube-K-1-2-structure",
+ "statement": {
+  "connectivity": "kappa(H_n; K_1,2)",
+  "value": "ceil(n/2)",
+  "conditions": [
+   "n is an integer",
+   "n >= 3"
+  ],
+  "plain": "kappa(H_n; K_1,2) = kappa_s(H_n; K_1,2) = ceil(n/2) for n >= 3."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of twisted hypercubes",
+  "authors": [
+   "Dong Li",
+   "Xiaolan Hu",
+   "Huiqing Liu"
+  ],
+  "journal": "arXiv:1803.08408v1 [math.CO] (2018)",
+  "journal_page": null,
+  "theorem": "Theorem 4.9 (k = 3; K_1,2 = P_3)",
+  "related_papers": []
+ },
+ "graph_family": "twisted_hypercube",
+ "connectivity_type": "structure",
+ "fault_structure": "K_1,2",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 2
+ },
+ "status": "published",
+ "summary": "K_1,2-structure connectivity of H_n is ceil(n/2).",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/twisted_hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/twisted_hypercube/K_1_2.finite_validation.json"
+}

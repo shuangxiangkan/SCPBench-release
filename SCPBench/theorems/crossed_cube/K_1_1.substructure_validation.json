@@ -1,0 +1,143 @@
+{
+ "theorem_group": "crossed-cube-K-1-1-substructure",
+ "method": "exact_enumeration",
+ "connectivity_type": "substructure",
+ "topology": "crossed_cube",
+ "structure": "K_1,1",
+ "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+ "semantics_note": "kappa_s: each element of the cut may be a copy of ANY CONNECTED SUBGRAPH of H (not H itself), so kappa_s(G;H) <= kappa(G;H). Copies are subgraphs (not induced) and may overlap; the checker deletes the union of their vertex sets.",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "crossed_cube",
+   "topology_parameters": {
+    "n": 3
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 8,
+   "exact_value": 2,
+   "num_copies": 20,
+   "checked_combinations": 164,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 2,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "000",
+      "010"
+     ]
+    },
+    {
+     "vertices": [
+      "101",
+      "111"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.000929,
+   "num_edges": 12
+  },
+  {
+   "topology": "crossed_cube",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 16,
+   "exact_value": 3,
+   "num_copies": 48,
+   "checked_combinations": 14284,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 3,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000",
+      "0010"
+     ]
+    },
+    {
+     "vertices": [
+      "0101",
+      "0111"
+     ]
+    },
+    {
+     "vertices": [
+      "1001",
+      "1011"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.062108,
+   "num_edges": 32
+  },
+  {
+   "topology": "crossed_cube",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 32,
+   "exact_value": 4,
+   "num_copies": 112,
+   "checked_combinations": 4985026,
+   "status": "exact",
+   "expected_formula_value": 4,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 4,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00000",
+      "00010"
+     ]
+    },
+    {
+     "vertices": [
+      "00101",
+      "00111"
+     ]
+    },
+    {
+     "vertices": [
+      "01001",
+      "01011"
+     ]
+    },
+    {
+     "vertices": [
+      "10001",
+      "10011"
+     ]
+    }
+   ],
+   "elapsed_seconds": 37.764757,
+   "num_edges": 80
+  }
+ ],
+ "status": "passed",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ }
+}

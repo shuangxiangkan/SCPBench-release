@@ -1,0 +1,74 @@
+{
+ "theorem_group": "augmented-cube-k1-structure",
+ "method": "exact_enumeration",
+ "topology": "augmented_cube",
+ "structure": "K_1",
+ "topology_definition": "../../definitions/topologies/augmented_cube.json",
+ "structure_definition": "../../definitions/structures/K_1.json",
+ "scope": "finite instances only; this does not prove the general theorem for all n",
+ "instances": [
+  {
+   "topology": "augmented_cube",
+   "structure": "K_1",
+   "exact_value": 7,
+   "num_copies": 16,
+   "checked_combinations": 15212,
+   "status": "exact",
+   "expected_formula_value": 7,
+   "matches_theorem_formula": true,
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure_parameters": {},
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000"
+     ]
+    },
+    {
+     "vertices": [
+      "0001"
+     ]
+    },
+    {
+     "vertices": [
+      "0010"
+     ]
+    },
+    {
+     "vertices": [
+      "0100"
+     ]
+    },
+    {
+     "vertices": [
+      "0111"
+     ]
+    },
+    {
+     "vertices": [
+      "1011"
+     ]
+    },
+    {
+     "vertices": [
+      "1100"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.061931,
+   "num_vertices": 16,
+   "num_edges": 56
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "K_1",
+ "structure_parameters": {
+  "m": 1
+ }
+}

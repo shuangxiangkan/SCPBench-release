@@ -1,0 +1,72 @@
+{
+ "theorem_group": "arrangement-graph-K-1-1-structure",
+ "method": "exact_enumeration",
+ "topology": "arrangement_graph",
+ "structure": "K_1,1",
+ "topology_definition": "../../definitions/topologies/arrangement_graph.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "arrangement_graph",
+   "topology_parameters": {
+    "n": 5,
+    "k": 3
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 60,
+   "exact_value": 3,
+   "num_copies": 180,
+   "checked_combinations": 20374,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "123",
+     "leaves": [
+      "124"
+     ],
+     "vertices": [
+      "123",
+      "124"
+     ]
+    },
+    {
+     "center": "135",
+     "leaves": [
+      "145"
+     ],
+     "vertices": [
+      "135",
+      "145"
+     ]
+    },
+    {
+     "center": "325",
+     "leaves": [
+      "425"
+     ],
+     "vertices": [
+      "325",
+      "425"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.305485,
+   "num_edges": 180
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "theorem_group": "divide-and-swap-cube-K-1-1-substructure",
+ "statement": {
+  "connectivity": "kappa_s(DSC_n; K_1,1)",
+  "value": "d + 1 (where n = 2^d)",
+  "conditions": [
+   "n = 2^d",
+   "n >= 8 (i.e. d >= 3)"
+  ],
+  "plain": "kappa(DSC_n; K_1,1) = kappa_s(DSC_n; K_1,1) = d + 1 for n >= 8; the value is 2 at n = 2 and n = 4."
+ },
+ "source": {
+  "paper": "Structure and substructure connectivity of divide-and-swap cube",
+  "authors": [
+   "Qianru Zhou",
+   "Shuming Zhou",
+   "Jiafei Liu",
+   "Xiaoqing Liu"
+  ],
+  "journal": "Theoretical Computer Science 880 (2021) 20-36",
+  "journal_page": null,
+  "theorem": "Theorem 2",
+  "related_papers": []
+ },
+ "graph_family": "divide_and_swap_cube",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1,1",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ },
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: K_1,1-structure connectivity of DSC_n is d + 1 for n >= 8; at n = 2, 4 it drops to 2 (edge isolation).",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/divide_and_swap_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/divide_and_swap_cube/K_1_1.substructure_validation.json"
+}

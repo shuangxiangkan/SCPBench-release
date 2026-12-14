@@ -1,0 +1,95 @@
+{
+ "theorem_group": "star-graph-P-l-structure",
+ "method": "exact_enumeration",
+ "topology": "star_graph",
+ "structure": "P_l",
+ "topology_definition": "../../definitions/topologies/star_graph.json",
+ "structure_definition": "../../definitions/structures/P_l.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "star_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 24,
+   "num_edges": 36,
+   "exact_value": 2,
+   "num_copies": 144,
+   "checked_combinations": 281,
+   "status": "exact",
+   "copy_semantics": "subgraphs_may_overlap",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234",
+      "1324",
+      "2134",
+      "3124"
+     ]
+    },
+    {
+     "vertices": [
+      "2413",
+      "3412",
+      "4213",
+      "4312"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.004663
+  },
+  {
+   "topology": "star_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 5
+   },
+   "num_vertices": 24,
+   "num_edges": 36,
+   "exact_value": 2,
+   "num_copies": 288,
+   "checked_combinations": 309,
+   "status": "exact",
+   "copy_semantics": "subgraphs_may_overlap",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234",
+      "1324",
+      "2134",
+      "2314",
+      "3124"
+     ]
+    },
+    {
+     "vertices": [
+      "1234",
+      "1243",
+      "3241",
+      "4213",
+      "4231"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.005911
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "P_l"
+}

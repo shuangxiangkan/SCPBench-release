@@ -1,0 +1,37 @@
+{
+ "theorem_group": "circulant-graph-K-1-m-substructure",
+ "statement": {
+  "connectivity": "kappa_s(Cir(n, Omega); K_1,m)",
+  "value": "ceil(2k/(m + 1))",
+  "conditions": [
+   "n, k and m are integers",
+   "n >= 6",
+   "2 <= k < floor(n/2)",
+   "2 <= m + 1 <= k",
+   "(m + 1) * ceil(2k/(m+1)) < n",
+   "Omega = {1, ..., k, n-k, ..., n-1}"
+  ],
+  "plain": "kappa(Cir(n, Omega); K_1,m) = kappa_s(Cir(n, Omega); K_1,m) = ceil(2k/(m+1)), provided 2 <= m+1 <= k and (m+1)*ceil(2k/(m+1)) < n."
+ },
+ "source": {
+  "paper": "Structure and substructure connectivity of circulant graphs and hypercubes",
+  "authors": [
+   "T. Tamizh Chelvam",
+   "M. Sivagami"
+  ],
+  "journal": "Arab Journal of Mathematical Sciences 27(1) (2021)",
+  "journal_page": null,
+  "theorem": "Theorem 2.6",
+  "related_papers": []
+ },
+ "graph_family": "circulant_graph",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1,m",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: Star-structure connectivity of the circulant graph is ceil(2k/(m+1)), under two guards.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/circulant_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": null
+}

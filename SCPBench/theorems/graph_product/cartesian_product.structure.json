@@ -1,0 +1,33 @@
+{
+ "theorem_group": "cartesian-product-H-structure-upper-bound",
+ "statement": {
+  "connectivity": "kappa(G_1 square G_2; H)",
+  "value": null,
+  "conditions": [
+   "G_1 and G_2 are connected factor graphs",
+   "H is an admissible connected structure in both factors"
+  ],
+  "plain": "kappa(G_1 square G_2;H) <= min{kappa(G_1;H)|V(G_2)|, kappa(G_2;H)|V(G_1)|}."
+ },
+ "source": {
+  "paper": "The structure fault-tolerability analysis of product graphs",
+  "authors": [
+   "Huifen Ge",
+   "Shumin Zhang",
+   "Chengfu Ye"
+  ],
+  "journal": "Journal of the Chinese Institute of Engineers (2026)",
+  "doi": "10.1080/02533839.2026.2649560",
+  "theorem": "Theorem 3.3"
+ },
+ "graph_family": "graph_product",
+ "connectivity_type": "structure",
+ "fault_structure": "connected H",
+ "canonical_structure": "connected_graph_H",
+ "status": "catalog_stub",
+ "summary": "Cartesian-product upper bound for structure connectivity.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/graph_product.json",
+ "structure_definition": "SCPBench/definitions/structures/connected_graph_H.json",
+ "finite_validation": null
+}

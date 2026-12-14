@@ -1,0 +1,39 @@
+{
+ "theorem_group": "divide-and-swap-cube-K-1-2-structure",
+ "statement": {
+  "connectivity": "kappa(DSC_n; K_1,2)",
+  "value": "floor(d/2) + 1 (where n = 2^d)",
+  "conditions": [
+   "n = 2^d",
+   "n >= 4",
+   "2 <= m <= d + 1 with m = 2"
+  ],
+  "plain": "kappa(DSC_n; K_1,2) = kappa_s(DSC_n; K_1,2) = floor(d/2) + 1 for n >= 4."
+ },
+ "source": {
+  "paper": "Structure and substructure connectivity of divide-and-swap cube",
+  "authors": [
+   "Qianru Zhou",
+   "Shuming Zhou",
+   "Jiafei Liu",
+   "Xiaoqing Liu"
+  ],
+  "journal": "Theoretical Computer Science 880 (2021) 20-36",
+  "journal_page": null,
+  "theorem": "Theorem 3 (m = 2)",
+  "related_papers": []
+ },
+ "graph_family": "divide_and_swap_cube",
+ "connectivity_type": "structure",
+ "fault_structure": "K_1,2",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 2
+ },
+ "status": "published",
+ "summary": "K_1,2-structure connectivity of DSC_n is floor(d/2) + 1.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/divide_and_swap_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/divide_and_swap_cube/K_1_2.finite_validation.json"
+}

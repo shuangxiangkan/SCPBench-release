@@ -1,0 +1,36 @@
+{
+ "theorem_group": "crossed-cube-K-1-1-substructure",
+ "statement": {
+  "connectivity": "kappa_s(CQ_n; K_1,1)",
+  "value": "n - 1",
+  "conditions": [
+   "n is an integer",
+   "n >= 3"
+  ],
+  "plain": "kappa(CQ_n; K_1,1) = kappa_s(CQ_n; K_1,1) = n - 1 for n >= 3."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of the crossed cube",
+  "authors": [
+   "Zhuowen Pan",
+   "Dongqin Cheng"
+  ],
+  "journal": "Theoretical Computer Science 824-825 (2020) 67-80",
+  "journal_page": 72,
+  "theorem": "Theorem 1",
+  "related_papers": []
+ },
+ "graph_family": "crossed_cube",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1,1",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ },
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: K_1,1-structure connectivity of CQ_n is n - 1, matching the hypercube value.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/crossed_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/crossed_cube/K_1_1.substructure_validation.json"
+}

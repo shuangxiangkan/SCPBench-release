@@ -1,0 +1,37 @@
+{
+  "id": "crossed_cube",
+  "symbol": "CQ_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "The crossed cube CQ_n is defined recursively from two copies of CQ_{n-1}; vertices are n-bit strings, and cross edges between the two copies are added according to the crossed-cube pair relation on the remaining coordinates.",
+  "example": {
+    "name": "CQ_2",
+    "n": 2,
+    "vertices": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "edges": [
+      [
+        "00",
+        "01"
+      ],
+      [
+        "10",
+        "11"
+      ],
+      [
+        "00",
+        "10"
+      ],
+      [
+        "01",
+        "11"
+      ]
+    ]
+  },
+  "generator": "crossed_cube"
+}

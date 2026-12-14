@@ -1,0 +1,37 @@
+{
+ "theorem_group": "mobius-cube-P-l-structure",
+ "statement": {
+  "connectivity": "kappa(MQ_n; P_k)",
+  "value": "ceil(n/(m + 1)) if k = 2m + 1; ceil(n/m) if k = 2m",
+  "conditions": [
+   "n, k, and m are integers",
+   "n >= 4 for variant 0; n >= 6 for variant 1",
+   "k >= 3 (the case k = 2 is the separate record for K_1,1)",
+   "k <= 2n (the source states 1 <= m <= n - 1 for k = 2m + 1 and 1 <= m <= n for k = 2m)"
+  ],
+  "plain": "kappa(MQ^(i)_n; P_{2m+1}) = ceil(n/(m + 1)) and kappa(MQ^(i)_n; P_{2m}) = ceil(n/m), for k = 2m or 2m + 1 with 3 <= k <= 2n."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of Möbius cubes",
+  "authors": [
+   "Zhao et al."
+  ],
+  "journal": "The Computer Journal 67(12) (2024) 3207-3220",
+  "journal_pages": [
+   3210,
+   3211
+  ],
+  "theorem": "Theorem 2.2 (MQ^(0), n >= 4) and Theorem 2.3 (MQ^(1), n >= 6)",
+  "related_papers": []
+ },
+ "graph_family": "mobius_cube",
+ "connectivity_type": "structure",
+ "fault_structure": "P_k",
+ "canonical_structure": "P_l",
+ "status": "published",
+ "summary": "Path-structure connectivity of MQ_n is piecewise by the parity of k, for 3 <= k <= 2n.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/mobius_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/P_l.json",
+ "finite_validation": "SCPBench/theorems/mobius_cube/P_l.finite_validation.json"
+}

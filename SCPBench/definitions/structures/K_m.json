@@ -1,0 +1,32 @@
+{
+  "id": "K_m",
+  "symbol": "K_m",
+  "parameters": [
+    "m"
+  ],
+  "definition": "For an integer m >= 1, K_m is the complete graph on m vertices; every two distinct vertices are adjacent.",
+  "example": {
+    "name": "K_3",
+    "vertices": [
+      "v1",
+      "v2",
+      "v3"
+    ],
+    "edges": [
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v1",
+        "v3"
+      ],
+      [
+        "v2",
+        "v3"
+      ]
+    ]
+  },
+  "recognizer": "clique(order=m)",
+  "copy_semantics": "A copy of this structure in a host graph is any subgraph isomorphic to it (following the structure-connectivity literature); the copy need not be an induced subgraph of the host graph."
+}

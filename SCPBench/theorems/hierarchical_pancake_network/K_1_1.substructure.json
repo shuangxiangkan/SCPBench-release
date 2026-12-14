@@ -1,0 +1,36 @@
+{
+ "theorem_group": "hierarchical-pancake-network-K-1-1-substructure",
+ "statement": {
+  "connectivity": "kappa_s(HPG_n; K_1,1)",
+  "value": "n",
+  "conditions": [
+   "n is an integer",
+   "n >= 3"
+  ],
+  "plain": "kappa_s(HPG_n; K_1,1) = kappa(HPG_n; K_1,1) = n for n >= 3."
+ },
+ "source": {
+  "paper": "Hyper star structure connectivity of hierarchical pancake networks",
+  "authors": [
+   "Liqing Lin",
+   "Li Wang",
+   "Yanxia Zhao"
+  ],
+  "journal": "The Journal of Supercomputing 82, Article 426 (2026)",
+  "doi": "10.1007/s11227-026-08596-1",
+  "theorem": "Theorem 1.1(1)"
+ },
+ "graph_family": "hierarchical_pancake_network",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1,1",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ },
+ "status": "published",
+ "summary": "The K_1,1-substructure connectivity of HPG_n equals n.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/hierarchical_pancake_network.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/hierarchical_pancake_network/K_1_1.substructure_validation.json"
+}

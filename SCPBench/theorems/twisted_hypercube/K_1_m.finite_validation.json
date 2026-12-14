@@ -1,0 +1,215 @@
+{
+ "theorem_group": "twisted-hypercube-k-1-m-structure",
+ "method": "exact_enumeration",
+ "topology": "twisted_hypercube",
+ "structure": "K_1,4",
+ "topology_definition": "../../definitions/topologies/twisted_hypercube.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "scope": "finite instances only; this does not prove the general theorem for all n.",
+ "instances": [
+  {
+   "topology": "twisted_hypercube",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 4
+   },
+   "num_vertices": 16,
+   "num_edges": 32,
+   "exact_value": 2,
+   "num_copies": 16,
+   "checked_combinations": 25,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "0000",
+     "leaves": [
+      "0001",
+      "0010",
+      "0100",
+      "1000"
+     ],
+     "vertices": [
+      "0000",
+      "0001",
+      "0010",
+      "0100",
+      "1000"
+     ]
+    },
+    {
+     "center": "1001",
+     "leaves": [
+      "0101",
+      "1000",
+      "1011",
+      "1111"
+     ],
+     "vertices": [
+      "0101",
+      "1000",
+      "1001",
+      "1011",
+      "1111"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.001776
+  },
+  {
+   "topology": "twisted_hypercube",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 4
+   },
+   "num_vertices": 32,
+   "num_edges": 80,
+   "exact_value": 3,
+   "num_copies": 160,
+   "checked_combinations": 13587,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "00000",
+     "leaves": [
+      "00001",
+      "00010",
+      "00100",
+      "01000"
+     ],
+     "vertices": [
+      "00000",
+      "00001",
+      "00010",
+      "00100",
+      "01000"
+     ]
+    },
+    {
+     "center": "00001",
+     "leaves": [
+      "00000",
+      "00011",
+      "00111",
+      "01101"
+     ],
+     "vertices": [
+      "00000",
+      "00001",
+      "00011",
+      "00111",
+      "01101"
+     ]
+    },
+    {
+     "center": "10001",
+     "leaves": [
+      "01001",
+      "10000",
+      "10011",
+      "11101"
+     ],
+     "vertices": [
+      "01001",
+      "10000",
+      "10001",
+      "10011",
+      "11101"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.09972
+  },
+  {
+   "topology": "twisted_hypercube",
+   "topology_parameters": {
+    "n": 6
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 4
+   },
+   "num_vertices": 64,
+   "num_edges": 192,
+   "exact_value": 3,
+   "num_copies": 960,
+   "checked_combinations": 581253,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "000000",
+     "leaves": [
+      "000001",
+      "000010",
+      "000100",
+      "001000"
+     ],
+     "vertices": [
+      "000000",
+      "000001",
+      "000010",
+      "000100",
+      "001000"
+     ]
+    },
+    {
+     "center": "001001",
+     "leaves": [
+      "000101",
+      "001000",
+      "001011",
+      "001111"
+     ],
+     "vertices": [
+      "000101",
+      "001000",
+      "001001",
+      "001011",
+      "001111"
+     ]
+    },
+    {
+     "center": "101011",
+     "leaves": [
+      "011011",
+      "100111",
+      "101001",
+      "110011"
+     ],
+     "vertices": [
+      "011011",
+      "100111",
+      "101001",
+      "101011",
+      "110011"
+     ]
+    }
+   ],
+   "elapsed_seconds": 8.213465
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 4
+ }
+}

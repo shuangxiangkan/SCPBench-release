@@ -1,0 +1,33 @@
+{
+ "theorem_group": "burnt-pancake-graph-C-l-structure",
+ "statement": {
+  "connectivity": "kappa(BP_n; C_8)",
+  "value": null,
+  "conditions": [
+   "Not determined by the source paper."
+  ],
+  "plain": "The source proves only ceil(n/2) <= kappa(BP_n; C_8) <= n and conjectures the value is n; only kappa_s is determined."
+ },
+ "source": {
+  "paper": "The structure fault tolerance of burnt pancake networks",
+  "authors": [
+   "Huifen Ge",
+   "Chengfu Ye",
+   "Shumin Zhang"
+  ],
+  "journal": "Open Mathematics (2023), doi:10.1515/math-2023-0113",
+  "theorem": "Theorem 5.4 (bounds) and Conjecture 6.1",
+  "related_papers": []
+ },
+ "graph_family": "burnt_pancake_graph",
+ "connectivity_type": "structure",
+ "fault_structure": "C_8",
+ "canonical_structure": "C_l",
+ "status": "catalog_stub",
+ "formula_status": "not_determined_in_source",
+ "summary": "Open in source (Conjecture 6.1). Our exhaustive kappa(BP_3; C_8) = 3 = n supports the conjecture.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/burnt_pancake_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/C_l.json",
+ "finite_validation": null
+}

@@ -1,0 +1,188 @@
+{
+ "theorem_group": "augmented-cube-K-1-m-structure",
+ "method": "exact_enumeration",
+ "topology": "augmented_cube",
+ "structure": "K_1,M",
+ "topology_definition": "../../definitions/topologies/augmented_cube.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "scope": "finite instances only; this does not prove the general theorem. Instances outside exhaustively checkable sizes are omitted.",
+ "instances": [
+  {
+   "topology": "augmented_cube",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 16,
+   "num_edges": 56,
+   "exact_value": 4,
+   "num_copies": 56,
+   "checked_combinations": 30275,
+   "status": "exact",
+   "expected_formula_value": 4,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "0000",
+     "leaves": [
+      "0001"
+     ],
+     "vertices": [
+      "0000",
+      "0001"
+     ]
+    },
+    {
+     "center": "0000",
+     "leaves": [
+      "0010"
+     ],
+     "vertices": [
+      "0000",
+      "0010"
+     ]
+    },
+    {
+     "center": "0100",
+     "leaves": [
+      "0111"
+     ],
+     "vertices": [
+      "0100",
+      "0111"
+     ]
+    },
+    {
+     "center": "1011",
+     "leaves": [
+      "1100"
+     ],
+     "vertices": [
+      "1011",
+      "1100"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.116865
+  },
+  {
+   "topology": "augmented_cube",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 16,
+   "num_edges": 56,
+   "exact_value": 3,
+   "num_copies": 240,
+   "checked_combinations": 29479,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "0000",
+     "leaves": [
+      "0001",
+      "0010"
+     ],
+     "vertices": [
+      "0000",
+      "0001",
+      "0010"
+     ]
+    },
+    {
+     "center": "0000",
+     "leaves": [
+      "0001",
+      "0111"
+     ],
+     "vertices": [
+      "0000",
+      "0001",
+      "0111"
+     ]
+    },
+    {
+     "center": "0100",
+     "leaves": [
+      "1011",
+      "1100"
+     ],
+     "vertices": [
+      "0100",
+      "1011",
+      "1100"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.111531
+  },
+  {
+   "topology": "augmented_cube",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 3
+   },
+   "num_vertices": 16,
+   "num_edges": 56,
+   "exact_value": 2,
+   "num_copies": 460,
+   "checked_combinations": 1073,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "0000",
+     "leaves": [
+      "0001",
+      "0010",
+      "0100"
+     ],
+     "vertices": [
+      "0000",
+      "0001",
+      "0010",
+      "0100"
+     ]
+    },
+    {
+     "center": "0100",
+     "leaves": [
+      "0111",
+      "1011",
+      "1100"
+     ],
+     "vertices": [
+      "0100",
+      "0111",
+      "1011",
+      "1100"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.00634
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "K_1,m"
+}

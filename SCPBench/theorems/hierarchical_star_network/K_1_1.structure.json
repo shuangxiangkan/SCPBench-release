@@ -1,0 +1,35 @@
+{
+ "theorem_group": "hierarchical-star-network-K-1-1-structure",
+ "statement": {
+  "connectivity": "kappa(HS_n; K_{1,1})",
+  "value": "n",
+  "conditions": [
+   "n is an integer",
+   "n >= 3"
+  ],
+  "plain": "kappa(HS_n;K_{1,1})=n for n>=3."
+ },
+ "source": {
+  "paper": "Hyper Star Fault Tolerance of Hierarchical Star Networks",
+  "authors": [
+   "Lulu Yang",
+   "Xiaohui Hua"
+  ],
+  "journal": "Journal of Interconnection Networks 23(4) (2023) 2350001",
+  "doi": "10.1142/S0219265923500019",
+  "theorem": "Theorem 1.1"
+ },
+ "graph_family": "hierarchical_star_network",
+ "connectivity_type": "structure",
+ "fault_structure": "K_{1,1}",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ },
+ "status": "published",
+ "summary": "Edge-star structure connectivity of hierarchical star networks.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/hierarchical_star_network.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/hierarchical_star_network/K_1_1.finite_validation.json"
+}

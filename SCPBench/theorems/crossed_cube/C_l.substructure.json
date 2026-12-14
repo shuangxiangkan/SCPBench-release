@@ -1,0 +1,29 @@
+{
+ "theorem_group": "crossed-cube-C-l-substructure",
+ "statement": {
+  "connectivity": "kappa_s(CQ_n; C_k)",
+  "value": "ceil(n / ceil(k/2))",
+  "conditions": [
+   "n and k are integers",
+   "n >= 4",
+   "4 <= k <= n"
+  ],
+  "plain": "kappa_s(CQ_n; C_k) = ceil(n/ceil(k/2)) for n >= 4 and 4 <= k <= n. Later work determines kappa(CQ_n; C_k) only for additional specific cycle families, recorded in C_l.structure.json."
+ },
+ "source": {
+  "papers": [
+   "Structure connectivity and substructure connectivity of the crossed cube"
+  ],
+  "theorem": "Theorem 3"
+ },
+ "graph_family": "crossed_cube",
+ "connectivity_type": "substructure",
+ "fault_structure": "C_l",
+ "canonical_structure": "C_l",
+ "status": "published",
+ "summary": "Cycle-substructure connectivity of CQ_n is ceil(n/ceil(k/2)) for 4 <= k <= n.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/crossed_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/C_l.json",
+ "finite_validation": "SCPBench/theorems/crossed_cube/C_l.substructure_validation.json"
+}

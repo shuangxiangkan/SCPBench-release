@@ -1,0 +1,37 @@
+{
+ "theorem_group": "folded-hypercube-K-1-m-structure",
+ "statement": {
+  "connectivity": "kappa(FQ_n; K_1,m)",
+  "value": "ceil((n + 1)/2)",
+  "conditions": [
+   "n and m are integers",
+   "either n >= 7 and 2 <= m <= n - 1, or 5 <= n <= 6 and 2 <= m <= n - 2"
+  ],
+  "plain": "kappa(FQ_n; K_1,m) = kappa_s(FQ_n; K_1,m) = ceil((n + 1)/2) for n >= 7 and 2 <= m <= n - 1; the same value holds for 5 <= n <= 6 and 2 <= m <= n - 2."
+ },
+ "source": {
+  "paper": "Star Structure Connectivity of Folded hypercubes and Augmented cubes",
+  "authors": [
+   "Lina Ba",
+   "Hailun Wu",
+   "Heping Zhang"
+  ],
+  "journal": "arXiv:2111.10514v2 [math.CO] (2022)",
+  "journal_page": null,
+  "theorem": "Theorem 3.7",
+  "related_papers": [
+   "Structure fault tolerance of hypercubes and folded hypercubes",
+   "The star-structure connectivity and star-substructure connectivity of hypercubes and folded hypercubes"
+  ]
+ },
+ "graph_family": "folded_hypercube",
+ "connectivity_type": "structure",
+ "fault_structure": "K_1,m",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Star-structure connectivity of FQ_n is ceil((n + 1)/2), including the source's stated n = 5,6 extension.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/folded_hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/folded_hypercube/K_1_m.finite_validation.json"
+}

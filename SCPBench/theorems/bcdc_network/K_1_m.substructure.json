@@ -1,0 +1,34 @@
+{
+ "theorem_group": "bcdc-network-k-1-m-substructure",
+ "statement": {
+  "connectivity": "kappa_s(B_n; K_1,t)",
+  "value": "(2n - 4)/(1 + t) + 1 if 2 <= t <= n - 3 and r = 1; 2*ceil((n - 1)/(1 + t)) otherwise, where r = (n - 1) mod (1 + t)",
+  "conditions": [
+   "n and t are integers",
+   "n >= 4",
+   "2 <= t <= 2n - 3"
+  ],
+  "plain": "kappa(B_n; K_1,t) = kappa_s(B_n; K_1,t) = (2n-4)/(1+t) + 1 if 2 <= t <= n-3 and r = 1, and 2*ceil((n-1)/(1+t)) otherwise, where r is the remainder of n-1 divided by 1+t."
+ },
+ "source": {
+  "paper": "The structure connectivity of Data Center Networks",
+  "authors": [
+   "Lina Ba",
+   "Heping Zhang"
+  ],
+  "journal": "arXiv:2212.13003 (2022)",
+  "journal_page": null,
+  "theorem": "Theorem 4.8",
+  "related_papers": []
+ },
+ "graph_family": "bcdc_network",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1,t",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: Star-structure connectivity of B_n, two-branch formula in the remainder r.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/bcdc_network.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/bcdc_network/K_1_m.substructure_validation.json"
+}

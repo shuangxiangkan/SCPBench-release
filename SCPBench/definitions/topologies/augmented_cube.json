@@ -1,0 +1,45 @@
+{
+  "id": "augmented_cube",
+  "symbol": "AQ_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "For n = 1, the augmented cube AQ_1 is K_2 with vertices 0 and 1. For n >= 2, AQ_n is obtained from two disjoint copies of AQ_{n-1}, denoted 0AQ_{n-1} and 1AQ_{n-1}. For every (n-1)-bit string x, add a hypercube edge between 0x and 1x and a complement edge between 0x and 1\\bar{x}, where \\bar{x} is the bitwise complement of x.",
+  "example": {
+    "name": "AQ_2",
+    "n": 2,
+    "vertices": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "edges": [
+      [
+        "00",
+        "01"
+      ],
+      [
+        "10",
+        "11"
+      ],
+      [
+        "00",
+        "10"
+      ],
+      [
+        "01",
+        "11"
+      ],
+      [
+        "00",
+        "11"
+      ],
+      [
+        "01",
+        "10"
+      ]
+    ]
+  },
+  "generator": "augmented_cube"
+}

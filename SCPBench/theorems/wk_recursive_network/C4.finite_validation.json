@@ -1,0 +1,50 @@
+{
+ "theorem_group": "wk-recursive-network-C4-structure",
+ "method": "exact_enumeration",
+ "topology": "wk_recursive_network",
+ "structure": "C4",
+ "topology_definition": "../../definitions/topologies/wk_recursive_network.json",
+ "structure_definition": "../../definitions/structures/C_l.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "wk_recursive_network",
+   "topology_parameters": {
+    "d": 5,
+    "t": 2
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 25,
+   "exact_value": 1,
+   "num_copies": 25,
+   "checked_combinations": 5,
+   "status": "exact",
+   "expected_formula_value": 1,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "01",
+      "02",
+      "03",
+      "04"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.001371,
+   "num_edges": 60
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "C_l",
+ "structure_parameters": {
+  "l": 4
+ }
+}

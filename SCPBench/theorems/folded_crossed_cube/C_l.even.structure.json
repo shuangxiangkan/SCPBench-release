@@ -1,0 +1,34 @@
+{
+ "theorem_group": "folded-crossed-cube-C-even-structure",
+ "statement": {
+  "connectivity": "kappa(FCQ_n; C_{2k})",
+  "value": "floor((n + 1)/k) + 1",
+  "conditions": [
+   "n and k are integers",
+   "n >= 8",
+   "6 <= k <= n + 1",
+   "k is even"
+  ],
+  "plain": "For the even-cycle case stated in Theorem 5.10, kappa(FCQ_n;C_{2k})=floor((n+1)/k)+1."
+ },
+ "source": {
+  "paper": "Structure connectivity of folded cross cubes",
+  "authors": [
+   "Lina Ba",
+   "Heping Zhang"
+  ],
+  "journal": "The Computer Journal 68(5) (2025) 502-509",
+  "doi": "10.1093/comjnl/bxae127",
+  "theorem": "Theorem 5.10"
+ },
+ "graph_family": "folded_crossed_cube",
+ "connectivity_type": "structure",
+ "fault_structure": "C_{2k}",
+ "canonical_structure": "C_l",
+ "status": "published",
+ "summary": "Even-cycle structure connectivity of folded crossed cubes.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/folded_crossed_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/C_l.json",
+ "finite_validation": null
+}

@@ -1,0 +1,46 @@
+{
+ "theorem_group": "complete-bipartite-graph-C-l-structure",
+ "method": "exact_enumeration",
+ "topology": "complete_bipartite_graph",
+ "structure": "C_l",
+ "topology_definition": "../../definitions/topologies/complete_bipartite_graph.json",
+ "structure_definition": "../../definitions/structures/C_l.json",
+ "scope": "The smallest theorem-valid C_4 case K_{2,4} is checked exactly.",
+ "instances": [
+  {
+   "topology_parameters": {
+    "n1": 2,
+    "n2": 4
+   },
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 6,
+   "num_edges": 8,
+   "exact_value": 1,
+   "num_copies": 6,
+   "checked_combinations": 1,
+   "status": "exact",
+   "expected_formula_value": 1,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "L:0",
+      "L:1",
+      "R:0",
+      "R:1"
+     ]
+    }
+   ],
+   "topology": "complete_bipartite_graph",
+   "structure": "C_l",
+   "copy_semantics": "subgraphs_may_overlap"
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "C_l"
+}

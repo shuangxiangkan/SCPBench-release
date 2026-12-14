@@ -1,0 +1,38 @@
+{
+ "theorem_group": "bubble-sort-graph-K-1-m-structure",
+ "statement": {
+  "connectivity": "kappa(B_n; K_1,r)",
+  "value": "ceil((n - 1)/2)",
+  "conditions": [
+   "n and r are integers",
+   "n >= 7",
+   "2 <= r <= 4"
+  ],
+  "plain": "kappa(B_n; K_1,r) = kappa_s(B_n; K_1,r) = ceil((n - 1)/2) for n >= 7 and 2 <= r <= 4."
+ },
+ "source": {
+  "paper": "Hyper star fault tolerance of bubble sort networks",
+  "authors": [
+   "Lulu Yang",
+   "Xiaohui Hua",
+   "Yuxing Yang"
+  ],
+  "journal": "Theoretical Computer Science 951 (2023) 113770",
+  "journal_page": null,
+  "doi": "10.1016/j.tcs.2023.113770",
+  "theorem": "Theorem 1.1",
+  "related_papers": [
+   "Path and cycle fault tolerance of bubble-sort graph networks"
+  ]
+ },
+ "graph_family": "bubble_sort_graph",
+ "connectivity_type": "structure",
+ "fault_structure": "K_1,r",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Star-structure connectivity of B_n is ceil((n - 1)/2) for stars with two through four leaves.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/bubble_sort_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": null
+}

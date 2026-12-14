@@ -1,0 +1,34 @@
+{
+ "theorem_group": "bicube-network-K-1-substructure",
+ "method": "exact_enumeration",
+ "topology": "bicube_network",
+ "structure": "K_1",
+ "topology_definition": "../../definitions/topologies/bicube_network.json",
+ "structure_definition": "../../definitions/structures/K_1.json",
+ "scope": "BQ_4 is checked exactly; K_1 structure and substructure semantics coincide.",
+ "instances": [
+  {
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure_parameters": {},
+   "num_vertices": 16,
+   "num_edges": 32,
+   "exact_value": 4,
+   "num_copies": 16,
+   "checked_combinations": 881,
+   "status": "exact",
+   "expected_formula_value": 4,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": null,
+   "topology": "bicube_network",
+   "structure": "K_1",
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap"
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "substructure",
+ "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+ "canonical_structure": "K_1"
+}

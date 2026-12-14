@@ -1,0 +1,34 @@
+{
+ "theorem_group": "q-plus-cayley-graph-P-l-structure",
+ "statement": {
+  "connectivity": "kappa(Q_n^+(q); P_k)",
+  "value": "ceil(2(n + 1)/(k + 1)) if k is odd; ceil(2(n + 1)/k) if k is even",
+  "conditions": [
+   "n, q and k are integers",
+   "n >= 6",
+   "5 <= q <= n",
+   "3 <= k <= 2n"
+  ],
+  "plain": "Path-structure connectivity of Q_n^+(q) follows the parity formula."
+ },
+ "source": {
+  "paper": "Structure connectivity of a class of Cayley graph",
+  "authors": [
+   "Lina Ba",
+   "Chunsong Bai"
+  ],
+  "journal": "International Journal of Computer Mathematics: Computer Systems Theory 10(1-2) (2025) 1-12",
+  "doi": "10.1080/23799927.2024.2424746",
+  "theorem": "Theorem 5.5"
+ },
+ "graph_family": "q_plus_cayley_graph",
+ "connectivity_type": "structure",
+ "fault_structure": "P_k",
+ "canonical_structure": "P_l",
+ "status": "published",
+ "summary": "Path-structure connectivity of Q_n^+ Cayley graphs.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/q_plus_cayley_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/P_l.json",
+ "finite_validation": null
+}

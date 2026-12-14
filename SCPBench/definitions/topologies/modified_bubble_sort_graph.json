@@ -1,0 +1,47 @@
+{
+  "id": "modified_bubble_sort_graph",
+  "symbol": "MBS_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "The modified bubble-sort graph is a permutation network obtained from the bubble-sort graph by adding or replacing selected transposition edges according to the modified bubble-sort rule used in the reliability-evaluation papers.",
+  "example": {
+    "name": "MBS_3 example",
+    "n": 3,
+    "vertices": [
+      "123",
+      "132",
+      "213",
+      "231",
+      "312",
+      "321"
+    ],
+    "edges": [
+      [
+        "123",
+        "132"
+      ],
+      [
+        "132",
+        "312"
+      ],
+      [
+        "312",
+        "321"
+      ],
+      [
+        "321",
+        "231"
+      ],
+      [
+        "231",
+        "213"
+      ],
+      [
+        "213",
+        "123"
+      ]
+    ]
+  },
+  "generator": "modified_bubble_sort_graph"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "folded_divide_and_swap_cube",
+  "symbol": "FDSC_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "The folded divide-and-swap cube FDSC_n is obtained from the divide-and-swap cube DSC_n by adding folding edges between prescribed complementary vertices.",
+  "example": {
+    "name": "FDSC_1 example",
+    "n": 1,
+    "vertices": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "edges": [
+      [
+        "00",
+        "01"
+      ],
+      [
+        "10",
+        "11"
+      ],
+      [
+        "00",
+        "10"
+      ],
+      [
+        "01",
+        "11"
+      ],
+      [
+        "00",
+        "11"
+      ],
+      [
+        "01",
+        "10"
+      ]
+    ]
+  },
+  "generator": "folded_divide_and_swap_cube"
+}

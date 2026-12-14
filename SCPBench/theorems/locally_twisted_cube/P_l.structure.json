@@ -1,0 +1,36 @@
+{
+ "theorem_group": "locally-twisted-cube-P-l-structure",
+ "statement": {
+  "connectivity": "kappa(LTQ_n; P_r)",
+  "value": "ceil(2n/r) if r is even; ceil(2n/(r + 1)) if r is odd",
+  "conditions": [
+   "n and r are integers",
+   "3 <= r <= n"
+  ],
+  "plain": "kappa(LTQ_n; P_r) = kappa_s(LTQ_n; P_r) = ceil(2n/r) if r is even, and ceil(2n/(r + 1)) if r is odd, for 3 <= r <= n."
+ },
+ "source": {
+  "paper": "Super fault-tolerance assessment of locally twisted cubes based on the structure connectivity",
+  "authors": [
+   "Tzu-Liang Kung",
+   "Yuan-Hsiang Teng",
+   "Cheng-Kuan Lin"
+  ],
+  "journal": "Theoretical Computer Science 889 (2021) 25-40",
+  "journal_page": 34,
+  "theorem": "Theorem 7",
+  "related_papers": [
+   "Structure connectivity of folded locally twistedcubes"
+  ]
+ },
+ "graph_family": "locally_twisted_cube",
+ "connectivity_type": "structure",
+ "fault_structure": "P_r",
+ "canonical_structure": "P_l",
+ "status": "published",
+ "summary": "Path-structure connectivity of LTQ_n is piecewise by the parity of r, matching the hypercube formula.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/locally_twisted_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/P_l.json",
+ "finite_validation": "SCPBench/theorems/locally_twisted_cube/P_l.finite_validation.json"
+}

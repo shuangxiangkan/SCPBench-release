@@ -1,0 +1,60 @@
+{
+ "theorem_group": "exchanged-hypercube-P-l-2024-structure",
+ "method": "exact_enumeration",
+ "topology": "exchanged_hypercube",
+ "structure": "P_l",
+ "topology_definition": "../../definitions/topologies/exchanged_hypercube.json",
+ "structure_definition": "../../definitions/structures/P_l.json",
+ "scope": "Smallest legal exchanged hypercube with a nontrivial three-vertex path.",
+ "instances": [
+  {
+   "topology": "exchanged_hypercube",
+   "topology_parameters": {
+    "s": 3,
+    "t": 3
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 3
+   },
+   "num_vertices": 128,
+   "num_edges": 256,
+   "exact_value": 3,
+   "num_copies": 768,
+   "checked_combinations": 330251,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000000",
+      "0000001",
+      "0000011"
+     ]
+    },
+    {
+     "vertices": [
+      "0000100",
+      "0010100",
+      "0010101"
+     ]
+    },
+    {
+     "vertices": [
+      "0000111",
+      "0001101",
+      "0001111"
+     ]
+    }
+   ],
+   "elapsed_seconds": 9.981681
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "P_l"
+}

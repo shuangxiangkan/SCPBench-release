@@ -1,0 +1,34 @@
+{
+ "theorem_group": "wheel-network-P-l-structure",
+ "statement": {
+  "connectivity": "kappa(CW_n; P_l)",
+  "value": "ceil((2n - 2)/(k + 1)) if l = 2k + 1; ceil((2n - 2)/k) if l = 2k",
+  "conditions": [
+   "n, k and l are integers",
+   "l = 2k + 1 with n >= 5 and k + 1 <= 2n - 4",
+   "l = 2k with n >= 6 and k <= 2n - 4"
+  ],
+  "plain": "kappa(CW_n; P_{2k+1}) = kappa_s(CW_n; P_{2k+1}) = ceil((2n-2)/(k+1)) for n >= 5 and k+1 <= 2n-4; and kappa(CW_n; P_{2k}) = kappa_s(CW_n; P_{2k}) = ceil((2n-2)/k) for n >= 6 and k <= 2n-4."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of wheel networks",
+  "authors": [
+   "Wei Feng",
+   "Shiying Wang"
+  ],
+  "journal": "Theoretical Computer Science (2020)",
+  "journal_page": null,
+  "theorem": "Theorem 1",
+  "related_papers": []
+ },
+ "graph_family": "wheel_network",
+ "connectivity_type": "structure",
+ "fault_structure": "P_l",
+ "canonical_structure": "P_l",
+ "status": "published",
+ "summary": "Path-structure connectivity of the wheel network CW_n, piecewise by the parity of l.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/wheel_network.json",
+ "structure_definition": "SCPBench/definitions/structures/P_l.json",
+ "finite_validation": null
+}

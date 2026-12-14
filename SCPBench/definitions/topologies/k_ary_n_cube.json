@@ -1,0 +1,100 @@
+{
+  "id": "k_ary_n_cube",
+  "symbol": "Q_n^k",
+  "parameters": [
+    "k",
+    "n"
+  ],
+  "definition": "For integers k >= 2 and n >= 1, the k-ary n-cube has vertex set {0,1,...,k-1}^n. Two vertices are adjacent if and only if they differ in exactly one coordinate, and in that coordinate the two values differ by 1 modulo k.",
+  "example": {
+    "name": "Q_2^3",
+    "k": 3,
+    "n": 2,
+    "vertices": [
+      "00",
+      "01",
+      "02",
+      "10",
+      "11",
+      "12",
+      "20",
+      "21",
+      "22"
+    ],
+    "edges": [
+      [
+        "00",
+        "01"
+      ],
+      [
+        "01",
+        "02"
+      ],
+      [
+        "02",
+        "00"
+      ],
+      [
+        "10",
+        "11"
+      ],
+      [
+        "11",
+        "12"
+      ],
+      [
+        "12",
+        "10"
+      ],
+      [
+        "20",
+        "21"
+      ],
+      [
+        "21",
+        "22"
+      ],
+      [
+        "22",
+        "20"
+      ],
+      [
+        "00",
+        "10"
+      ],
+      [
+        "10",
+        "20"
+      ],
+      [
+        "20",
+        "00"
+      ],
+      [
+        "01",
+        "11"
+      ],
+      [
+        "11",
+        "21"
+      ],
+      [
+        "21",
+        "01"
+      ],
+      [
+        "02",
+        "12"
+      ],
+      [
+        "12",
+        "22"
+      ],
+      [
+        "22",
+        "02"
+      ]
+    ]
+  },
+  "generator": "k_ary_n_cube"
+}

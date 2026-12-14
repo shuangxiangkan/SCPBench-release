@@ -1,0 +1,81 @@
+{
+ "theorem_group": "directed-k-ary-n-cube-directed-path-substructure",
+ "method": "exact_enumeration",
+ "connectivity_type": "substructure",
+ "topology": "directed_k_ary_n_cube",
+ "structure": "directed P_t",
+ "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+ "semantics_note": "kappa_s: each element of the cut may be a copy of ANY CONNECTED SUBGRAPH of H (not H itself), so kappa_s(G;H) <= kappa(G;H). Copies are subgraphs (not induced) and may overlap; the checker deletes the union of their vertex sets.",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "directed_k_ary_n_cube",
+   "topology_parameters": {
+    "n": 2,
+    "k": 3
+   },
+   "structure": "directed_path",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 9,
+   "exact_value": 1,
+   "num_copies": 105,
+   "checked_combinations": 28,
+   "status": "exact",
+   "expected_formula_value": 1,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 1,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00",
+      "01",
+      "02"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.001871,
+   "num_edges": 18
+  },
+  {
+   "topology": "directed_k_ary_n_cube",
+   "topology_parameters": {
+    "n": 2,
+    "k": 3
+   },
+   "structure": "directed_path",
+   "structure_parameters": {
+    "l": 2
+   },
+   "num_vertices": 9,
+   "exact_value": 2,
+   "num_copies": 27,
+   "checked_combinations": 32,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 2,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00"
+     ]
+    },
+    {
+     "vertices": [
+      "12"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.000556,
+   "num_edges": 18
+  }
+ ],
+ "status": "passed",
+ "canonical_structure": "directed_path"
+}

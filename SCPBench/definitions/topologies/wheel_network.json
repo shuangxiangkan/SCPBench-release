@@ -1,0 +1,34 @@
+{
+  "id": "wheel_network",
+  "symbol": "CW_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "The n-dimensional wheel network CW_n (Shi et al.) is the Cayley graph on the symmetric group S_n whose vertices are the n! permutations u = u_1 u_2 ... u_n, with u adjacent to v iff v is obtained from u by applying one transposition from S = {(1 i) : 2 <= i <= n} u {(i i+1) : 2 <= i <= n-1} u {(2 n)}. CW_n is (2n-2)-regular, bipartite, vertex-transitive and triangle-free.",
+  "example": {
+    "instance": "CW_3 (S = {(1 2), (1 3), (2 3)})",
+    "vertices": [
+      "123",
+      "132",
+      "213",
+      "231",
+      "312",
+      "321"
+    ],
+    "edges": [
+      [
+        "123",
+        "213"
+      ],
+      [
+        "123",
+        "321"
+      ],
+      [
+        "123",
+        "132"
+      ]
+    ]
+  },
+  "generator": "wheel_network"
+}

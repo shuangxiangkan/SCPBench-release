@@ -1,0 +1,35 @@
+{
+ "theorem_group": "arrangement-graph-K-1-m-substructure",
+ "statement": {
+  "connectivity": "kappa_s(A_{n,k}; K_1,m)",
+  "value": "k*floor((n-k)/(m+1)) + ceil(k/2) if (n-k) mod (m+1) = 1; k*ceil((n-k)/(m+1)) otherwise",
+  "conditions": [
+   "n, k and m are integers",
+   "k >= 3",
+   "m >= 2",
+   "n >= k + m + 1"
+  ],
+  "plain": "kappa(A_{n,k}; K_1,m) = kappa_s(A_{n,k}; K_1,m) = k*floor((n-k)/(m+1)) + ceil(k/2) if (n-k) mod (m+1) = 1, and k*ceil((n-k)/(m+1)) otherwise, for k >= 3, m >= 2 and n >= k + m + 1."
+ },
+ "source": {
+  "paper": "Structure Fault-tolerance of Arrangement Graphs",
+  "authors": [
+   "Yafei Lei",
+   "Jixiang Meng"
+  ],
+  "journal": "Applied Mathematics and Computation 381 (2020) 125287",
+  "journal_page": null,
+  "theorem": "Theorem 3.6",
+  "related_papers": []
+ },
+ "graph_family": "arrangement_graph",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1,m",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: Star-structure connectivity of A_{n,k}, two-branch formula in (n-k) mod (m+1).",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/arrangement_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": null
+}

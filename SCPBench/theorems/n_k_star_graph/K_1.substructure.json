@@ -1,0 +1,34 @@
+{
+ "theorem_group": "n-k-star-graph-K-1-substructure",
+ "statement": {
+  "connectivity": "kappa_s(S_{n,k}; K_1)",
+  "value": "n - 1",
+  "conditions": [
+   "n and k are integers",
+   "1 <= k <= n - 1"
+  ],
+  "plain": "kappa(S_{n,k}; K_1) = kappa_s(S_{n,k}; K_1) = kappa(S_{n,k}) = n - 1."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of (n, k)-star graph networks",
+  "authors": [
+   "Chunfang Li",
+   "Shangwei Lin",
+   "Shengjia Li"
+  ],
+  "journal": "2018 15th International Symposium on Pervasive Systems, Algorithms and Networks (I-SPAN), IEEE, pp. 240-246",
+  "journal_page": null,
+  "theorem": "Preliminaries (K_1 reduces to the ordinary connectivity kappa(S_{n,k}) = n - 1)",
+  "related_papers": []
+ },
+ "graph_family": "n_k_star_graph",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1",
+ "canonical_structure": "K_1",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: K_1-structure connectivity of S_{n,k} equals the ordinary connectivity n - 1.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/n_k_star_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1.json",
+ "finite_validation": "SCPBench/theorems/n_k_star_graph/K_1.substructure_validation.json"
+}

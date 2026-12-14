@@ -1,0 +1,40 @@
+{
+ "theorem_group": "hypercube-K-1-m-substructure",
+ "statement": {
+  "connectivity": "kappa_s(Q_n; K_1,r)",
+  "value": "ceil(n/2)",
+  "conditions": [
+   "n and r are integers",
+   "either 2 <= r <= 3 and n >= 3, or 4 <= r <= 6 and n >= r, or r >= 2 and n > f(r)",
+   "for odd r >= 3, f(r) = max((r + 7)/2, (r^2 + 4r + 3)/8)",
+   "for even r >= 2, f(r) = max((r^2 + 2r)/8, (r + 8)/2, (r^2 + 6r + 12)/12)"
+  ],
+  "plain": "kappa(Q_n; K_1,r) = kappa_s(Q_n; K_1,r) = ceil(n/2) for the stated proven ranges. The cases 7 <= r <= n <= f(r) remain open in the source."
+ },
+ "source": {
+  "paper": "The star-structure connectivity and star-substructure connectivity of hypercubes and folded hypercubes",
+  "authors": [
+   "Lina Ba",
+   "Heping Zhang"
+  ],
+  "journal": "The Computer Journal 65 (2022) 3156-3166; arXiv:2009.13751",
+  "journal_page": null,
+  "theorem": "Theorems 3.13, 4.3, 4.6, and 4.8, combined with the r = 2,3 cases cited in the paper",
+  "related_papers": [
+   "Structure fault tolerance of hypercubes and folded hypercubes",
+   "Structure connectivity and substructure connectivity of hypercubes",
+   "Characterizations of Minimum Structure- and Substructure-Cuts of Hypercubes",
+   "Fault-tolerability analysis of hypercubes based on 3-component path-structure connectivity"
+  ]
+ },
+ "graph_family": "hypercube",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1,r",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Star-substructure connectivity of Q_n is ceil(n/2) on the proven general and low-r ranges.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": null
+}

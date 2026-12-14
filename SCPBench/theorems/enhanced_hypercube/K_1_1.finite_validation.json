@@ -1,0 +1,37 @@
+{
+  "theorem_group": "enhanced-hypercube-K-1-1-structure",
+  "method": "exact_enumeration",
+  "topology": "enhanced_hypercube",
+  "structure": "K_1,1",
+  "topology_definition": "../../definitions/topologies/enhanced_hypercube.json",
+  "structure_definition": "../../definitions/structures/K_1_m.json",
+  "copy_semantics": "subgraphs_may_overlap",
+  "scope": "Finite instances only; this does not prove the general theorem.",
+  "instances": [{
+    "topology": "enhanced_hypercube",
+    "topology_parameters": {"n": 5, "k": 2},
+    "structure": "K_1,m",
+    "structure_parameters": {"m": 1},
+    "num_vertices": 32,
+    "num_edges": 96,
+    "exact_value": 5,
+    "num_copies": 96,
+    "checked_combinations": 5909110,
+    "status": "exact",
+    "copy_semantics": "subgraphs_may_overlap",
+    "expected_formula_value": 5,
+    "matches_theorem_formula": true,
+    "checker_version": "scpbench-exact",
+    "witness": [
+      {"center": "00000", "leaves": ["00001"], "vertices": ["00000", "00001"]},
+      {"center": "00110", "leaves": ["00111"], "vertices": ["00110", "00111"]},
+      {"center": "01010", "leaves": ["01011"], "vertices": ["01010", "01011"]},
+      {"center": "01100", "leaves": ["01101"], "vertices": ["01100", "01101"]},
+      {"center": "10010", "leaves": ["10011"], "vertices": ["10010", "10011"]}
+    ]
+  }],
+  "status": "passed",
+  "connectivity_type": "structure",
+  "canonical_structure": "K_1,m",
+  "structure_parameters": {"m": 1}
+}

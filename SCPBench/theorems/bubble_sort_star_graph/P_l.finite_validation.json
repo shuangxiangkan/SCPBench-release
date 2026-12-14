@@ -1,0 +1,145 @@
+{
+ "theorem_group": "bubble-sort-star-graph-P-l-structure",
+ "method": "exact_enumeration",
+ "topology": "bubble_sort_star_graph",
+ "structure": "P_l",
+ "topology_definition": "../../definitions/topologies/bubble_sort_star_graph.json",
+ "structure_definition": "../../definitions/structures/P_l.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only. BS_4 (24 vertices) is the only exhaustively searchable size for most structures; BS_5 has 120 vertices.",
+ "instances": [
+  {
+   "topology": "bubble_sort_star_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 3
+   },
+   "num_vertices": 24,
+   "num_edges": 60,
+   "exact_value": 3,
+   "num_copies": 240,
+   "checked_combinations": 42640,
+   "status": "exact",
+   "copy_semantics": "subgraphs_may_overlap",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234",
+      "1243",
+      "1423"
+     ]
+    },
+    {
+     "vertices": [
+      "1342",
+      "2341",
+      "2431"
+     ]
+    },
+    {
+     "vertices": [
+      "3142",
+      "3412",
+      "4132"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.241282
+  },
+  {
+   "topology": "bubble_sort_star_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 5
+   },
+   "num_vertices": 24,
+   "num_edges": 60,
+   "exact_value": 2,
+   "num_copies": 2544,
+   "checked_combinations": 4629,
+   "status": "exact",
+   "copy_semantics": "subgraphs_may_overlap",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234",
+      "1243",
+      "1342",
+      "1423",
+      "1432"
+     ]
+    },
+    {
+     "vertices": [
+      "2134",
+      "2314",
+      "2341",
+      "3124",
+      "4321"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.046612
+  },
+  {
+   "topology": "bubble_sort_star_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 7
+   },
+   "num_vertices": 24,
+   "num_edges": 60,
+   "exact_value": 2,
+   "num_copies": 22104,
+   "checked_combinations": 22355,
+   "status": "exact",
+   "copy_semantics": "subgraphs_may_overlap",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234",
+      "1243",
+      "1324",
+      "1342",
+      "1423",
+      "1432",
+      "2314"
+     ]
+    },
+    {
+     "vertices": [
+      "1234",
+      "1243",
+      "2143",
+      "3124",
+      "3142",
+      "4123",
+      "4132"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.688547
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "P_l"
+}

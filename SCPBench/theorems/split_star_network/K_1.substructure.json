@@ -1,0 +1,33 @@
+{
+ "theorem_group": "split-star-network-K-1-substructure",
+ "statement": {
+  "connectivity": "kappa_s(S^2_n; K_1)",
+  "value": "2n - 3",
+  "conditions": [
+   "n is an integer",
+   "n >= 3"
+  ],
+  "plain": "kappa(S^2_n; K_1) = kappa_s(S^2_n; K_1) = kappa(S^2_n) = 2n - 3."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of split-star networks",
+  "authors": [
+   "Lina Zhao",
+   "Shiying Wang"
+  ],
+  "journal": "Discrete Applied Mathematics 341 (2023) 359-371",
+  "journal_page": 361,
+  "theorem": "Theorem 2.2",
+  "related_papers": []
+ },
+ "graph_family": "split_star_network",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1",
+ "canonical_structure": "K_1",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: K_1-structure connectivity of S^2_n equals the ordinary connectivity 2n - 3.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/split_star_network.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1.json",
+ "finite_validation": "SCPBench/theorems/split_star_network/K_1.substructure_validation.json"
+}

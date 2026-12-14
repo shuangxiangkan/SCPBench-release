@@ -1,0 +1,129 @@
+{
+ "theorem_group": "strong-exchanged-hypercube-K-1-m-substructure",
+ "method": "exact_enumeration",
+ "connectivity_type": "substructure",
+ "topology": "strong_exchanged_hypercube",
+ "structure": "K_1,r",
+ "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+ "semantics_note": "kappa_s: each element of the cut may be a copy of ANY CONNECTED SUBGRAPH of H (not H itself), so kappa_s(G;H) <= kappa(G;H). Copies are subgraphs (not induced) and may overlap; the checker deletes the union of their vertex sets.",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "strong_exchanged_hypercube",
+   "topology_parameters": {
+    "s": 2,
+    "t": 2
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 32,
+   "exact_value": 2,
+   "num_copies": 232,
+   "checked_combinations": 422,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 2,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00000"
+     ]
+    },
+    {
+     "vertices": [
+      "10001",
+      "11000",
+      "11001"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.01095,
+   "num_edges": 56
+  },
+  {
+   "topology": "strong_exchanged_hypercube",
+   "topology_parameters": {
+    "s": 3,
+    "t": 3
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 128,
+   "exact_value": 2,
+   "num_copies": 1440,
+   "checked_combinations": 518358,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 2,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000000",
+      "0000001",
+      "0010001"
+     ]
+    },
+    {
+     "vertices": [
+      "0110000",
+      "1010000",
+      "1110000"
+     ]
+    }
+   ],
+   "elapsed_seconds": 15.693717,
+   "num_edges": 288
+  },
+  {
+   "topology": "strong_exchanged_hypercube",
+   "topology_parameters": {
+    "s": 3,
+    "t": 3
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 3
+   },
+   "num_vertices": 128,
+   "exact_value": 2,
+   "num_copies": 2336,
+   "checked_combinations": 895574,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 2,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000000",
+      "0000001",
+      "0010001"
+     ]
+    },
+    {
+     "vertices": [
+      "0110000",
+      "1010000",
+      "1110000"
+     ]
+    }
+   ],
+   "elapsed_seconds": 27.758739,
+   "num_edges": 288
+  }
+ ],
+ "status": "passed",
+ "canonical_structure": "K_1,m"
+}

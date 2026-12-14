@@ -1,0 +1,68 @@
+{
+ "theorem_group": "star-graph-C-l-structure",
+ "method": "exact_enumeration",
+ "topology": "star_graph",
+ "structure": "C_6",
+ "topology_definition": "../../definitions/topologies/star_graph.json",
+ "structure_definition": "../../definitions/structures/C_l.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "star_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 6
+   },
+   "num_vertices": 24,
+   "num_edges": 36,
+   "exact_value": 3,
+   "num_copies": 12,
+   "checked_combinations": 102,
+   "status": "exact",
+   "copy_semantics": "subgraphs_may_overlap",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234",
+      "1324",
+      "2134",
+      "2314",
+      "3124",
+      "3214"
+     ]
+    },
+    {
+     "vertices": [
+      "1243",
+      "1342",
+      "2143",
+      "2341",
+      "3142",
+      "3241"
+     ]
+    },
+    {
+     "vertices": [
+      "1423",
+      "1432",
+      "2413",
+      "2431",
+      "3412",
+      "3421"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.003256
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "C_6"
+}

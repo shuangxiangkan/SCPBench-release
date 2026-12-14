@@ -1,0 +1,36 @@
+{
+ "theorem_group": "strong-exchanged-hypercube-C4-structure",
+ "statement": {
+  "connectivity": "kappa(SEH(s,t); C4)",
+  "value": "s",
+  "conditions": [
+   "s and t are integers",
+   "s >= 2"
+  ],
+  "plain": "kappa(SEH(s,t); C4) = s for s >= 2."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of strong exchanged hypercube",
+  "authors": [
+   "Zheng Ma",
+   "Shengzhang Ren"
+  ],
+  "journal": "Theoretical Computer Science 1069 (2026) 115801",
+  "journal_page": null,
+  "theorem": "Theorem 6",
+  "related_papers": []
+ },
+ "graph_family": "strong_exchanged_hypercube",
+ "connectivity_type": "structure",
+ "fault_structure": "C4",
+ "canonical_structure": "C_l",
+ "structure_parameters": {
+  "l": 4
+ },
+ "status": "published",
+ "summary": "C4-structure connectivity of SEH(s,t) is s (separate from the general C_2m formula).",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/strong_exchanged_hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/C_l.json",
+ "finite_validation": "SCPBench/theorems/strong_exchanged_hypercube/C4.finite_validation.json"
+}

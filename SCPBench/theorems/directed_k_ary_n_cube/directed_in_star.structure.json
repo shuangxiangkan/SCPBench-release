@@ -1,0 +1,38 @@
+{
+ "theorem_group": "directed-k-ary-n-cube-directed-in-star-structure",
+ "statement": {
+  "connectivity": "kappa(D^k_n; in-star K_1,t)",
+  "value": "n if t = 1; ceil(n/2) if 2 <= t < min(n, 2k - 1)",
+  "conditions": [
+   "n, k and t are integers",
+   "k >= 3",
+   "n >= 2",
+   "t = 1, or 2 <= t < min(n, 2k - 1)"
+  ],
+  "plain": "kappa(D^k_n; K_1,1-in-star) = n (Theorem 2.5); kappa(D^k_n; K_1,t-in-star) = ceil(n/2) for 2 <= t < min(n, 2k-1) (Theorem 2.9)."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of the directed k-ary n-cube",
+  "authors": [
+   "Yu Wang",
+   "Jixiang Meng"
+  ],
+  "journal": "International Journal of Parallel, Emergent and Distributed Systems 37(6) (2022) 649-658",
+  "journal_pages": [
+   652,
+   654
+  ],
+  "theorem": "Theorems 2.5 and 2.9",
+  "related_papers": []
+ },
+ "graph_family": "directed_k_ary_n_cube",
+ "connectivity_type": "structure",
+ "fault_structure": "in-star K_1,t",
+ "canonical_structure": "directed_in_star",
+ "status": "published",
+ "summary": "In-star structure connectivity of the directed k-ary n-cube: n for t = 1, ceil(n/2) beyond.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/directed_k_ary_n_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/directed_in_star.json",
+ "finite_validation": "SCPBench/theorems/directed_k_ary_n_cube/directed_in_star.finite_validation.json"
+}

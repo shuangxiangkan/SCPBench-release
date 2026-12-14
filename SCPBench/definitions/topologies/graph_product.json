@@ -1,0 +1,17 @@
+{
+  "id": "graph_product",
+  "symbol": "G_1 square G_2, G_1 circle G_2, or G_1 join G_2",
+  "parameters": ["product_type", "n1", "n2", "edges1", "edges2"],
+  "definition": "For explicit finite factor graphs G_1 and G_2, the Cartesian product joins (u,x) to (v,y) when u=v and xy is an edge or x=y and uv is an edge. The lexicographic product joins them when uv is an edge, or u=v and xy is an edge. The join G_1 join G_2 is their disjoint union plus all edges between the two factors. Product-theorem records use abstract factor notation; the executable generator accepts finite factors by order and edge lists.",
+  "example": {
+    "name": "K_2 square K_2",
+    "product_type": "cartesian",
+    "n1": 2,
+    "n2": 2,
+    "edges1": [[0, 1]],
+    "edges2": [[0, 1]],
+    "vertices": ["0|0", "0|1", "1|0", "1|1"],
+    "edges": [["0|0", "0|1"], ["0|0", "1|0"], ["0|1", "1|1"], ["1|0", "1|1"]]
+  },
+  "generator": "graph_product"
+}

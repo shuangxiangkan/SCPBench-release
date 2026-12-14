@@ -1,0 +1,40 @@
+{
+ "theorem_group": "hierarchical-cubic-network-K-1-m-structure",
+ "statement": {
+  "connectivity": "kappa(HCN_m; K_1,r)",
+  "value": "m + 1 if r = 1; ceil(m/2) + 1 if r >= 2",
+  "conditions": [
+   "m and r are integers",
+   "m >= 4",
+   "1 <= r <= m - 2"
+  ],
+  "plain": "For m >= 4, kappa(HCN_m; K_1,1) = kappa_s(HCN_m; K_1,1) = m + 1. For 2 <= r <= m - 2, kappa(HCN_m; K_1,r) = kappa_s(HCN_m; K_1,r) = ceil(m/2) + 1."
+ },
+ "source": {
+  "paper": "Hyper star structure fault tolerance of half hypercube",
+  "authors": [
+   "Lulu Yang",
+   "Shuming Zhou"
+  ],
+  "journal": "The Journal of Supercomputing 80 (2024) 23609-23627",
+  "journal_pages": [
+   23616,
+   23620
+  ],
+  "doi": "10.1007/s11227-024-06318-z",
+  "theorem": "Corollaries 3.2 and 3.7",
+  "related_papers": []
+ },
+ "graph_family": "hierarchical_cubic_network",
+ "connectivity_type": "structure",
+ "fault_structure": "K_1,r",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "The HCN_m star formulas follow from its isomorphism with the even-dimensional half hypercube HH_(2m).",
+ "dependencies": [
+  "half-hypercube-K-1-m-structure"
+ ],
+ "topology_definition": "SCPBench/definitions/topologies/hierarchical_cubic_network.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": null
+}

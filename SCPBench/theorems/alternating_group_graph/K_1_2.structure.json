@@ -1,0 +1,39 @@
+{
+ "theorem_group": "alternating-group-graph-K-1-2-structure",
+ "statement": {
+  "connectivity": "kappa(AG_n; K_1,2)",
+  "value": "n - 2",
+  "conditions": [
+   "n is an integer",
+   "n >= 4"
+  ],
+  "plain": "kappa(AG_n; K_1,2) = kappa_s(AG_n; K_1,2) = n - 2 for n >= 4."
+ },
+ "source": {
+  "paper": "Structure Connectivity and Substructure Connectivity of Alternating Group Graphs",
+  "authors": [
+   "Lantao You",
+   "Yuejuan Han",
+   "Xi Wang"
+  ],
+  "journal": "IEEE conference paper (2018), pp. 317-321, ISBN 978-1-5386-7672-1",
+  "journal_page": 321,
+  "theorem": "Theorem 5",
+  "related_papers": [
+   "Structure and substructure connectivity of alternating group graphs"
+  ]
+ },
+ "graph_family": "alternating_group_graph",
+ "connectivity_type": "structure",
+ "fault_structure": "K_1,2",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 2
+ },
+ "status": "published",
+ "summary": "K_1,2-structure connectivity of AG_n is n - 2.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/alternating_group_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/alternating_group_graph/K_1_2.finite_validation.json"
+}

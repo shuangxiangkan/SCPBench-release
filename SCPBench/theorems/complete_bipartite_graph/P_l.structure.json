@@ -1,0 +1,34 @@
+{
+ "theorem_group": "complete-bipartite-graph-P-l-structure",
+ "statement": {
+  "connectivity": "kappa(K_{n_1,n_2}; P_k)",
+  "value": "ceil(n_1/ceil(k/2))",
+  "conditions": [
+   "n_1, n_2 and k are positive integers",
+   "2 <= k <= 2n_1",
+   "n_1 <= n_2 - 2"
+  ],
+  "plain": "Under k<=2n_1<=2(n_2-2), path-structure connectivity is ceil(n_1/ceil(k/2))."
+ },
+ "source": {
+  "paper": "The structure fault-tolerability analysis of product graphs",
+  "authors": [
+   "Huifen Ge",
+   "Shumin Zhang",
+   "Chengfu Ye"
+  ],
+  "journal": "Journal of the Chinese Institute of Engineers (2026)",
+  "doi": "10.1080/02533839.2026.2649560",
+  "theorem": "Theorem 2.3"
+ },
+ "graph_family": "complete_bipartite_graph",
+ "connectivity_type": "structure",
+ "fault_structure": "P_k",
+ "canonical_structure": "P_l",
+ "status": "published",
+ "summary": "Path-structure connectivity of complete bipartite graphs.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/complete_bipartite_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/P_l.json",
+ "finite_validation": "SCPBench/theorems/complete_bipartite_graph/P_l.finite_validation.json"
+}

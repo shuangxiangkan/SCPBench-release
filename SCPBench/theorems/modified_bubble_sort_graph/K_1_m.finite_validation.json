@@ -1,0 +1,237 @@
+{
+ "theorem_group": "modified-bubble-sort-graph-K-1-m-structure",
+ "method": "exact_enumeration",
+ "topology": "modified_bubble_sort_graph",
+ "structure": "K_1,l",
+ "topology_definition": "../../definitions/topologies/modified_bubble_sort_graph.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only. MB_4 = 24, MB_5 = 120, MB_6 = 720 vertices. MB_4 instances for P_l sit below the theorem's n >= 5 range but are recorded because the values match.",
+ "instances": [
+  {
+   "topology": "modified_bubble_sort_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 24,
+   "exact_value": 2,
+   "num_copies": 144,
+   "checked_combinations": 382,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "1234",
+     "leaves": [
+      "1243",
+      "2134"
+     ],
+     "vertices": [
+      "1234",
+      "1243",
+      "2134"
+     ]
+    },
+    {
+     "center": "3412",
+     "leaves": [
+      "2413",
+      "3142"
+     ],
+     "vertices": [
+      "2413",
+      "3142",
+      "3412"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.003892,
+   "num_edges": 48
+  },
+  {
+   "topology": "modified_bubble_sort_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 3
+   },
+   "num_vertices": 24,
+   "exact_value": 2,
+   "num_copies": 96,
+   "checked_combinations": 160,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "1234",
+     "leaves": [
+      "1243",
+      "1324",
+      "2134"
+     ],
+     "vertices": [
+      "1234",
+      "1243",
+      "1324",
+      "2134"
+     ]
+    },
+    {
+     "center": "3412",
+     "leaves": [
+      "2413",
+      "3142",
+      "3421"
+     ],
+     "vertices": [
+      "2413",
+      "3142",
+      "3412",
+      "3421"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.0024,
+   "num_edges": 48
+  },
+  {
+   "topology": "modified_bubble_sort_graph",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 120,
+   "exact_value": 3,
+   "num_copies": 1200,
+   "checked_combinations": 1025546,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "12345",
+     "leaves": [
+      "12354",
+      "12435"
+     ],
+     "vertices": [
+      "12345",
+      "12354",
+      "12435"
+     ]
+    },
+    {
+     "center": "21543",
+     "leaves": [
+      "12543",
+      "21453"
+     ],
+     "vertices": [
+      "12543",
+      "21453",
+      "21543"
+     ]
+    },
+    {
+     "center": "34251",
+     "leaves": [
+      "14253",
+      "32451"
+     ],
+     "vertices": [
+      "14253",
+      "32451",
+      "34251"
+     ]
+    }
+   ],
+   "elapsed_seconds": 28.123927,
+   "num_edges": 300
+  },
+  {
+   "topology": "modified_bubble_sort_graph",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 3
+   },
+   "num_vertices": 120,
+   "exact_value": 3,
+   "num_copies": 1200,
+   "checked_combinations": 1025546,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "12345",
+     "leaves": [
+      "12354",
+      "12435",
+      "13245"
+     ],
+     "vertices": [
+      "12345",
+      "12354",
+      "12435",
+      "13245"
+     ]
+    },
+    {
+     "center": "21543",
+     "leaves": [
+      "12543",
+      "21453",
+      "21534"
+     ],
+     "vertices": [
+      "12543",
+      "21453",
+      "21534",
+      "21543"
+     ]
+    },
+    {
+     "center": "34251",
+     "leaves": [
+      "14253",
+      "32451",
+      "34215"
+     ],
+     "vertices": [
+      "14253",
+      "32451",
+      "34215",
+      "34251"
+     ]
+    }
+   ],
+   "elapsed_seconds": 27.576896,
+   "num_edges": 300
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "K_1,m"
+}

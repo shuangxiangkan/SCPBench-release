@@ -1,0 +1,134 @@
+{
+ "theorem_group": "twisted-hypercube-K-1-1-structure",
+ "method": "exact_enumeration",
+ "topology": "twisted_hypercube",
+ "structure": "K_1,1",
+ "topology_definition": "../../definitions/topologies/twisted_hypercube.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "scope": "finite instances only; this does not prove the general theorem for all n.",
+ "instances": [
+  {
+   "topology": "twisted_hypercube",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 16,
+   "num_edges": 32,
+   "exact_value": 3,
+   "num_copies": 32,
+   "checked_combinations": 1306,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "0000",
+     "leaves": [
+      "0010"
+     ],
+     "vertices": [
+      "0000",
+      "0010"
+     ]
+    },
+    {
+     "center": "0101",
+     "leaves": [
+      "0111"
+     ],
+     "vertices": [
+      "0101",
+      "0111"
+     ]
+    },
+    {
+     "center": "1100",
+     "leaves": [
+      "1110"
+     ],
+     "vertices": [
+      "1100",
+      "1110"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.007097
+  },
+  {
+   "topology": "twisted_hypercube",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 32,
+   "num_edges": 80,
+   "exact_value": 4,
+   "num_copies": 80,
+   "checked_combinations": 207325,
+   "status": "exact",
+   "expected_formula_value": 4,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "00000",
+     "leaves": [
+      "00010"
+     ],
+     "vertices": [
+      "00000",
+      "00010"
+     ]
+    },
+    {
+     "center": "00101",
+     "leaves": [
+      "00111"
+     ],
+     "vertices": [
+      "00101",
+      "00111"
+     ]
+    },
+    {
+     "center": "01100",
+     "leaves": [
+      "01110"
+     ],
+     "vertices": [
+      "01100",
+      "01110"
+     ]
+    },
+    {
+     "center": "10100",
+     "leaves": [
+      "10110"
+     ],
+     "vertices": [
+      "10100",
+      "10110"
+     ]
+    }
+   ],
+   "elapsed_seconds": 1.525252
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ }
+}

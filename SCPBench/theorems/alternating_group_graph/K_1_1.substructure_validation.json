@@ -1,0 +1,125 @@
+{
+ "theorem_group": "alternating-group-graph-K-1-1-substructure",
+ "method": "exact_enumeration",
+ "connectivity_type": "substructure",
+ "topology": "alternating_group_graph",
+ "structure": "K_1,1",
+ "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+ "semantics_note": "kappa_s: each element of the cut may be a copy of ANY CONNECTED SUBGRAPH of H (not H itself), so kappa_s(G;H) <= kappa(G;H). Copies are subgraphs (not induced) and may overlap; the checker deletes the union of their vertex sets.",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "alternating_group_graph",
+   "topology_parameters": {
+    "n": 3
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 3,
+   "exact_value": 1,
+   "num_copies": 6,
+   "checked_combinations": 4,
+   "status": "exact",
+   "expected_formula_value": 1,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 1,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "123",
+      "231"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.000231,
+   "num_edges": 3
+  },
+  {
+   "topology": "alternating_group_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 12,
+   "exact_value": 2,
+   "num_copies": 36,
+   "checked_combinations": 401,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 2,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234",
+      "2314"
+     ]
+    },
+    {
+     "vertices": [
+      "1423",
+      "4321"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.003042,
+   "num_edges": 24
+  },
+  {
+   "topology": "alternating_group_graph",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 60,
+   "exact_value": 3,
+   "num_copies": 240,
+   "checked_combinations": 1354420,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 3,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "12345",
+      "23145"
+     ]
+    },
+    {
+     "vertices": [
+      "14235",
+      "43215"
+     ]
+    },
+    {
+     "vertices": [
+      "15243",
+      "53241"
+     ]
+    }
+   ],
+   "elapsed_seconds": 19.009844,
+   "num_edges": 180
+  }
+ ],
+ "status": "passed",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ }
+}

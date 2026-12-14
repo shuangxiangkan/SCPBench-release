@@ -1,0 +1,358 @@
+{
+ "theorem_group": "mobius-cube-P-l-structure",
+ "method": "exact_enumeration",
+ "topology": "mobius_cube",
+ "structure": "P_k",
+ "topology_definition": "../../definitions/topologies/mobius_cube.json",
+ "structure_definition": "../../definitions/structures/P_l.json",
+ "scope": "finite instances only; both variants MQ^(0) and MQ^(1) are covered where the source conditions apply. Only variant 0 is in-condition at these sizes (variant 1 requires n >= 6).",
+ "instances": [
+  {
+   "topology": "mobius_cube",
+   "topology_parameters": {
+    "n": 4,
+    "variant": 0
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 3
+   },
+   "num_vertices": 16,
+   "num_edges": 32,
+   "exact_value": 2,
+   "num_copies": 96,
+   "checked_combinations": 260,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000",
+      "0001",
+      "0101"
+     ]
+    },
+    {
+     "vertices": [
+      "0111",
+      "1100",
+      "1111"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.002537
+  },
+  {
+   "topology": "mobius_cube",
+   "topology_parameters": {
+    "n": 4,
+    "variant": 0
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 16,
+   "num_edges": 32,
+   "exact_value": 2,
+   "num_copies": 240,
+   "checked_combinations": 478,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000",
+      "0001",
+      "0010",
+      "0011"
+     ]
+    },
+    {
+     "vertices": [
+      "1100",
+      "1101",
+      "1110",
+      "1111"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.004205
+  },
+  {
+   "topology": "mobius_cube",
+   "topology_parameters": {
+    "n": 4,
+    "variant": 0
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 5
+   },
+   "num_vertices": 16,
+   "num_edges": 32,
+   "exact_value": 2,
+   "num_copies": 576,
+   "checked_combinations": 636,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000",
+      "0001",
+      "0010",
+      "0011",
+      "0110"
+     ]
+    },
+    {
+     "vertices": [
+      "0000",
+      "0100",
+      "1010",
+      "1100",
+      "1101"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.00743
+  },
+  {
+   "topology": "mobius_cube",
+   "topology_parameters": {
+    "n": 4,
+    "variant": 0
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 6
+   },
+   "num_vertices": 16,
+   "num_edges": 32,
+   "exact_value": 2,
+   "num_copies": 1188,
+   "checked_combinations": 1199,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000",
+      "0001",
+      "0010",
+      "0011",
+      "0101",
+      "0110"
+     ]
+    },
+    {
+     "vertices": [
+      "0000",
+      "0001",
+      "0011",
+      "0111",
+      "1100",
+      "1111"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.014504
+  },
+  {
+   "topology": "mobius_cube",
+   "topology_parameters": {
+    "n": 5,
+    "variant": 0
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 3
+   },
+   "num_vertices": 32,
+   "num_edges": 80,
+   "exact_value": 3,
+   "num_copies": 320,
+   "checked_combinations": 55215,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00000",
+      "00001",
+      "00011"
+     ]
+    },
+    {
+     "vertices": [
+      "00000",
+      "01000",
+      "01010"
+     ]
+    },
+    {
+     "vertices": [
+      "00110",
+      "10010",
+      "10110"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.412562
+  },
+  {
+   "topology": "mobius_cube",
+   "topology_parameters": {
+    "n": 5,
+    "variant": 0
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 32,
+   "num_edges": 80,
+   "exact_value": 3,
+   "num_copies": 1124,
+   "checked_combinations": 666281,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00000",
+      "00001",
+      "00010",
+      "00011"
+     ]
+    },
+    {
+     "vertices": [
+      "00000",
+      "00100",
+      "00101",
+      "00110"
+     ]
+    },
+    {
+     "vertices": [
+      "01000",
+      "01111",
+      "10111",
+      "11000"
+     ]
+    }
+   ],
+   "elapsed_seconds": 4.819272
+  },
+  {
+   "topology": "mobius_cube",
+   "topology_parameters": {
+    "n": 5,
+    "variant": 0
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 5
+   },
+   "num_vertices": 32,
+   "num_edges": 80,
+   "exact_value": 2,
+   "num_copies": 3968,
+   "checked_combinations": 6853,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00000",
+      "00001",
+      "00010",
+      "00011",
+      "00110"
+     ]
+    },
+    {
+     "vertices": [
+      "00100",
+      "01100",
+      "01101",
+      "10100",
+      "10101"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.078572
+  },
+  {
+   "topology": "mobius_cube",
+   "topology_parameters": {
+    "n": 5,
+    "variant": 0
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 6
+   },
+   "num_vertices": 32,
+   "num_edges": 80,
+   "exact_value": 2,
+   "num_copies": 13548,
+   "checked_combinations": 17817,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00000",
+      "00001",
+      "00010",
+      "00011",
+      "00101",
+      "00110"
+     ]
+    },
+    {
+     "vertices": [
+      "00100",
+      "01000",
+      "01100",
+      "01111",
+      "10111",
+      "11000"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.347872
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "P_l"
+}

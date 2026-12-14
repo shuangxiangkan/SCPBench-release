@@ -1,0 +1,37 @@
+{
+ "theorem_group": "wk-recursive-network-K-1-m-structure",
+ "statement": {
+  "connectivity": "kappa(K(d,t); K_1,N)",
+  "value": "ceil((d - 1)/(N + 1))",
+  "conditions": [
+   "d, t and N are integers",
+   "d >= 4",
+   "N in {1, 2, 3}",
+   "t >= 2, or t = 1 with (d-1) mod (N+1) = 0"
+  ],
+  "plain": "kappa(K(d,t); K_1,N) = ceil((d-1)/r) with r = N + 1, for t >= 2; and the same value for t = 1 when (d-1) mod r = 0."
+ },
+ "source": {
+  "paper": "Structure fault tolerance of WK-recursive networks",
+  "authors": [
+   "Lantao You",
+   "Yuejuan Han",
+   "Jianxi Fan",
+   "et al."
+  ],
+  "journal": "Theoretical Computer Science 910 (2022) 113-120",
+  "journal_page": null,
+  "theorem": "Theorem 2",
+  "related_papers": []
+ },
+ "graph_family": "wk_recursive_network",
+ "connectivity_type": "structure",
+ "fault_structure": "K_1,N",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Star-structure connectivity of K(d,t) is ceil((d-1)/(N+1)) for N in {1,2,3}.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/wk_recursive_network.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/wk_recursive_network/K_1_m.finite_validation.json"
+}

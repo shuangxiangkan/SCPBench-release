@@ -1,0 +1,353 @@
+{
+ "theorem_group": "alternating-group-graph-K-1-m-structure",
+ "method": "exact_enumeration",
+ "topology": "alternating_group_graph",
+ "structure": "K_1,t",
+ "topology_definition": "../../definitions/topologies/alternating_group_graph.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "scope": "finite instances only; this does not prove the general theorem for all n. AG_6 (360 vertices) and larger are beyond exhaustive search.",
+ "instances": [
+  {
+   "topology": "alternating_group_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 12,
+   "num_edges": 24,
+   "exact_value": 2,
+   "num_copies": 24,
+   "checked_combinations": 35,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "1234",
+     "leaves": [
+      "2314"
+     ],
+     "vertices": [
+      "1234",
+      "2314"
+     ]
+    },
+    {
+     "center": "1423",
+     "leaves": [
+      "4321"
+     ],
+     "vertices": [
+      "1423",
+      "4321"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.001512
+  },
+  {
+   "topology": "alternating_group_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 12,
+   "num_edges": 24,
+   "exact_value": 2,
+   "num_copies": 56,
+   "checked_combinations": 63,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "1234",
+     "leaves": [
+      "2314",
+      "2431"
+     ],
+     "vertices": [
+      "1234",
+      "2314",
+      "2431"
+     ]
+    },
+    {
+     "center": "1342",
+     "leaves": [
+      "2143",
+      "3412"
+     ],
+     "vertices": [
+      "1342",
+      "2143",
+      "3412"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.001649
+  },
+  {
+   "topology": "alternating_group_graph",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 60,
+   "num_edges": 180,
+   "exact_value": 3,
+   "num_copies": 180,
+   "checked_combinations": 22370,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "12345",
+     "leaves": [
+      "23145"
+     ],
+     "vertices": [
+      "12345",
+      "23145"
+     ]
+    },
+    {
+     "center": "14235",
+     "leaves": [
+      "43215"
+     ],
+     "vertices": [
+      "14235",
+      "43215"
+     ]
+    },
+    {
+     "center": "15243",
+     "leaves": [
+      "53241"
+     ],
+     "vertices": [
+      "15243",
+      "53241"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.3536
+  },
+  {
+   "topology": "alternating_group_graph",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 60,
+   "num_edges": 180,
+   "exact_value": 3,
+   "num_copies": 780,
+   "checked_combinations": 349593,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "12345",
+     "leaves": [
+      "23145",
+      "24315"
+     ],
+     "vertices": [
+      "12345",
+      "23145",
+      "24315"
+     ]
+    },
+    {
+     "center": "13425",
+     "leaves": [
+      "21435",
+      "34125"
+     ],
+     "vertices": [
+      "13425",
+      "21435",
+      "34125"
+     ]
+    },
+    {
+     "center": "15324",
+     "leaves": [
+      "21354",
+      "54321"
+     ],
+     "vertices": [
+      "15324",
+      "21354",
+      "54321"
+     ]
+    }
+   ],
+   "elapsed_seconds": 4.903175
+  },
+  {
+   "topology": "alternating_group_graph",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 3
+   },
+   "num_vertices": 60,
+   "num_edges": 180,
+   "exact_value": 3,
+   "num_copies": 1200,
+   "checked_combinations": 812284,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "12345",
+     "leaves": [
+      "23145",
+      "24315",
+      "25341"
+     ],
+     "vertices": [
+      "12345",
+      "23145",
+      "24315",
+      "25341"
+     ]
+    },
+    {
+     "center": "13425",
+     "leaves": [
+      "21435",
+      "32415",
+      "34125"
+     ],
+     "vertices": [
+      "13425",
+      "21435",
+      "32415",
+      "34125"
+     ]
+    },
+    {
+     "center": "15324",
+     "leaves": [
+      "21354",
+      "31524",
+      "54321"
+     ],
+     "vertices": [
+      "15324",
+      "21354",
+      "31524",
+      "54321"
+     ]
+    }
+   ],
+   "elapsed_seconds": 11.008287
+  },
+  {
+   "topology": "alternating_group_graph",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 4
+   },
+   "num_vertices": 60,
+   "num_edges": 180,
+   "exact_value": 3,
+   "num_copies": 900,
+   "checked_combinations": 456815,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "12345",
+     "leaves": [
+      "23145",
+      "24315",
+      "25341",
+      "31245"
+     ],
+     "vertices": [
+      "12345",
+      "23145",
+      "24315",
+      "25341",
+      "31245"
+     ]
+    },
+    {
+     "center": "13425",
+     "leaves": [
+      "21435",
+      "32415",
+      "34125",
+      "35421"
+     ],
+     "vertices": [
+      "13425",
+      "21435",
+      "32415",
+      "34125",
+      "35421"
+     ]
+    },
+    {
+     "center": "15324",
+     "leaves": [
+      "21354",
+      "31524",
+      "52314",
+      "54321"
+     ],
+     "vertices": [
+      "15324",
+      "21354",
+      "31524",
+      "52314",
+      "54321"
+     ]
+    }
+   ],
+   "elapsed_seconds": 6.000873
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "K_1,m"
+}

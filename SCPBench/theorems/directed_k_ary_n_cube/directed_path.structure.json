@@ -1,0 +1,36 @@
+{
+ "theorem_group": "directed-k-ary-n-cube-directed-path-structure",
+ "statement": {
+  "connectivity": "kappa(D^k_n; directed P_t)",
+  "value": "ceil(n/(l + 1)), where t = l*k + r",
+  "conditions": [
+   "n, k, t, l and r are integers",
+   "k >= 3",
+   "n >= 2",
+   "t = l*k + r with 0 <= l <= n - 1 and 0 <= r < k - 1",
+   "P_t denotes the directed path of LENGTH t, i.e. t + 1 vertices"
+  ],
+  "plain": "kappa(D^k_n; P_t) = kappa_s(D^k_n; P_t) = ceil(n/(l+1)), where t = l*k + r with 0 <= l <= n-1 and 0 <= r < k-1."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of the directed k-ary n-cube",
+  "authors": [
+   "Yu Wang",
+   "Jixiang Meng"
+  ],
+  "journal": "International Journal of Parallel, Emergent and Distributed Systems 37(6) (2022) 649-658",
+  "journal_page": 656,
+  "theorem": "Theorem 2.13",
+  "related_papers": []
+ },
+ "graph_family": "directed_k_ary_n_cube",
+ "connectivity_type": "structure",
+ "fault_structure": "directed P_t",
+ "canonical_structure": "directed_path",
+ "status": "published",
+ "summary": "Directed-path structure connectivity of D^k_n is ceil(n/(l+1)) for t = l*k + r.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/directed_k_ary_n_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/directed_path.json",
+ "finite_validation": "SCPBench/theorems/directed_k_ary_n_cube/directed_path.finite_validation.json"
+}

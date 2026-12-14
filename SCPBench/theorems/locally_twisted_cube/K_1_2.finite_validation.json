@@ -1,0 +1,230 @@
+{
+ "theorem_group": "locally-twisted-cube-K-1-2-structure",
+ "method": "exact_enumeration",
+ "topology": "locally_twisted_cube",
+ "structure": "K_1,2",
+ "topology_definition": "../../definitions/topologies/locally_twisted_cube.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only; this does not prove the general theorem for all n.",
+ "instances": [
+  {
+   "topology": "locally_twisted_cube",
+   "topology_parameters": {
+    "n": 3
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 8,
+   "num_edges": 12,
+   "exact_value": 2,
+   "num_copies": 24,
+   "checked_combinations": 36,
+   "status": "exact",
+   "copy_semantics": "subgraphs_may_overlap",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "000",
+     "leaves": [
+      "001",
+      "010"
+     ],
+     "vertices": [
+      "000",
+      "001",
+      "010"
+     ]
+    },
+    {
+     "center": "100",
+     "leaves": [
+      "000",
+      "101"
+     ],
+     "vertices": [
+      "000",
+      "100",
+      "101"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.000419
+  },
+  {
+   "topology": "locally_twisted_cube",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 16,
+   "num_edges": 32,
+   "exact_value": 2,
+   "num_copies": 96,
+   "checked_combinations": 152,
+   "status": "exact",
+   "copy_semantics": "subgraphs_may_overlap",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "0000",
+     "leaves": [
+      "0001",
+      "0010"
+     ],
+     "vertices": [
+      "0000",
+      "0001",
+      "0010"
+     ]
+    },
+    {
+     "center": "1001",
+     "leaves": [
+      "0101",
+      "1111"
+     ],
+     "vertices": [
+      "0101",
+      "1001",
+      "1111"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.001771
+  },
+  {
+   "topology": "locally_twisted_cube",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 32,
+   "num_edges": 80,
+   "exact_value": 3,
+   "num_copies": 320,
+   "checked_combinations": 63214,
+   "status": "exact",
+   "copy_semantics": "subgraphs_may_overlap",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "00000",
+     "leaves": [
+      "00001",
+      "00010"
+     ],
+     "vertices": [
+      "00000",
+      "00001",
+      "00010"
+     ]
+    },
+    {
+     "center": "00100",
+     "leaves": [
+      "00000",
+      "00101"
+     ],
+     "vertices": [
+      "00000",
+      "00100",
+      "00101"
+     ]
+    },
+    {
+     "center": "10111",
+     "leaves": [
+      "01111",
+      "11011"
+     ],
+     "vertices": [
+      "01111",
+      "10111",
+      "11011"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.482828
+  },
+  {
+   "topology": "locally_twisted_cube",
+   "topology_parameters": {
+    "n": 6
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 64,
+   "num_edges": 192,
+   "exact_value": 3,
+   "num_copies": 960,
+   "checked_combinations": 582900,
+   "status": "exact",
+   "copy_semantics": "subgraphs_may_overlap",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "000000",
+     "leaves": [
+      "000001",
+      "000010"
+     ],
+     "vertices": [
+      "000000",
+      "000001",
+      "000010"
+     ]
+    },
+    {
+     "center": "001001",
+     "leaves": [
+      "000101",
+      "001111"
+     ],
+     "vertices": [
+      "000101",
+      "001001",
+      "001111"
+     ]
+    },
+    {
+     "center": "101011",
+     "leaves": [
+      "011011",
+      "110011"
+     ],
+     "vertices": [
+      "011011",
+      "101011",
+      "110011"
+     ]
+    }
+   ],
+   "elapsed_seconds": 8.703887
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 2
+ }
+}

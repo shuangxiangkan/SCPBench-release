@@ -1,0 +1,37 @@
+{
+ "theorem_group": "data-center-network-K-1-m-substructure",
+ "statement": {
+  "connectivity": "kappa_s(D_{m,n}; K_1,t)",
+  "value": "ceil((n - 1)/(1 + t)) + m",
+  "conditions": [
+   "m and n are integers",
+   "m >= 0",
+   "n >= 2",
+   "1 <= t <= m + n - 2"
+  ],
+  "plain": "kappa(D_{m,n}; K_1,t) = kappa_s(D_{m,n}; K_1,t) = ceil((n-1)/(1+t)) + m for 1 <= t <= m + n - 2."
+ },
+ "source": {
+  "paper": "The structure connectivity of Data Center Networks",
+  "authors": [
+   "Lina Ba",
+   "Heping Zhang"
+  ],
+  "journal": "arXiv:2212.13003 (2022)",
+  "journal_page": null,
+  "theorem": "Theorem 3.5",
+  "related_papers": [
+   "Structure connectivity and substructure connectivity of data center network"
+  ]
+ },
+ "graph_family": "data_center_network",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1,t",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: Star-structure connectivity of the DCell network D_{m,n} is ceil((n-1)/(1+t)) + m.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/data_center_network.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/data_center_network/K_1_m.substructure_validation.json"
+}

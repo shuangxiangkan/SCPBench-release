@@ -1,0 +1,92 @@
+{
+ "theorem_group": "bicube-network-K-1-m-structure",
+ "method": "exact_enumeration",
+ "topology": "bicube_network",
+ "structure": "K_1,m",
+ "topology_definition": "../../definitions/topologies/bicube_network.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "scope": "Smallest legal dimension with the largest legal star, selected to keep exhaustive enumeration tractable.",
+ "instances": [
+  {
+   "topology": "bicube_network",
+   "topology_parameters": {
+    "n": 6
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 5
+   },
+   "num_vertices": 64,
+   "num_edges": 192,
+   "exact_value": 3,
+   "num_copies": 384,
+   "checked_combinations": 104218,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "000000",
+     "leaves": [
+      "000001",
+      "000010",
+      "000100",
+      "001000",
+      "010000"
+     ],
+     "vertices": [
+      "000000",
+      "000001",
+      "000010",
+      "000100",
+      "001000",
+      "010000"
+     ]
+    },
+    {
+     "center": "001111",
+     "leaves": [
+      "000111",
+      "001011",
+      "001101",
+      "001110",
+      "011111"
+     ],
+     "vertices": [
+      "000111",
+      "001011",
+      "001101",
+      "001110",
+      "001111",
+      "011111"
+     ]
+    },
+    {
+     "center": "110011",
+     "leaves": [
+      "010011",
+      "100011",
+      "110001",
+      "110010",
+      "110111"
+     ],
+     "vertices": [
+      "010011",
+      "100011",
+      "110001",
+      "110010",
+      "110011",
+      "110111"
+     ]
+    }
+   ],
+   "elapsed_seconds": 1.387725
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "K_1,m"
+}

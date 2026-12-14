@@ -1,0 +1,36 @@
+{
+  "theorem_group": "exchanged-hypercube-K-1-m-substructure",
+  "method": "exact_enumeration",
+  "topology": "exchanged_hypercube",
+  "structure": "K_1,m",
+  "topology_definition": "../../definitions/topologies/exchanged_hypercube.json",
+  "structure_definition": "../../definitions/structures/K_1_m.json",
+  "scope": "The smallest theorem-valid topology EH(3,3) is checked exactly for r = 2. This finite instance does not prove the formula for all s, t and r.",
+  "instances": [
+    {
+      "topology": "exchanged_hypercube",
+      "structure": "K_1,m",
+      "num_vertices": 128,
+      "num_edges": 256,
+      "exact_value": 3,
+      "num_copies": 1152,
+      "checked_combinations": 666882,
+      "status": "exact",
+      "expected_formula_value": 3,
+      "matches_theorem_formula": true,
+      "topology_parameters": {"s": 3, "t": 3},
+      "structure_parameters": {"m": 2},
+      "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+      "checker_version": "scpbench-exact",
+      "witness": [
+        {"vertices": ["0000000"]},
+        {"vertices": ["0000011"]},
+        {"vertices": ["0000101", "0001001", "0001101"]}
+      ]
+    }
+  ],
+  "status": "passed",
+  "connectivity_type": "substructure",
+  "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+  "canonical_structure": "K_1,m"
+}

@@ -1,0 +1,42 @@
+{
+ "theorem_group": "crossed-cube-C-l-structure",
+ "statement": {
+  "connectivity": "kappa(CQ_n; C_l)",
+  "value": "ceil(n/(k - 1)) if l = 2k - 1; floor(n/k) + 1 if l = 2k and k is even; floor(n/4) + ceil((n - 3*floor(n/4))/2) if l = 6",
+  "conditions": [
+   "n, l, and k are integers",
+   "for l = 2k - 1: 4 <= k <= n",
+   "for l = 2k: 4 <= k <= n and k is even",
+   "for l = 6: n >= 4"
+  ],
+  "plain": "For crossed cubes, kappa(CQ_n; C_(2k-1)) = ceil(n/(k-1)) for 4 <= k <= n; kappa(CQ_n; C_(2k)) = floor(n/k) + 1 for even k with 4 <= k <= n; and kappa(CQ_n; C_6) = floor(n/4) + ceil((n - 3*floor(n/4))/2) for n >= 4. The C_5 value and C_(2k) values for odd k >= 5 remain open."
+ },
+ "source": {
+  "paper": "The cycle-structure connectivity of crossed cubes",
+  "authors": [
+   "Lina Ba",
+   "Heping Zhang"
+  ],
+  "journal": "Theoretical Computer Science 922 (2022) 335-345",
+  "journal_pages": [
+   342,
+   343,
+   345
+  ],
+  "theorem": "Theorems 4.8, 4.11, and 4.14",
+  "related_papers": [
+   "Structure connectivity and substructure connectivity of the crossed cube"
+  ]
+ },
+ "graph_family": "crossed_cube",
+ "connectivity_type": "structure",
+ "fault_structure": "C_l",
+ "canonical_structure": "C_l",
+ "status": "published",
+ "formula_status": "exact_on_stated_cases_open_elsewhere",
+ "summary": "Cycle-structure connectivity of CQ_n is known for odd orders 2k-1, selected orders 2k, and C_6; other stated cases remain open.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/crossed_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/C_l.json",
+ "finite_validation": "SCPBench/theorems/crossed_cube/C_l.finite_validation.json"
+}

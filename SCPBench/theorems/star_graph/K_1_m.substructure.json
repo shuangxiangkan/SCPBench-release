@@ -1,0 +1,35 @@
+{
+ "theorem_group": "star-graph-K-1-m-substructure",
+ "statement": {
+  "connectivity": "kappa_s(S_n; K_1,t)",
+  "value": "n - 1",
+  "conditions": [
+   "n and t are integers",
+   "n >= 3",
+   "1 <= t <= n - 2"
+  ],
+  "plain": "kappa(S_n; K_1,t) = kappa_s(S_n; K_1,t) = n - 1 for n >= 3 and 1 <= t <= n - 2."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of star graphs",
+  "authors": [
+   "Chunfang Li",
+   "Shangwei Lin",
+   "Shengjia Li"
+  ],
+  "journal": "Discrete Applied Mathematics 284 (2020) 472-480",
+  "journal_page": null,
+  "theorem": "Theorem 3.4",
+  "related_papers": []
+ },
+ "graph_family": "star_graph",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1,t",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: Star-structure connectivity of S_n is n - 1 for all t in range; girth 6 makes edge-isolation useless.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/star_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/star_graph/K_1_m.substructure_validation.json"
+}

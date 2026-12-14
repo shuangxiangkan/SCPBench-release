@@ -1,0 +1,13 @@
+{
+  "id": "bicube_network",
+  "symbol": "BQ_n",
+  "parameters": ["n"],
+  "definition": "BQ_2 is Q_2. For n >= 3, its vertices are n-bit strings. Two vertices in the same leading-bit half are adjacent when their remaining strings differ in one bit. Across the halves, odd-dimensional BQ_n matches equal even-parity suffixes and complementary odd-parity suffixes; even-dimensional BQ_n additionally fixes bit n-1 and applies the same rule to the remaining n-2 bits.",
+  "example": {
+    "name": "BQ_2",
+    "n": 2,
+    "vertices": ["00", "01", "10", "11"],
+    "edges": [["00", "01"], ["00", "10"], ["01", "11"], ["10", "11"]]
+  },
+  "generator": "bicube_network"
+}

@@ -1,0 +1,31 @@
+{
+ "theorem_group": "torus-network-P-l-structure",
+ "statement": {
+  "connectivity": "kappa(T(m,n); P_k)",
+  "value": "2 for k in {4,5} with m >= 3,n >= 4, and for k = 6 with m >= 3,n >= 5; 1 for (m,n,k)=(3,4,6), and for k in {7,8} with m,n >= 3",
+  "conditions": [
+   "m, n and k are integers",
+   "the parameters belong to one of the cases stated in the formula"
+  ],
+  "plain": "The P_k-structure connectivity is 2 for paths of order 4 or 5, and normally for order 6; it is 1 for T(3,4) with P_6 and for orders 7 and 8."
+ },
+ "source": {
+  "paper": "Extra Connectivity and Structure Connectivity of 2-Dimensional Torus Networks",
+  "authors": [
+   "Dongqin Cheng"
+  ],
+  "journal": "International Journal of Foundations of Computer Science 33(2) (2022) 155-173",
+  "doi": "10.1142/S0129054122500058",
+  "theorem": "Theorems 28-31"
+ },
+ "graph_family": "torus_network",
+ "connectivity_type": "structure",
+ "fault_structure": "P_k",
+ "canonical_structure": "P_l",
+ "status": "published",
+ "summary": "Path-structure connectivity of two-dimensional tori for P_4 through P_8.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/torus_network.json",
+ "structure_definition": "SCPBench/definitions/structures/P_l.json",
+ "finite_validation": "SCPBench/theorems/torus_network/P_l.finite_validation.json"
+}

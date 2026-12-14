@@ -1,0 +1,14 @@
+{
+  "id": "augmented_k_ary_n_cube",
+  "symbol": "AQ_{n,k}",
+  "parameters": ["n", "k"],
+  "definition": "For n >= 1 and k >= 3, AQ_{n,k} has vertex set Z_k^n. Vertices x and y are adjacent if either they differ by +1 or -1 modulo k in exactly one coordinate, or there is an i in {2,...,n} such that their first i coordinates all differ by the same +1 or -1 modulo k and all remaining coordinates agree.",
+  "example": {
+    "name": "AQ_{1,4}",
+    "n": 1,
+    "k": 4,
+    "vertices": ["0", "1", "2", "3"],
+    "edges": [["0", "1"], ["1", "2"], ["2", "3"], ["3", "0"]]
+  },
+  "generator": "augmented_k_ary_n_cube"
+}

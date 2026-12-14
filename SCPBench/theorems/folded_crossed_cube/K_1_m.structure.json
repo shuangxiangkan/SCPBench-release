@@ -1,0 +1,39 @@
+{
+ "theorem_group": "folded-crossed-cube-K-1-m-structure",
+ "statement": {
+  "connectivity": "kappa(FCQ_n; K_1,r)",
+  "value": "ceil((n + 1)/2)",
+  "conditions": [
+   "n and r are integers",
+   "n >= 9",
+   "3 <= r <= n"
+  ],
+  "plain": "kappa(FCQ_n; K_1,r) = kappa_s(FCQ_n; K_1,r) = ceil((n + 1)/2) for n >= 9 and 3 <= r <= n."
+ },
+ "source": {
+  "paper": "Structure connectivity of folded crossed cubes based on faulty stars",
+  "authors": [
+   "Huimei Guo",
+   "Rong-Xia Hao",
+   "Aygul Mamut",
+   "Jou-Ming Chang",
+   "Jie Wu"
+  ],
+  "journal": "Journal of Applied Mathematics and Computing (2025)",
+  "doi": "10.1007/s12190-025-02372-9",
+  "theorem": "Theorem 1",
+  "related_papers": [
+   "Structure Connectivity of Folded Cross Cubes"
+  ]
+ },
+ "graph_family": "folded_crossed_cube",
+ "connectivity_type": "structure",
+ "fault_structure": "K_1,r",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "The K_1,r-structure connectivity of FCQ_n is half of n + 1, rounded upward, in the theorem's stated range.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/folded_crossed_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": null
+}

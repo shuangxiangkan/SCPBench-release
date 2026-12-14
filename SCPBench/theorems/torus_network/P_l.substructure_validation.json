@@ -1,0 +1,48 @@
+{
+ "theorem_group": "torus-network-P-l-substructure",
+ "method": "exact_enumeration",
+ "topology": "torus_network",
+ "structure": "P_l",
+ "topology_definition": "../../definitions/topologies/torus_network.json",
+ "structure_definition": "../../definitions/structures/P_l.json",
+ "scope": "The exceptional T(3,4), P_6 case is checked exactly.",
+ "instances": [
+  {
+   "topology_parameters": {
+    "m": 3,
+    "n": 4
+   },
+   "structure_parameters": {
+    "l": 6
+   },
+   "num_vertices": 12,
+   "num_edges": 24,
+   "exact_value": 1,
+   "num_copies": 1019,
+   "checked_combinations": 553,
+   "status": "exact",
+   "expected_formula_value": 1,
+   "matches_theorem_formula": true,
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00",
+      "01",
+      "02",
+      "10",
+      "13",
+      "23"
+     ]
+    }
+   ],
+   "topology": "torus_network",
+   "structure": "P_l",
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap"
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "substructure",
+ "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+ "canonical_structure": "P_l"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "torus_network",
+  "symbol": "T(m,n)",
+  "parameters": ["m", "n"],
+  "definition": "The two-dimensional torus T(m,n) is the Cartesian product C_m square C_n. Its vertices are pairs (i,j) in Z_m x Z_n, and (i,j) is adjacent to (i+/-1,j) and (i,j+/-1), with arithmetic taken modulo m and n.",
+  "example": {
+    "name": "T(3,3)",
+    "m": 3,
+    "n": 3,
+    "vertices": ["00", "01", "02", "10", "11", "12", "20", "21", "22"],
+    "edges": [["00", "01"], ["00", "02"], ["00", "10"], ["00", "20"], ["01", "02"], ["01", "11"], ["01", "21"], ["02", "12"], ["02", "22"], ["10", "11"], ["10", "12"], ["10", "20"], ["11", "12"], ["11", "21"], ["12", "22"], ["20", "21"], ["20", "22"], ["21", "22"]]
+  },
+  "generator": "torus_network"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "fully_connected_cubic_network",
+  "symbol": "FCCN",
+  "parameters": [
+    "network_parameters"
+  ],
+  "definition": "A fully connected cubic network is an interconnection network built from cubic components with full interconnection between prescribed component interfaces, as specified by the FCCN construction used in structure-fault-tolerance studies.",
+  "example": {
+    "name": "toy FCCN component",
+    "vertices": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "edges": [
+      [
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "2"
+      ],
+      [
+        "2",
+        "3"
+      ],
+      [
+        "3",
+        "0"
+      ],
+      [
+        "0",
+        "2"
+      ],
+      [
+        "1",
+        "3"
+      ]
+    ]
+  },
+  "generator": "fully_connected_cubic_network"
+}

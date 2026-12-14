@@ -1,0 +1,18 @@
+{
+  "id": "hierarchical_pancake_network",
+  "symbol": "HPG_n",
+  "parameters": ["n"],
+  "definition": "The n-dimensional hierarchical pancake network HPG_n consists of n! vertex-disjoint clusters T_alpha, one for each permutation alpha of [n], with every T_alpha isomorphic to the pancake graph PG_n. A vertex is a pair (alpha,d) of permutations. Within a cluster, (alpha,d) is adjacent to (alpha,d^i) for each prefix reversal i in [2,n]. Its unique external neighbor is (d,alpha) when alpha != d, and (d^n,d^n) when alpha = d.",
+  "example": {
+    "name": "HPG_2",
+    "n": 2,
+    "vertices": ["12|12", "12|21", "21|12", "21|21"],
+    "edges": [
+      ["12|12", "12|21"],
+      ["12|12", "21|21"],
+      ["12|21", "21|12"],
+      ["21|12", "21|21"]
+    ]
+  },
+  "generator": "hierarchical_pancake_network"
+}

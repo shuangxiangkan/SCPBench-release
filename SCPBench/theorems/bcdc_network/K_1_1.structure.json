@@ -1,0 +1,36 @@
+{
+ "theorem_group": "bcdc-network-k-1-1-structure",
+ "statement": {
+  "connectivity": "kappa(B_n; K_1,1)",
+  "value": "n - 1 for odd n >= 5; n for even n >= 4",
+  "conditions": [
+   "n is an integer",
+   "n >= 4"
+  ],
+  "plain": "kappa(B_n; K_1,1) = kappa_s(B_n; K_1,1) = n - 1 for odd n >= 5, and n for even n >= 4."
+ },
+ "source": {
+  "paper": "The structure connectivity of Data Center Networks",
+  "authors": [
+   "Lina Ba",
+   "Heping Zhang"
+  ],
+  "journal": "arXiv:2212.13003 (2022)",
+  "journal_page": null,
+  "theorem": "Theorem 4.5",
+  "related_papers": []
+ },
+ "graph_family": "bcdc_network",
+ "connectivity_type": "structure",
+ "fault_structure": "K_1,1",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ },
+ "status": "published",
+ "summary": "K_1,1-structure connectivity of B_n is n-1 (odd n) or n (even n), well below the degree.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/bcdc_network.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/bcdc_network/K_1_1.finite_validation.json"
+}

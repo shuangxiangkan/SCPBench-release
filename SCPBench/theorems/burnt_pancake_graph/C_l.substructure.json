@@ -1,0 +1,33 @@
+{
+ "theorem_group": "burnt-pancake-graph-C-l-substructure",
+ "statement": {
+  "connectivity": "kappa_s(BP_n; C_8)",
+  "value": "ceil(n/2)",
+  "conditions": [
+   "n is an integer",
+   "n >= 3"
+  ],
+  "plain": "kappa_s(BP_n; C_8) = ceil(n/2). The STRUCTURE connectivity kappa(BP_n; C_8) is OPEN in the source, which proves only ceil(n/2) <= kappa <= n and conjectures the value is n (Conjecture 6.1)."
+ },
+ "source": {
+  "paper": "The structure fault tolerance of burnt pancake networks",
+  "authors": [
+   "Huifen Ge",
+   "Chengfu Ye",
+   "Shumin Zhang"
+  ],
+  "journal": "Open Mathematics (2023), doi:10.1515/math-2023-0113",
+  "theorem": "Theorem 5.2",
+  "related_papers": []
+ },
+ "graph_family": "burnt_pancake_graph",
+ "connectivity_type": "substructure",
+ "fault_structure": "C_8",
+ "canonical_structure": "C_l",
+ "status": "published",
+ "summary": "Substructure connectivity: kappa_s(BP_n; C_8) = ceil(n/2). (kappa is open in the source.)",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/burnt_pancake_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/C_l.json",
+ "finite_validation": "SCPBench/theorems/burnt_pancake_graph/C_l.substructure_validation.json"
+}

@@ -1,0 +1,264 @@
+{
+ "theorem_group": "n-k-star-graph-K-m-structure",
+ "method": "exact_enumeration",
+ "topology": "n_k_star_graph",
+ "structure": "K_t",
+ "topology_definition": "../../definitions/topologies/n_k_star_graph.json",
+ "structure_definition": "../../definitions/structures/K_m.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "n_k_star_graph",
+   "topology_parameters": {
+    "n": 5,
+    "k": 2
+   },
+   "structure": "K_m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 20,
+   "exact_value": 3,
+   "num_copies": 40,
+   "checked_combinations": 963,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "12",
+      "21"
+     ]
+    },
+    {
+     "vertices": [
+      "13",
+      "23"
+     ]
+    },
+    {
+     "vertices": [
+      "41",
+      "51"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.00721,
+   "num_edges": 40
+  },
+  {
+   "topology": "n_k_star_graph",
+   "topology_parameters": {
+    "n": 5,
+    "k": 2
+   },
+   "structure": "K_m",
+   "structure_parameters": {
+    "m": 3
+   },
+   "num_vertices": 20,
+   "exact_value": 2,
+   "num_copies": 20,
+   "checked_combinations": 25,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "12",
+      "32",
+      "42"
+     ]
+    },
+    {
+     "vertices": [
+      "13",
+      "43",
+      "53"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.003422,
+   "num_edges": 40
+  },
+  {
+   "topology": "n_k_star_graph",
+   "topology_parameters": {
+    "n": 6,
+    "k": 2
+   },
+   "structure": "K_m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 30,
+   "exact_value": 3,
+   "num_copies": 75,
+   "checked_combinations": 5966,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "12",
+      "32"
+     ]
+    },
+    {
+     "vertices": [
+      "13",
+      "43"
+     ]
+    },
+    {
+     "vertices": [
+      "53",
+      "63"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.048596,
+   "num_edges": 75
+  },
+  {
+   "topology": "n_k_star_graph",
+   "topology_parameters": {
+    "n": 6,
+    "k": 2
+   },
+   "structure": "K_m",
+   "structure_parameters": {
+    "m": 3
+   },
+   "num_vertices": 30,
+   "exact_value": 3,
+   "num_copies": 60,
+   "checked_combinations": 1853,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "12",
+      "32",
+      "42"
+     ]
+    },
+    {
+     "vertices": [
+      "12",
+      "32",
+      "52"
+     ]
+    },
+    {
+     "vertices": [
+      "16",
+      "26",
+      "36"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.022216,
+   "num_edges": 75
+  },
+  {
+   "topology": "n_k_star_graph",
+   "topology_parameters": {
+    "n": 6,
+    "k": 2
+   },
+   "structure": "K_m",
+   "structure_parameters": {
+    "m": 4
+   },
+   "num_vertices": 30,
+   "exact_value": 2,
+   "num_copies": 30,
+   "checked_combinations": 37,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "12",
+      "32",
+      "42",
+      "52"
+     ]
+    },
+    {
+     "vertices": [
+      "13",
+      "43",
+      "53",
+      "63"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.035908,
+   "num_edges": 75
+  },
+  {
+   "topology": "n_k_star_graph",
+   "topology_parameters": {
+    "n": 5,
+    "k": 3
+   },
+   "structure": "K_m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 60,
+   "exact_value": 3,
+   "num_copies": 120,
+   "checked_combinations": 8599,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "123",
+      "213"
+     ]
+    },
+    {
+     "vertices": [
+      "132",
+      "231"
+     ]
+    },
+    {
+     "vertices": [
+      "412",
+      "512"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.143485,
+   "num_edges": 120
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "K_m"
+}

@@ -1,0 +1,172 @@
+{
+ "theorem_group": "split-star-network-P-l-structure",
+ "method": "exact_enumeration",
+ "topology": "split_star_network",
+ "structure": "P_l",
+ "topology_definition": "../../definitions/topologies/split_star_network.json",
+ "structure_definition": "../../definitions/structures/P_l.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "split_star_network",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 24,
+   "exact_value": 2,
+   "num_copies": 660,
+   "checked_combinations": 1105,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234",
+      "1324",
+      "2134",
+      "3124"
+     ]
+    },
+    {
+     "vertices": [
+      "2314",
+      "2413",
+      "3412",
+      "4312"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.011046,
+   "num_edges": 60
+  },
+  {
+   "topology": "split_star_network",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 5
+   },
+   "num_vertices": 24,
+   "exact_value": 2,
+   "num_copies": 2184,
+   "checked_combinations": 2265,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234",
+      "1324",
+      "1423",
+      "2134",
+      "3124"
+     ]
+    },
+    {
+     "vertices": [
+      "1234",
+      "2314",
+      "2413",
+      "3412",
+      "4312"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.028148,
+   "num_edges": 60
+  },
+  {
+   "topology": "split_star_network",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 6
+   },
+   "num_vertices": 24,
+   "exact_value": 2,
+   "num_copies": 6784,
+   "checked_combinations": 6893,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234",
+      "1324",
+      "1423",
+      "2134",
+      "2143",
+      "3124"
+     ]
+    },
+    {
+     "vertices": [
+      "1234",
+      "2134",
+      "2413",
+      "3214",
+      "3412",
+      "4213"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.088074,
+   "num_edges": 60
+  },
+  {
+   "topology": "split_star_network",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 7
+   },
+   "num_vertices": 24,
+   "exact_value": 1,
+   "num_copies": 19944,
+   "checked_combinations": 664,
+   "status": "exact",
+   "expected_formula_value": 1,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234",
+      "1324",
+      "1432",
+      "2314",
+      "3214",
+      "3421",
+      "4231"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.181825,
+   "num_edges": 60
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "P_l"
+}

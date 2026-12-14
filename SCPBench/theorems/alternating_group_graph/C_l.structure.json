@@ -1,0 +1,38 @@
+{
+ "theorem_group": "alternating-group-graph-C-l-structure",
+ "statement": {
+  "connectivity": "kappa(AG_n; C_k)",
+  "value": "ceil((n - 2)/floor(k/3))",
+  "conditions": [
+   "n and k are integers",
+   "n >= 4",
+   "6 <= k <= 3n - 6"
+  ],
+  "plain": "kappa(AG_n; C_k) = ceil((n - 2)/floor(k/3)) for n >= 4 and 6 <= k <= 3n - 6."
+ },
+ "source": {
+  "paper": "Structure and substructure connectivity of alternating group graphs",
+  "authors": [
+   "Xiaowang Li",
+   "Shuming Zhou",
+   "Xiangyu Ren",
+   "Xia Guo"
+  ],
+  "journal": "Applied Mathematics and Computation 391 (2021) 125639",
+  "journal_page": null,
+  "theorem": "Theorem 4.7",
+  "related_papers": [
+   "Structure Connectivity and Substructure Connectivity of Alternating Group Graphs"
+  ]
+ },
+ "graph_family": "alternating_group_graph",
+ "connectivity_type": "structure",
+ "fault_structure": "C_k",
+ "canonical_structure": "C_l",
+ "status": "published",
+ "summary": "Cycle-structure connectivity of AG_n is ceil((n - 2)/floor(k/3)); its substructure connectivity differs.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/alternating_group_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/C_l.json",
+ "finite_validation": "SCPBench/theorems/alternating_group_graph/C_l.finite_validation.json"
+}

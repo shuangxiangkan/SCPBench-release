@@ -1,0 +1,37 @@
+{
+  "id": "spined_cube",
+  "symbol": "SQ_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "For n >= 1, SQ_1 is K_2. For n >= 2, SQ_n consists of two copies 0SQ_{n-1} and 1SQ_{n-1}. A vertex 0x_2...x_n is joined to 1x_2 for n = 2; to 1(x_2 xor x_n)x_3...x_n for n in {3,4}; and to 1(x_2 xor x_{n-1})(x_3 xor x_n)x_4...x_n for n >= 5.",
+  "example": {
+    "name": "SQ_3",
+    "n": 3,
+    "vertices": [
+      "000",
+      "001",
+      "010",
+      "011",
+      "100",
+      "101",
+      "110",
+      "111"
+    ],
+    "edges": [
+      ["000", "001"],
+      ["000", "010"],
+      ["000", "100"],
+      ["001", "011"],
+      ["001", "111"],
+      ["010", "011"],
+      ["010", "110"],
+      ["011", "101"],
+      ["100", "101"],
+      ["100", "110"],
+      ["101", "111"],
+      ["110", "111"]
+    ]
+  },
+  "generator": "spined_cube"
+}

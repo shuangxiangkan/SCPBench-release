@@ -1,0 +1,41 @@
+{
+ "theorem_group": "half-hypercube-K-1-m-substructure",
+ "statement": {
+  "connectivity": "kappa_s(HH_n; K_1,r)",
+  "value": "floor(n/2) + 1 if r = 1; ceil(n/4) if r >= 2 and n mod 4 = 1; ceil(n/4) + 1 if r >= 2 and n mod 4 != 1",
+  "conditions": [
+   "n and r are integers",
+   "for r = 1: n >= 7",
+   "for r >= 2: n >= 8 and 2 <= r <= floor(n/2) - 2"
+  ],
+  "plain": "For n >= 7, kappa_s(HH_n; K_1,1) = kappa(HH_n; K_1,1) = floor(n/2) + 1. For n >= 8 and 2 <= r <= floor(n/2) - 2, kappa_s(HH_n; K_1,r) = kappa(HH_n; K_1,r) = ceil(n/4) if n = 1 (mod 4), and ceil(n/4) + 1 otherwise."
+ },
+ "source": {
+  "paper": "Hyper star structure fault tolerance of half hypercube",
+  "authors": [
+   "Lulu Yang",
+   "Shuming Zhou"
+  ],
+  "journal": "The Journal of Supercomputing 80 (2024) 23609-23627",
+  "journal_pages": [
+   23615,
+   23616,
+   23618
+  ],
+  "doi": "10.1007/s11227-024-06318-z",
+  "theorem": "Theorems 3.1, 3.4, and 3.6",
+  "related_papers": [
+   "Hyper star structure connectivity of hierarchical folded cubic networks"
+  ]
+ },
+ "graph_family": "half_hypercube",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1,r",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Star-substructure connectivity of HH_n equals the corresponding star-structure connectivity in every stated case.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/half_hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": null
+}

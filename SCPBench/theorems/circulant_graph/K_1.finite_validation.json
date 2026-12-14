@@ -1,0 +1,119 @@
+{
+ "theorem_group": "circulant-graph-K-1-structure",
+ "method": "exact_enumeration",
+ "topology": "circulant_graph",
+ "structure": "K_1",
+ "topology_definition": "../../definitions/topologies/circulant_graph.json",
+ "structure_definition": "../../definitions/structures/K_1.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "circulant_graph",
+   "topology_parameters": {
+    "n": 9,
+    "jumps": [
+     1,
+     2
+    ]
+   },
+   "structure": "K_1",
+   "structure_parameters": {},
+   "num_vertices": 9,
+   "exact_value": 4,
+   "num_copies": 9,
+   "checked_combinations": 136,
+   "status": "exact",
+   "expected_formula_value": 4,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0"
+     ]
+    },
+    {
+     "vertices": [
+      "1"
+     ]
+    },
+    {
+     "vertices": [
+      "3"
+     ]
+    },
+    {
+     "vertices": [
+      "4"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.000652,
+   "num_edges": 18
+  },
+  {
+   "topology": "circulant_graph",
+   "topology_parameters": {
+    "n": 12,
+    "jumps": [
+     1,
+     2,
+     3
+    ]
+   },
+   "structure": "K_1",
+   "structure_parameters": {},
+   "num_vertices": 12,
+   "exact_value": 6,
+   "num_copies": 12,
+   "checked_combinations": 1634,
+   "status": "exact",
+   "expected_formula_value": 6,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0"
+     ]
+    },
+    {
+     "vertices": [
+      "1"
+     ]
+    },
+    {
+     "vertices": [
+      "10"
+     ]
+    },
+    {
+     "vertices": [
+      "2"
+     ]
+    },
+    {
+     "vertices": [
+      "8"
+     ]
+    },
+    {
+     "vertices": [
+      "9"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.005867,
+   "num_edges": 36
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "K_1",
+ "structure_parameters": {
+  "m": 1
+ }
+}

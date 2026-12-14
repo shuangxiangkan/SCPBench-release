@@ -1,0 +1,71 @@
+{
+  "id": "pancake_graph",
+  "symbol": "P_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "The pancake graph P_n has as vertices all permutations of {1,2,...,n}. Two vertices are adjacent if one permutation can be obtained from the other by reversing a prefix of length r for some 2 <= r <= n.",
+  "example": {
+    "name": "P_3",
+    "n": 3,
+    "vertices": [
+      "123",
+      "132",
+      "213",
+      "231",
+      "312",
+      "321"
+    ],
+    "edges": [
+      [
+        "123",
+        "213"
+      ],
+      [
+        "123",
+        "321"
+      ],
+      [
+        "132",
+        "312"
+      ],
+      [
+        "132",
+        "231"
+      ],
+      [
+        "213",
+        "123"
+      ],
+      [
+        "213",
+        "312"
+      ],
+      [
+        "231",
+        "321"
+      ],
+      [
+        "231",
+        "132"
+      ],
+      [
+        "312",
+        "132"
+      ],
+      [
+        "312",
+        "213"
+      ],
+      [
+        "321",
+        "231"
+      ],
+      [
+        "321",
+        "123"
+      ]
+    ]
+  },
+  "generator": "pancake_graph"
+}

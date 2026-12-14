@@ -1,0 +1,23 @@
+{
+  "id": "burnt_pancake_graph",
+  "symbol": "BP_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "The burnt pancake graph BP_n has as vertices all signed permutations of {1,2,...,n}. Two vertices are adjacent if one can be obtained from the other by reversing a prefix and changing the signs of all symbols in that prefix.",
+  "example": {
+    "name": "BP_1",
+    "n": 1,
+    "vertices": [
+      "+1",
+      "-1"
+    ],
+    "edges": [
+      [
+        "+1",
+        "-1"
+      ]
+    ]
+  },
+  "generator": "burnt_pancake_graph"
+}

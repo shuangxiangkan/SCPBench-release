@@ -1,0 +1,19 @@
+{
+  "id": "exchanged_hypercube",
+  "symbol": "EH(s,t)",
+  "parameters": ["s", "t"],
+  "definition": "The exchanged hypercube EH(s,t) has all binary strings x_1...x_s|y_1...y_t|c as vertices. Two vertices are adjacent when they differ only in c; when c = 0 and they differ in exactly one x-coordinate; or when c = 1 and they differ in exactly one y-coordinate. Thus EH(s,t) has 2^(s+t+1) vertices, and vertices ending in 0 and 1 have degrees s+1 and t+1, respectively.",
+  "example": {
+    "name": "EH(1,1)",
+    "s": 1,
+    "t": 1,
+    "vertices": ["000", "001", "010", "011", "100", "101", "110", "111"],
+    "edges": [
+      ["000", "001"], ["000", "100"],
+      ["001", "011"], ["010", "011"],
+      ["010", "110"], ["100", "101"],
+      ["101", "111"], ["110", "111"]
+    ]
+  },
+  "generator": "exchanged_hypercube"
+}

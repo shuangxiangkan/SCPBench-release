@@ -1,0 +1,32 @@
+{
+ "theorem_group": "exchanged-hypercube-C-l-2024-substructure",
+ "statement": {
+  "connectivity": "kappa_s(EH(s,t); C_{2l})",
+  "value": "ceil(s/l) + 1 if b = 0 or l - b <= 2; ceil(s/l) otherwise, where b = s mod l",
+  "conditions": [
+   "s, t and l are integers",
+   "4 <= 2l <= s - 1 <= t - 1"
+  ],
+  "plain": "For even cycles C_{2l}, let b=s mod l. Substructure connectivity is ceil(s/l)+1 when b=0 or l-b<=2, and ceil(s/l) otherwise; this includes the exact C_4 result for s>=5."
+ },
+ "source": {
+  "paper": "Structure Fault Tolerance of Exchanged Hypercube",
+  "authors": [
+   "Heqin Liu",
+   "Dongqin Cheng"
+  ],
+  "journal": "The Computer Journal 67(2) (2024) 527-536",
+  "doi": "10.1093/comjnl/bxac194",
+  "theorem": "Theorem 3.2"
+ },
+ "graph_family": "exchanged_hypercube",
+ "connectivity_type": "substructure",
+ "fault_structure": "C_{2l}",
+ "canonical_structure": "C_l",
+ "status": "published",
+ "summary": "Even-cycle substructure connectivity of exchanged hypercubes.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/exchanged_hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/C_l.json",
+ "finite_validation": null
+}

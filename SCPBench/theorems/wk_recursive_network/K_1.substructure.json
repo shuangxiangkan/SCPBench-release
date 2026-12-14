@@ -1,0 +1,36 @@
+{
+ "theorem_group": "wk-recursive-network-K-1-substructure",
+ "statement": {
+  "connectivity": "kappa_s(K(d,t); K_1)",
+  "value": "d - 1",
+  "conditions": [
+   "d and t are integers",
+   "d >= 4",
+   "t >= 1"
+  ],
+  "plain": "kappa(K(d,t); K_1) = kappa_s(K(d,t); K_1) = d - 1 for d >= 4 and t >= 1."
+ },
+ "source": {
+  "paper": "Structure fault tolerance of WK-recursive networks",
+  "authors": [
+   "Lantao You",
+   "Yuejuan Han",
+   "Jianxi Fan",
+   "et al."
+  ],
+  "journal": "Theoretical Computer Science 910 (2022) 113-120",
+  "journal_page": null,
+  "theorem": "Theorem 1",
+  "related_papers": []
+ },
+ "graph_family": "wk_recursive_network",
+ "connectivity_type": "substructure",
+ "fault_structure": "K_1",
+ "canonical_structure": "K_1",
+ "status": "published",
+ "summary": "Substructure (kappa_s) counterpart: K_1-structure connectivity of K(d,t) equals the ordinary connectivity d - 1.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/wk_recursive_network.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1.json",
+ "finite_validation": "SCPBench/theorems/wk_recursive_network/K_1.substructure_validation.json"
+}

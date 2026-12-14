@@ -1,0 +1,37 @@
+{
+ "theorem_group": "directed-k-ary-n-cube-directed-cycle-structure",
+ "statement": {
+  "connectivity": "kappa(D^k_n; directed C_t)",
+  "value": "ceil(n/l), where t = l*k",
+  "conditions": [
+   "n, k, t and l are integers",
+   "k >= 3",
+   "n >= 3",
+   "t = l*k with 3 <= l <= n",
+   "n != t + 1",
+   "C_t denotes the directed cycle of LENGTH t, i.e. t vertices"
+  ],
+  "plain": "kappa(D^k_n; C_t) = kappa_s(D^k_n; C_t) = ceil(n/l), where t = l*k with 3 <= l <= n and n != t + 1."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of the directed k-ary n-cube",
+  "authors": [
+   "Yu Wang",
+   "Jixiang Meng"
+  ],
+  "journal": "International Journal of Parallel, Emergent and Distributed Systems 37(6) (2022) 649-658",
+  "journal_page": 658,
+  "theorem": "Theorem 2.16",
+  "related_papers": []
+ },
+ "graph_family": "directed_k_ary_n_cube",
+ "connectivity_type": "structure",
+ "fault_structure": "directed C_t",
+ "canonical_structure": "directed_cycle",
+ "status": "published",
+ "summary": "Directed-cycle structure connectivity of D^k_n is ceil(n/l) for t = l*k.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/directed_k_ary_n_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/directed_cycle.json",
+ "finite_validation": "SCPBench/theorems/directed_k_ary_n_cube/directed_cycle.finite_validation.json"
+}

@@ -1,0 +1,34 @@
+{
+ "theorem_group": "bcdc-network-c-l-structure",
+ "statement": {
+  "connectivity": "kappa(B_n; C_k)",
+  "value": "2*ceil((n-1)/k) - 1 if (6 <= k <= n-1 and 1 <= r <= floor(k/2) - 1) or k = 2n; 3 if k = n; 2*ceil((n-1)/k) otherwise, where r = (n-1) mod k",
+  "conditions": [
+   "n and k are integers",
+   "n >= 5",
+   "6 <= k <= 2n"
+  ],
+  "plain": "kappa(B_n; C_k) = 2*ceil((n-1)/k) - 1 if (6 <= k <= n-1 and 1 <= r <= floor(k/2)-1) or k = 2n; = 3 if k = n; = 2*ceil((n-1)/k) otherwise, where r is the remainder of n-1 divided by k."
+ },
+ "source": {
+  "paper": "The structure connectivity of Data Center Networks",
+  "authors": [
+   "Lina Ba",
+   "Heping Zhang"
+  ],
+  "journal": "arXiv:2212.13003 (2022)",
+  "journal_page": null,
+  "theorem": "Theorem 4.15",
+  "related_papers": []
+ },
+ "graph_family": "bcdc_network",
+ "connectivity_type": "structure",
+ "fault_structure": "C_k",
+ "canonical_structure": "C_l",
+ "status": "published",
+ "summary": "Cycle-structure connectivity of B_n, three-branch formula; its substructure value differs.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/bcdc_network.json",
+ "structure_definition": "SCPBench/definitions/structures/C_l.json",
+ "finite_validation": "SCPBench/theorems/bcdc_network/C_l.finite_validation.json"
+}

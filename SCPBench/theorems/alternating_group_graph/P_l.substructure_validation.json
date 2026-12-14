@@ -1,0 +1,124 @@
+{
+ "theorem_group": "alternating-group-graph-P-l-substructure",
+ "method": "exact_enumeration",
+ "connectivity_type": "substructure",
+ "topology": "alternating_group_graph",
+ "structure": "P_l",
+ "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+ "semantics_note": "kappa_s: each element of the cut may be a copy of ANY CONNECTED SUBGRAPH of H (not H itself), so kappa_s(G;H) <= kappa(G;H). Copies are subgraphs (not induced) and may overlap; the checker deletes the union of their vertex sets.",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "alternating_group_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 5
+   },
+   "num_vertices": 12,
+   "exact_value": 1,
+   "num_copies": 494,
+   "checked_combinations": 232,
+   "status": "exact",
+   "expected_formula_value": 1,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 1,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234",
+      "1342",
+      "2314",
+      "2431",
+      "3412"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.0205,
+   "num_edges": 24
+  },
+  {
+   "topology": "alternating_group_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 12,
+   "exact_value": 2,
+   "num_copies": 218,
+   "checked_combinations": 375,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 2,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234"
+     ]
+    },
+    {
+     "vertices": [
+      "1342",
+      "2431",
+      "3241",
+      "3412"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.007995,
+   "num_edges": 24
+  },
+  {
+   "topology": "alternating_group_graph",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 60,
+   "exact_value": 2,
+   "num_copies": 4350,
+   "checked_combinations": 3925967,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 2,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "12345",
+      "13425",
+      "23145",
+      "34125"
+     ]
+    },
+    {
+     "vertices": [
+      "15324",
+      "24315",
+      "52314",
+      "54321"
+     ]
+    }
+   ],
+   "elapsed_seconds": 56.48595,
+   "num_edges": 180
+  }
+ ],
+ "status": "passed",
+ "canonical_structure": "P_l"
+}

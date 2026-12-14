@@ -1,0 +1,42 @@
+{
+ "theorem_group": "augmented-cube-K-1-m-structure",
+ "statement": {
+  "connectivity": "kappa(AQ_n; K_1,M)",
+  "value": "ceil((2n - 1)/(M + 1)) if 1 <= M <= 3; ceil((n - 1)/2) if 4 <= M <= 6",
+  "conditions": [
+   "n and M are integers",
+   "n >= 4 and 1 <= M <= 3, or n >= 6 and 4 <= M <= 6"
+  ],
+  "plain": "kappa(AQ_n; K_1,M) = kappa_s(AQ_n; K_1,M) = ceil((2n - 1)/(M + 1)) for n >= 4 and 1 <= M <= 3; ceil((n - 1)/2) for n >= 6 and 4 <= M <= 6."
+ },
+ "source": {
+  "paper": "Structure Fault-tolerance of the Augmented Cube",
+  "authors": [
+   "Shuangxiang Kan",
+   "Jianxi Fan",
+   "Baolei Cheng",
+   "Xi Wang",
+   "Jingya Zhou"
+  ],
+  "journal": "Journal of Internet Technology 21(6) (2020) 1733-1746",
+  "journal_pages": [
+   1737,
+   1739
+  ],
+  "doi": "10.3966/160792642020112106015",
+  "theorem": "Theorems 3 and 4",
+  "related_papers": [
+   "Star Structure Connectivity of Folded hypercubes and Augmented cubes"
+  ]
+ },
+ "graph_family": "augmented_cube",
+ "connectivity_type": "structure",
+ "fault_structure": "K_1,M",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Star-structure connectivity of AQ_n is piecewise for 1 <= M <= 6.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/augmented_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/augmented_cube/K_1_m.finite_validation.json"
+}

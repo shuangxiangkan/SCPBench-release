@@ -1,0 +1,223 @@
+{
+ "theorem_group": "twisted-hypercube-p-l-structure",
+ "method": "exact_enumeration",
+ "topology": "twisted_hypercube",
+ "structure": "P_k",
+ "topology_definition": "../../definitions/topologies/twisted_hypercube.json",
+ "structure_definition": "../../definitions/structures/P_l.json",
+ "scope": "finite instances only; this does not prove the general theorem for all n.",
+ "instances": [
+  {
+   "topology": "twisted_hypercube",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 3
+   },
+   "num_vertices": 16,
+   "num_edges": 32,
+   "exact_value": 2,
+   "num_copies": 96,
+   "checked_combinations": 159,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000",
+      "0001",
+      "0011"
+     ]
+    },
+    {
+     "vertices": [
+      "0110",
+      "1010",
+      "1110"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.002664
+  },
+  {
+   "topology": "twisted_hypercube",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 16,
+   "num_edges": 32,
+   "exact_value": 2,
+   "num_copies": 240,
+   "checked_combinations": 560,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000",
+      "0001",
+      "0011",
+      "0101"
+     ]
+    },
+    {
+     "vertices": [
+      "0010",
+      "0110",
+      "1100",
+      "1110"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.00498
+  },
+  {
+   "topology": "twisted_hypercube",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 3
+   },
+   "num_vertices": 32,
+   "num_edges": 80,
+   "exact_value": 3,
+   "num_copies": 320,
+   "checked_combinations": 54039,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00000",
+      "00001",
+      "00011"
+     ]
+    },
+    {
+     "vertices": [
+      "00000",
+      "00100",
+      "00110"
+     ]
+    },
+    {
+     "vertices": [
+      "01010",
+      "10010",
+      "11010"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.410359
+  },
+  {
+   "topology": "twisted_hypercube",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 32,
+   "num_edges": 80,
+   "exact_value": 3,
+   "num_copies": 1112,
+   "checked_combinations": 653390,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00000",
+      "00001",
+      "00010",
+      "00011"
+     ]
+    },
+    {
+     "vertices": [
+      "00000",
+      "00100",
+      "00101",
+      "00111"
+     ]
+    },
+    {
+     "vertices": [
+      "01010",
+      "01110",
+      "10110",
+      "11110"
+     ]
+    }
+   ],
+   "elapsed_seconds": 4.701965
+  },
+  {
+   "topology": "twisted_hypercube",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "P_l",
+   "structure_parameters": {
+    "l": 5
+   },
+   "num_vertices": 32,
+   "num_edges": 80,
+   "exact_value": 2,
+   "num_copies": 3968,
+   "checked_combinations": 5411,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00000",
+      "00001",
+      "00010",
+      "00011",
+      "00110"
+     ]
+    },
+    {
+     "vertices": [
+      "00101",
+      "01001",
+      "01011",
+      "10011",
+      "11111"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.086495
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "P_l"
+}

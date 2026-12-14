@@ -1,0 +1,18 @@
+{
+  "id": "half_hypercube",
+  "symbol": "HH_n",
+  "parameters": ["n"],
+  "definition": "The half hypercube HH_n has all n-bit binary strings as vertices. Split a vertex u into its leftmost floor(n/2)-bit cluster code L(u) and its remaining bits. Vertices in the same cluster are adjacent when their remaining parts differ in one bit. Every vertex also has one external neighbor: exchange L(u) with the reduced remaining part R'(u), complementing the unmatched last bit when n is odd; when L(u) = R'(u), use the bitwise complement of u. Consequently HH_n has 2^n vertices and is (ceil(n/2) + 1)-regular.",
+  "example": {
+    "name": "HH_3",
+    "n": 3,
+    "vertices": ["000", "001", "010", "011", "100", "101", "110", "111"],
+    "edges": [
+      ["000", "001"], ["000", "010"], ["000", "111"],
+      ["001", "011"], ["001", "110"], ["010", "011"],
+      ["010", "101"], ["011", "100"], ["100", "101"],
+      ["100", "110"], ["101", "111"], ["110", "111"]
+    ]
+  },
+  "generator": "half_hypercube"
+}

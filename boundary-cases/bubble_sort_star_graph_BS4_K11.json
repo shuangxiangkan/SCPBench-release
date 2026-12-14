@@ -1,0 +1,60 @@
+{
+ "topology": "bubble_sort_star_graph",
+ "topology_parameters": {
+  "n": 4
+ },
+ "structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ },
+ "exact_value": 4,
+ "num_copies": 60,
+ "checked_combinations": 66198,
+ "status": "exact",
+ "copy_semantics": "subgraphs_may_overlap",
+ "checker_version": "scpbench-exact",
+ "witness": [
+  {
+   "center": "1234",
+   "leaves": [
+    "1243"
+   ],
+   "vertices": [
+    "1234",
+    "1243"
+   ]
+  },
+  {
+   "center": "2341",
+   "leaves": [
+    "2431"
+   ],
+   "vertices": [
+    "2341",
+    "2431"
+   ]
+  },
+  {
+   "center": "3214",
+   "leaves": [
+    "4213"
+   ],
+   "vertices": [
+    "3214",
+    "4213"
+   ]
+  },
+  {
+   "center": "3421",
+   "leaves": [
+    "4321"
+   ],
+   "vertices": [
+    "3421",
+    "4321"
+   ]
+  }
+ ],
+ "published_formula": "2n - 3",
+ "formula_value": 5
+}

@@ -1,0 +1,35 @@
+{
+  "theorem_group": "hierarchical-pancake-network-K-1-m-substructure",
+  "method": "exact_enumeration",
+  "topology": "hierarchical_pancake_network",
+  "structure": "K_1,m",
+  "topology_definition": "../../definitions/topologies/hierarchical_pancake_network.json",
+  "structure_definition": "../../definitions/structures/K_1_m.json",
+  "scope": "The sole theorem-valid star size r = 2 on HPG_3 is checked exactly; this does not prove the formula for all n and r.",
+  "instances": [
+    {
+      "topology": "hierarchical_pancake_network",
+      "structure": "K_1,m",
+      "num_vertices": 36,
+      "num_edges": 54,
+      "exact_value": 2,
+      "num_copies": 198,
+      "checked_combinations": 708,
+      "status": "exact",
+      "expected_formula_value": 2,
+      "matches_theorem_formula": true,
+      "topology_parameters": {"n": 3},
+      "structure_parameters": {"m": 2},
+      "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+      "checker_version": "scpbench-exact",
+      "witness": [
+        {"vertices": ["123|213"]},
+        {"vertices": ["123|321", "321|123", "321|321"]}
+      ]
+    }
+  ],
+  "status": "passed",
+  "connectivity_type": "substructure",
+  "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+  "canonical_structure": "K_1,m"
+}

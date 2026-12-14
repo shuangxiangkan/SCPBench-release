@@ -1,0 +1,37 @@
+{
+  "id": "mobius_cube",
+  "symbol": "MQ_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "The Mobius cube MQ_n is a binary-string interconnection network obtained by modifying the cross-copy edges of the hypercube with Mobius-style complemented connections; the literature distinguishes variants according to the chosen complementing rule.",
+  "example": {
+    "name": "MQ_2",
+    "n": 2,
+    "vertices": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "edges": [
+      [
+        "00",
+        "01"
+      ],
+      [
+        "10",
+        "11"
+      ],
+      [
+        "00",
+        "10"
+      ],
+      [
+        "01",
+        "11"
+      ]
+    ]
+  },
+  "generator": "mobius_cube"
+}

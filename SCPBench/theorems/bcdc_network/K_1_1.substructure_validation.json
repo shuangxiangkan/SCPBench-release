@@ -1,0 +1,63 @@
+{
+ "theorem_group": "bcdc-network-k-1-1-substructure",
+ "method": "exact_enumeration",
+ "connectivity_type": "substructure",
+ "topology": "bcdc_network",
+ "structure": "K_1,1",
+ "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+ "semantics_note": "kappa_s: each element of the cut may be a copy of ANY CONNECTED SUBGRAPH of H (not H itself), so kappa_s(G;H) <= kappa(G;H). Copies are subgraphs (not induced) and may overlap; the checker deletes the union of their vertex sets.",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "bcdc_network",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 1
+   },
+   "num_vertices": 32,
+   "exact_value": 4,
+   "num_copies": 128,
+   "checked_combinations": 398620,
+   "status": "exact",
+   "expected_formula_value": 4,
+   "matches_theorem_formula": true,
+   "kappa_for_comparison": 4,
+   "copy_semantics": "connected_subgraphs_of_H_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "0000|0001"
+     ]
+    },
+    {
+     "vertices": [
+      "0010|0011"
+     ]
+    },
+    {
+     "vertices": [
+      "0000|0100",
+      "0000|1000"
+     ]
+    },
+    {
+     "vertices": [
+      "0010|0110",
+      "0010|1010"
+     ]
+    }
+   ],
+   "elapsed_seconds": 3.038213,
+   "num_edges": 96
+  }
+ ],
+ "status": "passed",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 1
+ }
+}

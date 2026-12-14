@@ -1,0 +1,223 @@
+{
+ "theorem_group": "modified-bubble-sort-graph-T-l-structure",
+ "method": "exact_enumeration",
+ "topology": "modified_bubble_sort_graph",
+ "structure": "T_2l",
+ "topology_definition": "../../definitions/topologies/modified_bubble_sort_graph.json",
+ "structure_definition": "../../definitions/structures/T_l.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only. MB_4 = 24, MB_5 = 120, MB_6 = 720 vertices. MB_4 instances for P_l sit below the theorem's n >= 5 range but are recorded because the values match.",
+ "instances": [
+  {
+   "topology": "modified_bubble_sort_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "T_l",
+   "structure_parameters": {
+    "l": 1
+   },
+   "num_vertices": 24,
+   "exact_value": 2,
+   "num_copies": 144,
+   "checked_combinations": 375,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234",
+      "1243",
+      "2143"
+     ]
+    },
+    {
+     "vertices": [
+      "2314",
+      "4132",
+      "4312"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.004055,
+   "num_edges": 48
+  },
+  {
+   "topology": "modified_bubble_sort_graph",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "T_l",
+   "structure_parameters": {
+    "l": 2
+   },
+   "num_vertices": 24,
+   "exact_value": 2,
+   "num_copies": 1152,
+   "checked_combinations": 1201,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234",
+      "1243",
+      "1324",
+      "1342",
+      "1423"
+     ]
+    },
+    {
+     "vertices": [
+      "1234",
+      "2134",
+      "2431",
+      "4132",
+      "4231"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.012849,
+   "num_edges": 48
+  },
+  {
+   "topology": "modified_bubble_sort_graph",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "T_l",
+   "structure_parameters": {
+    "l": 1
+   },
+   "num_vertices": 120,
+   "exact_value": 3,
+   "num_copies": 1200,
+   "checked_combinations": 801079,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "12345",
+      "12354",
+      "12534"
+     ]
+    },
+    {
+     "vertices": [
+      "12453",
+      "21435",
+      "21453"
+     ]
+    },
+    {
+     "vertices": [
+      "14235",
+      "52431",
+      "54231"
+     ]
+    }
+   ],
+   "elapsed_seconds": 22.041246,
+   "num_edges": 300
+  },
+  {
+   "topology": "modified_bubble_sort_graph",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "T_l",
+   "structure_parameters": {
+    "l": 2
+   },
+   "num_vertices": 120,
+   "exact_value": 2,
+   "num_copies": 16800,
+   "checked_combinations": 54989,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "12345",
+      "12354",
+      "12435",
+      "12534",
+      "21435"
+     ]
+    },
+    {
+     "vertices": [
+      "21354",
+      "23145",
+      "23154",
+      "51342",
+      "53142"
+     ]
+    }
+   ],
+   "elapsed_seconds": 1.613392,
+   "num_edges": 300
+  },
+  {
+   "topology": "modified_bubble_sort_graph",
+   "topology_parameters": {
+    "n": 5
+   },
+   "structure": "T_l",
+   "structure_parameters": {
+    "l": 3
+   },
+   "num_vertices": 120,
+   "exact_value": 2,
+   "num_copies": 69600,
+   "checked_combinations": 145459,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "12345",
+      "12354",
+      "12435",
+      "12453",
+      "12534",
+      "13245",
+      "13425"
+     ]
+    },
+    {
+     "vertices": [
+      "13452",
+      "13524",
+      "13542",
+      "31254",
+      "31524",
+      "43251",
+      "43521"
+     ]
+    }
+   ],
+   "elapsed_seconds": 4.278249,
+   "num_edges": 300
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "T_l"
+}

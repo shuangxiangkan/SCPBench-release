@@ -1,0 +1,189 @@
+{
+ "theorem_group": "circulant-graph-K-1-m-structure",
+ "method": "exact_enumeration",
+ "topology": "circulant_graph",
+ "structure": "K_1,m",
+ "topology_definition": "../../definitions/topologies/circulant_graph.json",
+ "structure_definition": "../../definitions/structures/K_1_m.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "circulant_graph",
+   "topology_parameters": {
+    "n": 12,
+    "jumps": [
+     1,
+     2,
+     3
+    ]
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 12,
+   "exact_value": 2,
+   "num_copies": 108,
+   "checked_combinations": 273,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "0",
+     "leaves": [
+      "1",
+      "11"
+     ],
+     "vertices": [
+      "0",
+      "1",
+      "11"
+     ]
+    },
+    {
+     "center": "3",
+     "leaves": [
+      "4",
+      "5"
+     ],
+     "vertices": [
+      "3",
+      "4",
+      "5"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.001527,
+   "num_edges": 36
+  },
+  {
+   "topology": "circulant_graph",
+   "topology_parameters": {
+    "n": 16,
+    "jumps": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 2
+   },
+   "num_vertices": 16,
+   "exact_value": 3,
+   "num_copies": 256,
+   "checked_combinations": 36424,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "0",
+     "leaves": [
+      "1",
+      "12"
+     ],
+     "vertices": [
+      "0",
+      "1",
+      "12"
+     ]
+    },
+    {
+     "center": "0",
+     "leaves": [
+      "13",
+      "2"
+     ],
+     "vertices": [
+      "0",
+      "13",
+      "2"
+     ]
+    },
+    {
+     "center": "11",
+     "leaves": [
+      "10",
+      "15"
+     ],
+     "vertices": [
+      "10",
+      "11",
+      "15"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.137738,
+   "num_edges": 64
+  },
+  {
+   "topology": "circulant_graph",
+   "topology_parameters": {
+    "n": 16,
+    "jumps": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "structure": "K_1,m",
+   "structure_parameters": {
+    "m": 3
+   },
+   "num_vertices": 16,
+   "exact_value": 2,
+   "num_copies": 544,
+   "checked_combinations": 1244,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "center": "0",
+     "leaves": [
+      "1",
+      "12",
+      "14"
+     ],
+     "vertices": [
+      "0",
+      "1",
+      "12",
+      "14"
+     ]
+    },
+    {
+     "center": "11",
+     "leaves": [
+      "10",
+      "15",
+      "9"
+     ],
+     "vertices": [
+      "10",
+      "11",
+      "15",
+      "9"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.007277,
+   "num_edges": 64
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "K_1,m"
+}

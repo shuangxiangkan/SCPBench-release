@@ -1,0 +1,38 @@
+{
+ "theorem_group": "balanced-hypercube-K-1-2-structure",
+ "statement": {
+  "connectivity": "kappa(BH_n; K_1,2)",
+  "value": "n",
+  "conditions": [
+   "n is an integer",
+   "n >= 2"
+  ],
+  "plain": "kappa(BH_n; K_1,2) = kappa_s(BH_n; K_1,2) = n for n >= 2."
+ },
+ "source": {
+  "paper": "Structure and substructure connectivity of balanced hypercubes",
+  "authors": [
+   "Huazhong Lu",
+   "Tingzeng Wu"
+  ],
+  "journal": "arXiv:1808.02375v1 [math.CO] (2018)",
+  "journal_page": null,
+  "theorem": "Theorem 15 and Lemma 16",
+  "related_papers": [
+   "Structure fault tolerance of balanced hypercubes"
+  ]
+ },
+ "graph_family": "balanced_hypercube",
+ "connectivity_type": "structure",
+ "fault_structure": "K_1,2",
+ "canonical_structure": "K_1,m",
+ "structure_parameters": {
+  "m": 2
+ },
+ "status": "published",
+ "summary": "K_1,2-structure connectivity of BH_n is n.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/balanced_hypercube.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/balanced_hypercube/K_1_2.finite_validation.json"
+}

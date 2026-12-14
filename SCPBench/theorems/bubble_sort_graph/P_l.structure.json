@@ -1,0 +1,38 @@
+{
+ "theorem_group": "bubble-sort-graph-P-l-structure",
+ "statement": {
+  "connectivity": "kappa(B_n; P_k)",
+  "value": "ceil(2(n - 1)/(k + 1)) if k is odd; ceil(2(n - 1)/k) if k is even",
+  "conditions": [
+   "n and k are integers",
+   "n >= 6",
+   "if k is odd, 3 <= k <= 2n - 3",
+   "if k is even, 2 <= k <= 2n - 2"
+  ],
+  "plain": "For n >= 6, kappa(B_n; P_k) = kappa_s(B_n; P_k) = ceil(2(n - 1)/(k + 1)) for odd k with 3 <= k <= 2n - 3, and ceil(2(n - 1)/k) for even k with 2 <= k <= 2n - 2."
+ },
+ "source": {
+  "paper": "Path and cycle fault tolerance of bubble-sort graph networks",
+  "authors": [
+   "Guozhen Zhang",
+   "Shangwei Lin"
+  ],
+  "journal": "Theoretical Computer Science 779 (2019) 8-16",
+  "journal_page": 13,
+  "doi": "10.1016/j.tcs.2019.01.036",
+  "theorem": "Theorem 1",
+  "related_papers": [
+   "Hyper star fault tolerance of bubble sort networks"
+  ]
+ },
+ "graph_family": "bubble_sort_graph",
+ "connectivity_type": "structure",
+ "fault_structure": "P_k",
+ "canonical_structure": "P_l",
+ "status": "published",
+ "summary": "Path-structure connectivity of B_n is parity-dependent for path orders up to about twice the dimension.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/bubble_sort_graph.json",
+ "structure_definition": "SCPBench/definitions/structures/P_l.json",
+ "finite_validation": null
+}

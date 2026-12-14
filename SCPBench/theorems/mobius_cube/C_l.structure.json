@@ -1,0 +1,37 @@
+{
+ "theorem_group": "mobius-cube-C-l-structure",
+ "statement": {
+  "connectivity": "kappa(MQ_n; C_2m)",
+  "value": "ceil(n/m)",
+  "conditions": [
+   "n and m are integers",
+   "n >= 6",
+   "3 <= m <= floor((n + 2)/2) for variant 0",
+   "4 <= m <= floor((n + 1)/2) for variant 1"
+  ],
+  "plain": "kappa(MQ^(0)_n; C_2m) = ceil(n/m) for n >= 6 and 3 <= m <= floor((n+2)/2); kappa(MQ^(1)_n; C_2m) = ceil(n/m) for n >= 6 and 4 <= m <= floor((n+1)/2)."
+ },
+ "source": {
+  "paper": "Structure connectivity and substructure connectivity of Möbius cubes",
+  "authors": [
+   "Zhao et al."
+  ],
+  "journal": "The Computer Journal 67(12) (2024) 3207-3220",
+  "journal_pages": [
+   3213,
+   3215
+  ],
+  "theorem": "Theorem 3.1 (MQ^(0)) and Theorem 3.3 (MQ^(1))",
+  "related_papers": []
+ },
+ "graph_family": "mobius_cube",
+ "connectivity_type": "structure",
+ "fault_structure": "C_2m",
+ "canonical_structure": "C_l",
+ "status": "published",
+ "summary": "Even-cycle structure connectivity of MQ_n is ceil(n/m); the admissible range of m differs between the two variants.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/mobius_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/C_l.json",
+ "finite_validation": "SCPBench/theorems/mobius_cube/C_l.finite_validation.json"
+}

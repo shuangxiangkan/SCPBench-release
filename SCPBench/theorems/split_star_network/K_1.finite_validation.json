@@ -1,0 +1,64 @@
+{
+ "theorem_group": "split-star-network-K-1-structure",
+ "method": "exact_enumeration",
+ "topology": "split_star_network",
+ "structure": "K_1",
+ "topology_definition": "../../definitions/topologies/split_star_network.json",
+ "structure_definition": "../../definitions/structures/K_1.json",
+ "copy_semantics": "subgraphs_may_overlap",
+ "scope": "finite instances only.",
+ "instances": [
+  {
+   "topology": "split_star_network",
+   "topology_parameters": {
+    "n": 4
+   },
+   "structure": "K_1",
+   "structure_parameters": {},
+   "num_vertices": 24,
+   "exact_value": 5,
+   "num_copies": 24,
+   "checked_combinations": 14746,
+   "status": "exact",
+   "expected_formula_value": 5,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "1234"
+     ]
+    },
+    {
+     "vertices": [
+      "1324"
+     ]
+    },
+    {
+     "vertices": [
+      "1423"
+     ]
+    },
+    {
+     "vertices": [
+      "2314"
+     ]
+    },
+    {
+     "vertices": [
+      "4321"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.093598,
+   "num_edges": 60
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "canonical_structure": "K_1",
+ "structure_parameters": {
+  "m": 1
+ }
+}

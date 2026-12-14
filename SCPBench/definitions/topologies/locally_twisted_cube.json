@@ -1,0 +1,37 @@
+{
+  "id": "locally_twisted_cube",
+  "symbol": "LTQ_n",
+  "parameters": [
+    "n"
+  ],
+  "definition": "The locally twisted cube LTQ_n is a recursively defined binary-string network. It is built from two copies of LTQ_{n-1} and connects corresponding vertices by a local twist rule on low-order coordinates.",
+  "example": {
+    "name": "LTQ_2",
+    "n": 2,
+    "vertices": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "edges": [
+      [
+        "00",
+        "01"
+      ],
+      [
+        "10",
+        "11"
+      ],
+      [
+        "00",
+        "10"
+      ],
+      [
+        "01",
+        "11"
+      ]
+    ]
+  },
+  "generator": "locally_twisted_cube"
+}

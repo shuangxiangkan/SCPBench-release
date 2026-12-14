@@ -1,0 +1,35 @@
+{
+ "theorem_group": "augmented-k-ary-n-cube-P-l-structure",
+ "statement": {
+  "connectivity": "kappa(AQ_{n,k}; P_t)",
+  "value": "(4n - 2)/t + 1 if t divides (4n - 2), t does not divide (2n - 1), t > 6, n >= 3 and k >= 4; ceil((4n - 2)/t) otherwise",
+  "conditions": [
+   "n, k and t are integers",
+   "n >= 2",
+   "k >= 3",
+   "1 <= t <= 4n - 2"
+  ],
+  "plain": "For n >= 2, k >= 3 and 1 <= t <= 4n-2, the P_t-structure connectivity of AQ_{n,k} is (4n-2)/t+1 in the stated divisibility exception and ceil((4n-2)/t) otherwise."
+ },
+ "source": {
+  "paper": "The Path-Structure Connectivity of Augmented k-ary n-cubes",
+  "authors": [
+   "Lina Ba",
+   "Yaxian Zhang",
+   "Heping Zhang"
+  ],
+  "journal": "The Computer Journal 66(12) (2023) 3119-3130",
+  "doi": "10.1093/comjnl/bxac197",
+  "theorem": "Main theorem"
+ },
+ "graph_family": "augmented_k_ary_n_cube",
+ "connectivity_type": "structure",
+ "fault_structure": "P_t",
+ "canonical_structure": "P_l",
+ "status": "published",
+ "summary": "Path-structure connectivity of augmented k-ary n-cubes.",
+ "dependencies": [],
+ "topology_definition": "SCPBench/definitions/topologies/augmented_k_ary_n_cube.json",
+ "structure_definition": "SCPBench/definitions/structures/P_l.json",
+ "finite_validation": "SCPBench/theorems/augmented_k_ary_n_cube/P_l.finite_validation.json"
+}

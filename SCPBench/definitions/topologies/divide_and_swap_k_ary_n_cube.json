@@ -1,0 +1,14 @@
+{
+  "id": "divide_and_swap_k_ary_n_cube",
+  "symbol": "DSC_n^k",
+  "parameters": ["n", "k"],
+  "definition": "Let n = 2^d and let k >= 4 be even. The divide-and-swap k-ary n-cube DSC_n^k has all length-n strings over {0,1,...,k-1} as vertices. Two neighbors are obtained by adding or subtracting one modulo k in the first coordinate. For each level 1 <= r <= d, split a label as m_1m_2m_3 with |m_1| = |m_2| = n/2^r; if m_1 != m_2, exchange the first two blocks, while if m_1 = m_2, replace both by their coordinatewise complements k-1-s. The graph has k^n vertices and is (d+2)-regular.",
+  "example": {
+    "name": "DSC_1^4",
+    "n": 1,
+    "k": 4,
+    "vertices": ["0", "1", "2", "3"],
+    "edges": [["0", "1"], ["0", "3"], ["1", "2"], ["2", "3"]]
+  },
+  "generator": "divide_and_swap_k_ary_n_cube"
+}

@@ -1,0 +1,104 @@
+{
+ "theorem_group": "balanced-hypercube-C4-structure",
+ "method": "exact_enumeration",
+ "topology": "balanced_hypercube",
+ "structure": "C4",
+ "topology_definition": "../../definitions/topologies/balanced_hypercube.json",
+ "structure_definition": "../../definitions/structures/C_l.json",
+ "scope": "finite instances only; this does not prove the general theorem for all n",
+ "instances": [
+  {
+   "topology": "balanced_hypercube",
+   "topology_parameters": {
+    "n": 2
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 16,
+   "num_edges": 32,
+   "exact_value": 2,
+   "num_copies": 40,
+   "checked_combinations": 45,
+   "status": "exact",
+   "expected_formula_value": 2,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "00",
+      "03",
+      "10",
+      "30"
+     ]
+    },
+    {
+     "vertices": [
+      "00",
+      "01",
+      "11",
+      "31"
+     ]
+    }
+   ],
+   "elapsed_seconds": 0.002345
+  },
+  {
+   "topology": "balanced_hypercube",
+   "topology_parameters": {
+    "n": 3
+   },
+   "structure": "C_l",
+   "structure_parameters": {
+    "l": 4
+   },
+   "num_vertices": 64,
+   "num_edges": 192,
+   "exact_value": 3,
+   "num_copies": 432,
+   "checked_combinations": 96948,
+   "status": "exact",
+   "expected_formula_value": 3,
+   "matches_theorem_formula": true,
+   "copy_semantics": "subgraphs_may_overlap",
+   "checker_version": "scpbench-exact",
+   "witness": [
+    {
+     "vertices": [
+      "000",
+      "003",
+      "100",
+      "300"
+     ]
+    },
+    {
+     "vertices": [
+      "000",
+      "001",
+      "101",
+      "301"
+     ]
+    },
+    {
+     "vertices": [
+      "000",
+      "010",
+      "110",
+      "310"
+     ]
+    }
+   ],
+   "elapsed_seconds": 1.438841
+  }
+ ],
+ "status": "passed",
+ "connectivity_type": "structure",
+ "copy_semantics": "subgraphs_may_overlap",
+ "canonical_structure": "C_l",
+ "structure_parameters": {
+  "l": 4
+ }
+}

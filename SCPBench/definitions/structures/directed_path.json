@@ -1,0 +1,27 @@
+{
+  "id": "directed_path",
+  "symbol": "P_l^->",
+  "parameters": [
+    "l"
+  ],
+  "definition": "A directed path on l vertices has vertices v1, v2, ..., vl and arcs v_i -> v_{i+1} for 1 <= i < l.",
+  "example": {
+    "name": "directed P_3",
+    "vertices": [
+      "v1",
+      "v2",
+      "v3"
+    ],
+    "edges": [
+      [
+        "v1",
+        "v2"
+      ],
+      [
+        "v2",
+        "v3"
+      ]
+    ]
+  },
+  "recognizer": "directed_path(order=l)"
+}

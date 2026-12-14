@@ -1,0 +1,37 @@
+{
+ "theorem_group": "hierarchical-pancake-network-K-1-m-zhao2026-structure",
+ "statement": {
+  "connectivity": "kappa(HP_n; K_{1,r})",
+  "value": "n - 1",
+  "conditions": [
+   "n and r are integers",
+   "n >= 3",
+   "2 <= r <= n"
+  ],
+  "plain": "kappa(HP_n;K_{1,r})=n-1 for n>=3 and 2<=r<=n."
+ },
+ "source": {
+  "paper": "K_{1,r}-structure connectivity and neighbor connectivity in hierarchical networks",
+  "authors": [
+   "Liying Zhao",
+   "Shumin Zhang",
+   "Bo Zhu",
+   "Jou-Ming Chang"
+  ],
+  "journal": "Journal of Combinatorial Optimization 52 (2026) 25",
+  "doi": "10.1007/s10878-026-01469-6",
+  "theorem": "Theorem 4.1"
+ },
+ "graph_family": "hierarchical_pancake_network",
+ "connectivity_type": "structure",
+ "fault_structure": "K_{1,r}",
+ "canonical_structure": "K_1,m",
+ "status": "published",
+ "summary": "Star-structure connectivity of hierarchical pancake networks, extended to the full star r = n.",
+ "dependencies": [
+  "hierarchical-pancake-network-K-1-m-structure"
+ ],
+ "topology_definition": "SCPBench/definitions/topologies/hierarchical_pancake_network.json",
+ "structure_definition": "SCPBench/definitions/structures/K_1_m.json",
+ "finite_validation": "SCPBench/theorems/hierarchical_pancake_network/K_1_m.zhao2026.finite_validation.json"
+}
